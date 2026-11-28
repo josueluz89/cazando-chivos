@@ -1552,6 +1552,18 @@
   "region": "San José"
  },
  {
+  "banda": "Mentados (Fiesta Navideña)",
+  "bar": "Stereo Caníbal",
+  "cover": "General ₡7.000 / VIP ₡10.000",
+  "direccion_display": "Av 1, Calle 11-15, San José",
+  "fecha": "2026-12-19",
+  "flyer": "flyers/mentados-fiesta-navidena-2026-12-19.png",
+  "fuente": "https://latiqueteracr.com/producto/fiesta-navidena-de-mentados/",
+  "hora": "20:00",
+  "nota": "Fiesta Navideña con Ara Macao como artista invitado. Entradas en latiqueteracr.com.",
+  "region": "San José"
+ },
+ {
   "banda": "MarAdentro — Tributo a Héroes del Silencio",
   "bar": "El Muro",
   "fecha": "2026-12-19",
