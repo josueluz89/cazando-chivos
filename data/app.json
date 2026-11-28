@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T11:53:12-06:00",
+ "actualizado": "2026-11-28T15:12:28-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -55,6 +55,28 @@
    "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
    "region": "San José",
    "fuente": "https://www.gamcultural.com/cr/events/1855018/diffuse-horizons-en-concierto"
+  },
+  {
+   "banda": "Overlord",
+   "bar": "Bar Retro",
+   "cover": "",
+   "direccion_display": "Bar Retro, Av. 2, 50 m este de la entrada al Barrio Chino, San José",
+   "fecha": "2026-11-28",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/reel/DfX3UV5PN0T/",
+   "hora": "19:00",
+   "region": "San José"
+  },
+  {
+   "banda": "Death November: Almare + Another Front + Artes Oscuras + Hazze",
+   "bar": "Butts Bar",
+   "cover": "Sin cover",
+   "direccion_display": "75 Este del Parque Nacional, San José",
+   "fecha": "2026-11-28",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgRFm9KnO9r/",
+   "hora": "19:30",
+   "region": "San José"
   },
   {
    "banda": "Bad Moon (tributo a Creedence Clearwater Revival)",
@@ -127,6 +149,17 @@
    "hora": "20:15",
    "nota": "Concierto gratuito de encendido navideño de la Municipalidad de Grecia",
    "region": "Alajuela"
+  },
+  {
+   "banda": "Brutal Voltage: Dunwich + Guns for Lola",
+   "bar": "La Esquina Rock Bar",
+   "cover": "₡5.000",
+   "direccion_display": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
+   "fecha": "2026-11-28",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgF8pAghe-f/",
+   "hora": "20:30",
+   "region": "Heredia"
   },
   {
    "banda": "Especial de Imagine Dragons",
@@ -261,6 +294,18 @@
    "hora": "14:00",
    "nota": "Sábado de Rock (gratis, al aire libre): NOX Melodiam + Banda Pesacabal + Descafeinados + Contratempo.",
    "region": "Cartago"
+  },
+  {
+   "banda": "Grecia Metal Fest: Death Invocation + God Misanthropy XX + Dead Planet + Trenches of Hadal + Demencia",
+   "bar": "Bar Relatos",
+   "cover": "Preventa ₡3.500 / Puerta ₡4.500",
+   "direccion_display": "Bar Relatos, 75 norte de Banco Davivienda, Grecia",
+   "fecha": "2026-12-05",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgOD2d4Sflz/",
+   "hora": "17:00",
+   "nota": "Sexta banda del cartel con logo poco legible (posible 'Hydabku' según un flyer).",
+   "region": "Alajuela"
   },
   {
    "banda": "Flashback Rock Show — 80s vs. 90s",
@@ -433,6 +478,17 @@
    "nota": "Por Sweet Insanity; entradas en tiquetebox.app."
   },
   {
+   "banda": "Rock Chivos CR (Tributo a Zoé)",
+   "bar": "MundoLoco El Chante",
+   "cover": "Preventa ₡5.000 / Puerta ₡5.500",
+   "direccion_display": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
+   "fecha": "2026-12-11",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/reel/DgLRv9xyE3q/",
+   "hora": "21:00",
+   "region": "San José"
+  },
+  {
    "banda": "Moldo",
    "bar": "15NA Pub",
    "fecha": "2026-12-12",
@@ -506,6 +562,17 @@
    "region": "San José"
   },
   {
+   "banda": "MACUA FEST 506: Demencia + Fumigador + Malak + Dead Planet",
+   "bar": "Bar Retro",
+   "cover": "₡3.000",
+   "direccion_display": "Bar Retro, Av. 2, 50 m este de la entrada al Barrio Chino, San José",
+   "fecha": "2026-12-19",
+   "flyer": "",
+   "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid0dRZfBcJq3jyKnLDvFoB11pJdEEj4CYLhNhNSV7Do6gRAZUt4JzoGzSonb2QadNGFl&id=61590304562701",
+   "hora": "19:00",
+   "region": "San José"
+  },
+  {
    "banda": "Mentados (Fiesta Navideña)",
    "bar": "Stereo Caníbal",
    "cover": "General ₡7.000 / VIP ₡10.000",
@@ -554,6 +621,18 @@
    "nota": "Toda la tarde; Overdose anuncia su set a las 16:00; 1 invitado especial por anunciar."
   },
   {
+   "banda": "FIN DE AÑO FIESTA METALERA: Fumigador + Trenches of Hadal + Golgota + Insanity + Dead Planet",
+   "bar": "Bar Starview",
+   "cover": "₡2.000",
+   "direccion_display": "Bar Starview, La Línea, Barrio Otoya, San José",
+   "fecha": "2026-12-26",
+   "flyer": "",
+   "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid0dRZfBcJq3jyKnLDvFoB11pJdEEj4CYLhNhNSV7Do6gRAZUt4JzoGzSonb2QadNGFl&id=61590304562701",
+   "hora": "Por confirmar",
+   "nota": "El flyer de Trenches of Hadal en Threads lista a Boleota en lugar de Golgota; se publica con Golgota según el flyer de Fumigador y de Golgota CR.",
+   "region": "San José"
+  },
+  {
    "banda": "Liberación Punk",
    "bar": "Bar Klandestino",
    "fecha": "2027-01-09",
@@ -564,6 +643,18 @@
    "region": "San José",
    "fuente": "https://www.bandsintown.com/es/c/san-pedro-costa-rica/all-dates/genre/all-genres?free=true",
    "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco)."
+  },
+  {
+   "banda": "Blaze Bayley (Iron Maiden Anniversary)",
+   "bar": "Mercadito La California",
+   "cover": "",
+   "direccion_display": "Mercadito La California, Barrio La California, San José",
+   "entradas": "Entradas en Passline e Insomnio. Exvocalista de Iron Maiden, temas de The X Factor, Virtual XI y Best of the Beast. Producción Carmona Live.",
+   "fecha": "2027-01-14",
+   "flyer": "",
+   "fuente": "https://www.facebook.com/costaricaysusconciertos/posts/pfbid0HGMwBZ2ySb7Dq2qH7f2V7W9FFx1p4KkVvWVi4YSVR8wqKe1C7LSj3fAsrAtXAZ1ul",
+   "hora": "Por confirmar",
+   "region": "San José"
   },
   {
    "banda": "Avatar",
@@ -588,6 +679,17 @@
    "fuente": "https://www.gamcultural.com/cr/events/1832453/sofi-paez",
    "hora": "20:00",
    "nota": "Metalcore de Jacksonville, Florida; regresa a CR después de casi 22 años. Confirmado en Starticket (Fase 1 ₡17.050 agotada, Fase 2 ₡19.850), GAM agenda Amon Solar y Concert Archives. Entra en ventana de 60 días hoy 2026-11-23 (FIN 2027-01-22).",
+   "region": "San José"
+  },
+  {
+   "banda": "Overlord",
+   "bar": "Bar Starview",
+   "cover": "",
+   "direccion_display": "Bar Starview, La Línea, Barrio Otoya, San José",
+   "fecha": "2027-01-24",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/reel/DfX3UV5PN0T/",
+   "hora": "16:00",
    "region": "San José"
   },
   {
@@ -1177,6 +1279,13 @@
   {
    "nombre": "Restaurante Trova y Más",
    "direccion": "San Rafael de Heredia",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Bar Relatos",
+   "direccion": "Bar Relatos, 75 norte de Banco Davivienda, Grecia",
    "estilo": "",
    "telefono": "",
    "historial": []
