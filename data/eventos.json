@@ -1354,6 +1354,32 @@
   "region": "Alajuela"
  },
  {
+  "banda": "RITUAL LUNAR DEL ROCK III: Laberinto de Reyes + Inkharma + mantis + Morfinx",
+  "bar": "Cervecería Eremita",
+  "fecha": "2026-12-05",
+  "hora": "18:00",
+  "cover": "₡6.000 preventa / ₡8.000 día del evento",
+  "flyer": "",
+  "direccion_display": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
+  "region": "San José",
+  "fuente": "https://www.instagram.com/p/DffvPj3iQCg/",
+  "nota": "Una noche de tarot, magia y metal; organiza LDR Metalhood House.",
+  "entradas": "Reservas 8657-4626"
+ },
+ {
+  "banda": "The Sad Lunatics + Soft Damage",
+  "bar": "El Muro ArtPub & Comedy Club",
+  "fecha": "2026-12-05",
+  "hora": "19:00",
+  "cover": "",
+  "flyer": "",
+  "direccion_display": "El Muro ArtPub & Comedy Club, San José",
+  "region": "San José",
+  "fuente": "https://www.instagram.com/reel/DgQbfJ1O8dp/",
+  "nota": "Cierre de año de The Sad Lunatics; rock gótico/alternativo, Soft Damage darkwave/industrial; music programmer Chris Void; invita ONR Studio.",
+  "entradas": "Entradas por Sinpe con DNR Studio (62269867)"
+ },
+ {
   "banda": "Flashback Rock Show — 80s vs. 90s",
   "bar": "Fulcro Gastro Bar",
   "cover": "Preventa $10.40; mesa general $8.20 (SINPE)",
@@ -1439,18 +1465,6 @@
   "entradas": "Fecha única en Centroamérica. Apertura de puertas 18:00."
  },
  {
-  "banda": "Scream for me Mundoloco!! (Especial Iron Maiden — World Slavery Tour)",
-  "bar": "MundoLoco El Chante",
-  "fecha": "2026-12-10",
-  "hora": "14:30",
-  "cover": "₡5.565–₡10.000",
-  "flyer": "flyers/scream-for-me-mundoloco-especial-iron-maiden-world-slavery-tour-2026-12-10.jpg",
-  "direccion_display": "Av 0, Calle 5-7, San Pedro - Montes de Oca",
-  "region": "San José",
-  "fuente": "https://www.gamcultural.com/cr/events/1869306/scream-for-me-mundoloco",
-  "entradas": "Venta en Tiquetebox"
- },
- {
   "banda": "Tributo a BUNBURY (Secuencia)",
   "bar": "Jazz Café",
   "cover": "",
@@ -1461,6 +1475,19 @@
   "hora": "20:30",
   "nota": "Último show de Secuencia del año 2026, Nuevas Mutaciones Tour 2026. Entradas por WhatsApp (wa.link/77z99h).",
   "region": "San José"
+ },
+ {
+  "banda": "Scream for me Mundoloco!! (Especial Iron Maiden — World Slavery Tour)",
+  "bar": "MundoLoco El Chante",
+  "fecha": "2026-12-10",
+  "hora": "20:30",
+  "cover": "₡6.565–₡10.000",
+  "flyer": "flyers/scream-for-me-mundoloco-especial-iron-maiden-world-slavery-tour-2026-12-10.jpg",
+  "direccion_display": "Av 0, Calle 5-7, San Pedro - Montes de Oca",
+  "region": "San José",
+  "fuente": "https://www.gamcultural.com/cr/events/1869306/scream-for-me-mundoloco",
+  "entradas": "Venta en Tiquetebox",
+  "nota": "Tributo Iron Maiden — World Slavery Tour. Corrección 2026-11-29: el flyer oficial dice 8:30 PM (GAM Cultural marcaba 14:30 por error); early bird ₡6.565, diciembre ₡8.565, 2x ₡15.000, puerta ₡10.000."
  },
  {
   "banda": "Señor Loop — «La Leña Que Prende Madera»",
@@ -1533,6 +1560,18 @@
   "fuente": "https://www.instagram.com/reel/DgLRv9xyE3q/",
   "hora": "21:00",
   "region": "San José"
+ },
+ {
+  "banda": "UNIDOS POR UN AMIGO: Punto de Quiebre + Impaciencia + Voltaje + Advertencia + Los Buitres + The Ketos",
+  "bar": "Trapiche Familia Brenes",
+  "fecha": "2026-12-12",
+  "hora": "17:00",
+  "cover": "₡3.000",
+  "flyer": "",
+  "direccion_display": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
+  "region": "Cartago",
+  "fuente": "https://www.instagram.com/p/DgAmH3cpKEi/",
+  "nota": "Chivo solidario: beneficio para Ángel (batería para silla de ruedas). Corralillo es zona rural de Cartago, dentro del radio de búsqueda (30 millas de San José)."
  },
  {
   "banda": "Moldo",
@@ -1643,6 +1682,19 @@
   "nota": "Mega Chivo Navideño, 3 horas dedicadas a Héroes del Silencio; reservas SINPE 8332-8255."
  },
  {
+  "banda": "Stereo Fest: Joaquín Barquero + Nájera Music + Nandez + Overlord + Inception + Kay-Man",
+  "bar": "Stereo Caníbal",
+  "fecha": "2026-12-20",
+  "hora": "14:30",
+  "cover": "₡5.000 preventa / ₡7.000 día del evento",
+  "flyer": "",
+  "direccion_display": "Av 1, Calle 11-15, San José",
+  "region": "San José",
+  "fuente": "https://www.instagram.com/p/DgOR-FSFjgr/",
+  "nota": "Toda la tarde desde las 14:30; Joaquín Barquero abre; Overlord anuncia su set a las 16:00. Corrección 2026-11-29: el flyer oficial (26-nov) y el póster de Overlord confirman a Overlord en lugar de Overdose, que aparecía en el video inicial.",
+  "entradas": "Venta en ticketmanagerapp.com"
+ },
+ {
   "banda": "Whitecross & MKL",
   "bar": "Auditorio Vida Abundante",
   "fecha": "2026-12-20",
@@ -1655,18 +1707,6 @@
   "nota": "Metal cristiano en vivo, concierto público abierto (Metal y Fe presenta). Fecha corregida a 20-dic 19:00 según póster oficial del organizador (GAM aún muestra 13-dic, desactualizado); banda invitada MKI en el póster; entradas WhatsApp 8813-4040."
  },
  {
-  "banda": "Stereo Fest: Nájera Music + Nandez + Overdose + Inception + Kay-Man",
-  "bar": "Stereo Caníbal",
-  "fecha": "2026-12-20",
-  "hora": "",
-  "cover": "",
-  "flyer": "",
-  "direccion_display": "Av 1, Calle 11-15, San José",
-  "region": "San José",
-  "fuente": "https://www.instagram.com/reel/DgJVnCLv5cl/",
-  "nota": "Toda la tarde; Overdose anuncia su set a las 16:00; 1 invitado especial por anunciar."
- },
- {
   "banda": "FIN DE AÑO FIESTA METALERA: Fumigador + Trenches of Hadal + Golgota + Insanity + Dead Planet",
   "bar": "Bar Starview",
   "cover": "₡2.000",
@@ -1677,6 +1717,19 @@
   "hora": "",
   "nota": "El flyer de Trenches of Hadal en Threads lista a Boleota en lugar de Golgota; se publica con Golgota según el flyer de Fumigador y de Golgota CR.",
   "region": "San José"
+ },
+ {
+  "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
+  "bar": "MundoLoco El Chante",
+  "fecha": "2026-12-27",
+  "hora": "14:00",
+  "cover": "₡8.500 preventa / ₡9.500 día del evento",
+  "flyer": "",
+  "direccion_display": "MundoLoco El Chante, San Pedro, Montes de Oca",
+  "region": "San José",
+  "fuente": "https://www.instagram.com/p/DgOG4IJBpO5/",
+  "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
+  "entradas": "Reservas WhatsApp 6316 3139"
  },
  {
   "banda": "Liberación Punk",

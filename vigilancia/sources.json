@@ -380,6 +380,20 @@
    "facebook": null,
    "instagram": null,
    "nota": "Grecia, Alajuela. Agregado 2026-11-28: Grecia Metal Fest 5-dic."
+  },
+  {
+   "bar": "Cervecería Eremita",
+   "web": null,
+   "facebook": null,
+   "instagram": null,
+   "nota": "Agregada 2026-11-29 por regla viceversa: Ritual Lunar del Rock III 2026-12-05 (LDR Metalhood House); Escazú; sin página encontrada"
+  },
+  {
+   "bar": "Trapiche Familia Brenes",
+   "web": null,
+   "facebook": null,
+   "instagram": null,
+   "nota": "Agregada 2026-11-29 por regla viceversa: Unidos por un Amigo (chivo solidario) 2026-12-12; Corralillo de Cartago, frente a Pista Los Alpinos; sin página encontrada"
   }
  ],
  "personas": [
@@ -1237,6 +1251,56 @@
    "nombre": "God Misanthropy XX",
    "facebook": null,
    "nota": "Metal extremo. Agregada 2026-11-28: Grecia Metal Fest 5-dic Bar Relatos. Sin página encontrada."
+  },
+  {
+   "nombre": "The Sad Lunatics",
+   "facebook": "https://www.facebook.com/TheSadLunatics",
+   "nota": "Rock alternativo/post-punk tico; agregada 2026-11-29 por regla (cartelera): cierre de año con Soft Damage, El Muro 2026-12-05"
+  },
+  {
+   "nombre": "Soft Damage",
+   "facebook": null,
+   "nota": "Darkwave/industrial tico; Instagram @softdamagecr; sin página de Facebook encontrada; agregada 2026-11-29 por regla (cartelera): El Muro 2026-12-05"
+  },
+  {
+   "nombre": "Laberinto de Reyes",
+   "facebook": "https://www.facebook.com/LDRCostaRica",
+   "nota": "Metal tico; agregada 2026-11-29 por regla (cartelera): Ritual Lunar del Rock III, Cervecería Eremita 2026-12-05"
+  },
+  {
+   "nombre": "mantis",
+   "facebook": null,
+   "nota": "Metal tico; sin página encontrada; agregada 2026-11-29 por regla (cartelera): Ritual Lunar del Rock III, Cervecería Eremita 2026-12-05"
+  },
+  {
+   "nombre": "Punto de Quiebre",
+   "facebook": "https://www.facebook.com/profile.php?id=61591773365133",
+   "nota": "Punk/hardcore tico, álbum Entre Realidades; agregada 2026-11-29 por regla (cartelera): Unidos por un Amigo, Corralillo 2026-12-12"
+  },
+  {
+   "nombre": "Impaciencia",
+   "facebook": null,
+   "nota": "Banda tica; sin página encontrada; agregada 2026-11-29 por regla (cartelera): Unidos por un Amigo, Corralillo 2026-12-12"
+  },
+  {
+   "nombre": "Advertencia",
+   "facebook": null,
+   "nota": "Banda tica; sin página encontrada; agregada 2026-11-29 por regla (cartelera): Unidos por un Amigo, Corralillo 2026-12-12"
+  },
+  {
+   "nombre": "Los Buitres",
+   "facebook": null,
+   "nota": "Banda tica; sin página encontrada; agregada 2026-11-29 por regla (cartelera): Unidos por un Amigo, Corralillo 2026-12-12"
+  },
+  {
+   "nombre": "The Ketos",
+   "facebook": null,
+   "nota": "Banda tica; sin página encontrada; agregada 2026-11-29 por regla (cartelera): Unidos por un Amigo, Corralillo 2026-12-12"
+  },
+  {
+   "nombre": "Stone Dive",
+   "facebook": null,
+   "nota": "Tributo/grunge tico; Instagram @stone.dive; sin página de Facebook encontrada; agregada 2026-11-29 por regla (cartelera): Rock de Microondas, MundoLoco 2026-12-27"
   }
  ]
 }

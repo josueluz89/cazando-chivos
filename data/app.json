@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T15:12:28-06:00",
+ "actualizado": "2026-11-29T15:14:19-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -8,159 +8,6 @@
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Sangre X Sangre: Sentencia + BORYS + MOMENTOS + Exile + Living End + Terminal Force + Inersia + Sideways",
-   "bar": "Club Oasis",
-   "fecha": "2026-11-28",
-   "hora": "15:00",
-   "cover": "₡5.000 preventa / ₡7.000 en puerta",
-   "flyer": "flyers/sangre-x-sangre-sentencia-borys-momentos-exile-living-end-terminal-force-inersia-sideways-2026-11-28.jpg",
-   "direccion_display": "Club Oasis, Calle de la Amargura, San Pedro",
-   "region": "San José",
-   "fuente": "https://www.teletica.com/amp/entretenimiento/lo-mejor-del-hardcore-de-centroamerica-se-reunira-en-el-festival-sangre-x-sangre_421398",
-   "entradas": "Festival hardcore centroamericano: Sentencia (El Salvador), BORYS (Honduras), MOMENTOS (Panamá) + Exile, Living End, Terminal Force, Inersia y Sideways (CR). Organizan Omega Crew Productions y karmax1vez.",
-   "nota": "Festival hardcore centroamericano (Teletica 18-nov-2026)."
-  },
-  {
-   "banda": "Voices of Faith: Jamie Rowe + Guardian + Bloodgood (rock cristiano)",
-   "bar": "Pepper Club",
-   "fecha": "2026-11-28",
-   "hora": "16:00",
-   "cover": "",
-   "flyer": "",
-   "direccion_display": "Pepper Club, Zapote, San José",
-   "region": "San José",
-   "fuente": "https://passline.cr",
-   "entradas": "Concierto público de rock/metal cristiano."
-  },
-  {
-   "banda": "Inner Sun + Morfinx + My Sweet Agony + Inception + Elysium + Social Ink",
-   "bar": "Stereo Caníbal",
-   "fecha": "2026-11-28",
-   "hora": "16:00",
-   "cover": "₡6.000",
-   "flyer": "flyers/inner-sun-morfinx-my-sweet-agony-inception-elysium-social-ink-2026-11-28.jpg",
-   "direccion_display": "Av 1, Calle 11-15, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1873126/concierto-benefico-2026",
-   "nota": "Concierto Benéfico 2026, Territorio de Zaguates (Inner Sun presenta); hora 16:00 según póster oficial (GAM dice 10:00, erróneo); se reciben donaciones de alimento sellado para perros y dinero al 8387 5130."
-  },
-  {
-   "banda": "Diffuse Horizons En Concierto",
-   "bar": "Amon Solar",
-   "fecha": "2026-11-28",
-   "hora": "19:00",
-   "cover": "",
-   "flyer": "flyers/diffuse-horizons-en-concierto-2026-11-28.jpg",
-   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1855018/diffuse-horizons-en-concierto"
-  },
-  {
-   "banda": "Overlord",
-   "bar": "Bar Retro",
-   "cover": "",
-   "direccion_display": "Bar Retro, Av. 2, 50 m este de la entrada al Barrio Chino, San José",
-   "fecha": "2026-11-28",
-   "flyer": "",
-   "fuente": "https://www.instagram.com/reel/DfX3UV5PN0T/",
-   "hora": "19:00",
-   "region": "San José"
-  },
-  {
-   "banda": "Death November: Almare + Another Front + Artes Oscuras + Hazze",
-   "bar": "Butts Bar",
-   "cover": "Sin cover",
-   "direccion_display": "75 Este del Parque Nacional, San José",
-   "fecha": "2026-11-28",
-   "flyer": "",
-   "fuente": "https://www.instagram.com/p/DgRFm9KnO9r/",
-   "hora": "19:30",
-   "region": "San José"
-  },
-  {
-   "banda": "Bad Moon (tributo a Creedence Clearwater Revival)",
-   "bar": "Bar Reflexiones",
-   "fecha": "2026-11-28",
-   "hora": "20:00",
-   "flyer": "flyers/badmoon-tour.jpg",
-   "direccion_display": "Santiago, San Rafael de Heredia",
-   "region": "Heredia",
-   "cover": "₡3.000",
-   "fuente": "https://www.facebook.com/badmooncr/posts/pfbid0uLc8LrQg7KJXxpoFLV1H8irN1h7rbspSvbLEYRabuQojCpSdciv9ghecZAs4bwZ2l",
-   "nota": "Hora y cover confirmados por el póster oficial de la banda (FB 24 nov): sáb 28 nov 8:00 PM, ₡3.000, reservas 8814 1791. Antes en la cartelera: 'Por confirmar' sin cover."
-  },
-  {
-   "banda": "Mustang65 18 Aniversario",
-   "bar": "Central Pub London Room",
-   "fecha": "2026-11-28",
-   "hora": "20:00",
-   "cover": "",
-   "flyer": "",
-   "direccion_display": "Av 2 Calle 38-40, Paseo Colón, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/p/v-Mustang65",
-   "nota": "18 aniversario; tributo a Pearl Jam."
-  },
-  {
-   "banda": "Fireplace — Tributo a Arctic Monkeys & The Strokes",
-   "bar": "El Muro ArtPub & Comedy Club",
-   "fecha": "2026-11-28",
-   "hora": "20:00",
-   "cover": "Preventa ₡8.000 / General ₡10.000",
-   "flyer": "",
-   "direccion_display": "El Muro ArtPub & Comedy Club, San José",
-   "region": "San José",
-   "fuente": "https://www.instagram.com/p/DfK_uf0O2U-/",
-   "nota": "Tributo en vivo a Arctic Monkeys & The Strokes; entradas por Tiquete Box"
-  },
-  {
-   "banda": "Las Tortugas (Rock Clásico)",
-   "bar": "Jazz Café",
-   "fecha": "2026-11-28",
-   "hora": "20:00",
-   "cover": "₡8.500",
-   "flyer": "",
-   "direccion_display": "Paralela a la Autopista Próspero Fernández, Escazú",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1879504/tortugas-rock-clasico-28-de-noviembre",
-   "nota": "Hora confirmada 8:00 PM por el póster oficial de la banda (FB 31 oct / IG 4 nov) y la agenda semanal de Jazz Café (IG 23 nov: 'Tortugas Gas Rock Clásico' 8:00 PM). Cover ₡8.500 por Tiquete Box según el póster (antes ₡8.000 en la cartelera). GAM contradice: ficha 14:00 pero descripción 8:00 PM — se toma el póster oficial, igual que el Concierto Benéfico (GAM decía 10:00, póster oficial 4:00 PM). WhatsApp info 8496 8111."
-  },
-  {
-   "banda": "Eclipse y Demolition Lovers presenta 20 aniversario de Black Parade (tributo a My Chemical Romance)",
-   "bar": "Pepper's Club",
-   "cover": "",
-   "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
-   "fecha": "2026-11-28",
-   "flyer": "flyers/eclipse-demolition-lovers-20-aniversario-de-black-parade-2026-11-28.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1864647/eclipse-y-demolition-lovers-presenta-20-aniversario-de-black-parade",
-   "hora": "20:00",
-   "nota": "Tributo en vivo. Hora 20:00 según patrón GAM Cultural (ficha 2026-11-29T02:00).",
-   "region": "San José"
-  },
-  {
-   "banda": "Malpaís",
-   "bar": "Parque Central de Grecia",
-   "cover": "Gratis",
-   "direccion_display": "Bulevar del Parque Central, Grecia, Alajuela",
-   "fecha": "2026-11-28",
-   "flyer": "flyers/malpaís-2026-11-28.jpg",
-   "fuente": "https://delfino.cr/2026/11/grecia-encendera-su-iluminacion-navidena-con-concierto-de-malpais",
-   "hora": "20:15",
-   "nota": "Concierto gratuito de encendido navideño de la Municipalidad de Grecia",
-   "region": "Alajuela"
-  },
-  {
-   "banda": "Brutal Voltage: Dunwich + Guns for Lola",
-   "bar": "La Esquina Rock Bar",
-   "cover": "₡5.000",
-   "direccion_display": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
-   "fecha": "2026-11-28",
-   "flyer": "",
-   "fuente": "https://www.instagram.com/p/DgF8pAghe-f/",
-   "hora": "20:30",
-   "region": "Heredia"
-  },
   {
    "banda": "Especial de Imagine Dragons",
    "bar": "Jazz Café Escazú",
@@ -308,6 +155,32 @@
    "region": "Alajuela"
   },
   {
+   "banda": "RITUAL LUNAR DEL ROCK III: Laberinto de Reyes + Inkharma + mantis + Morfinx",
+   "bar": "Cervecería Eremita",
+   "fecha": "2026-12-05",
+   "hora": "18:00",
+   "cover": "₡6.000 preventa / ₡8.000 día del evento",
+   "flyer": "",
+   "direccion_display": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
+   "region": "San José",
+   "fuente": "https://www.instagram.com/p/DffvPj3iQCg/",
+   "nota": "Una noche de tarot, magia y metal; organiza LDR Metalhood House.",
+   "entradas": "Reservas 8657-4626"
+  },
+  {
+   "banda": "The Sad Lunatics + Soft Damage",
+   "bar": "El Muro ArtPub & Comedy Club",
+   "fecha": "2026-12-05",
+   "hora": "19:00",
+   "cover": "",
+   "flyer": "",
+   "direccion_display": "El Muro ArtPub & Comedy Club, San José",
+   "region": "San José",
+   "fuente": "https://www.instagram.com/reel/DgQbfJ1O8dp/",
+   "nota": "Cierre de año de The Sad Lunatics; rock gótico/alternativo, Soft Damage darkwave/industrial; music programmer Chris Void; invita ONR Studio.",
+   "entradas": "Entradas por Sinpe con DNR Studio (62269867)"
+  },
+  {
    "banda": "Flashback Rock Show — 80s vs. 90s",
    "bar": "Fulcro Gastro Bar",
    "cover": "Preventa $10.40; mesa general $8.20 (SINPE)",
@@ -393,18 +266,6 @@
    "entradas": "Fecha única en Centroamérica. Apertura de puertas 18:00."
   },
   {
-   "banda": "Scream for me Mundoloco!! (Especial Iron Maiden — World Slavery Tour)",
-   "bar": "MundoLoco El Chante",
-   "fecha": "2026-12-10",
-   "hora": "14:30",
-   "cover": "₡5.565–₡10.000",
-   "flyer": "flyers/scream-for-me-mundoloco-especial-iron-maiden-world-slavery-tour-2026-12-10.jpg",
-   "direccion_display": "Av 0, Calle 5-7, San Pedro - Montes de Oca",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1869306/scream-for-me-mundoloco",
-   "entradas": "Venta en Tiquetebox"
-  },
-  {
    "banda": "Tributo a BUNBURY (Secuencia)",
    "bar": "Jazz Café",
    "cover": "",
@@ -415,6 +276,19 @@
    "hora": "20:30",
    "nota": "Último show de Secuencia del año 2026, Nuevas Mutaciones Tour 2026. Entradas por WhatsApp (wa.link/77z99h).",
    "region": "San José"
+  },
+  {
+   "banda": "Scream for me Mundoloco!! (Especial Iron Maiden — World Slavery Tour)",
+   "bar": "MundoLoco El Chante",
+   "fecha": "2026-12-10",
+   "hora": "20:30",
+   "cover": "₡6.565–₡10.000",
+   "flyer": "flyers/scream-for-me-mundoloco-especial-iron-maiden-world-slavery-tour-2026-12-10.jpg",
+   "direccion_display": "Av 0, Calle 5-7, San Pedro - Montes de Oca",
+   "region": "San José",
+   "fuente": "https://www.gamcultural.com/cr/events/1869306/scream-for-me-mundoloco",
+   "entradas": "Venta en Tiquetebox",
+   "nota": "Tributo Iron Maiden — World Slavery Tour. Corrección 2026-11-29: el flyer oficial dice 8:30 PM (GAM Cultural marcaba 14:30 por error); early bird ₡6.565, diciembre ₡8.565, 2x ₡15.000, puerta ₡10.000."
   },
   {
    "banda": "Señor Loop — «La Leña Que Prende Madera»",
@@ -487,6 +361,18 @@
    "fuente": "https://www.instagram.com/reel/DgLRv9xyE3q/",
    "hora": "21:00",
    "region": "San José"
+  },
+  {
+   "banda": "UNIDOS POR UN AMIGO: Punto de Quiebre + Impaciencia + Voltaje + Advertencia + Los Buitres + The Ketos",
+   "bar": "Trapiche Familia Brenes",
+   "fecha": "2026-12-12",
+   "hora": "17:00",
+   "cover": "₡3.000",
+   "flyer": "",
+   "direccion_display": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
+   "region": "Cartago",
+   "fuente": "https://www.instagram.com/p/DgAmH3cpKEi/",
+   "nota": "Chivo solidario: beneficio para Ángel (batería para silla de ruedas). Corralillo es zona rural de Cartago, dentro del radio de búsqueda (30 millas de San José)."
   },
   {
    "banda": "Moldo",
@@ -597,6 +483,19 @@
    "nota": "Mega Chivo Navideño, 3 horas dedicadas a Héroes del Silencio; reservas SINPE 8332-8255."
   },
   {
+   "banda": "Stereo Fest: Joaquín Barquero + Nájera Music + Nandez + Overlord + Inception + Kay-Man",
+   "bar": "Stereo Caníbal",
+   "fecha": "2026-12-20",
+   "hora": "14:30",
+   "cover": "₡5.000 preventa / ₡7.000 día del evento",
+   "flyer": "",
+   "direccion_display": "Av 1, Calle 11-15, San José",
+   "region": "San José",
+   "fuente": "https://www.instagram.com/p/DgOR-FSFjgr/",
+   "nota": "Toda la tarde desde las 14:30; Joaquín Barquero abre; Overlord anuncia su set a las 16:00. Corrección 2026-11-29: el flyer oficial (26-nov) y el póster de Overlord confirman a Overlord en lugar de Overdose, que aparecía en el video inicial.",
+   "entradas": "Venta en ticketmanagerapp.com"
+  },
+  {
    "banda": "Whitecross & MKL",
    "bar": "Auditorio Vida Abundante",
    "fecha": "2026-12-20",
@@ -609,18 +508,6 @@
    "nota": "Metal cristiano en vivo, concierto público abierto (Metal y Fe presenta). Fecha corregida a 20-dic 19:00 según póster oficial del organizador (GAM aún muestra 13-dic, desactualizado); banda invitada MKI en el póster; entradas WhatsApp 8813-4040."
   },
   {
-   "banda": "Stereo Fest: Nájera Music + Nandez + Overdose + Inception + Kay-Man",
-   "bar": "Stereo Caníbal",
-   "fecha": "2026-12-20",
-   "hora": "Por confirmar",
-   "cover": "",
-   "flyer": "",
-   "direccion_display": "Av 1, Calle 11-15, San José",
-   "region": "San José",
-   "fuente": "https://www.instagram.com/reel/DgJVnCLv5cl/",
-   "nota": "Toda la tarde; Overdose anuncia su set a las 16:00; 1 invitado especial por anunciar."
-  },
-  {
    "banda": "FIN DE AÑO FIESTA METALERA: Fumigador + Trenches of Hadal + Golgota + Insanity + Dead Planet",
    "bar": "Bar Starview",
    "cover": "₡2.000",
@@ -631,6 +518,19 @@
    "hora": "Por confirmar",
    "nota": "El flyer de Trenches of Hadal en Threads lista a Boleota en lugar de Golgota; se publica con Golgota según el flyer de Fumigador y de Golgota CR.",
    "region": "San José"
+  },
+  {
+   "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
+   "bar": "MundoLoco El Chante",
+   "fecha": "2026-12-27",
+   "hora": "14:00",
+   "cover": "₡8.500 preventa / ₡9.500 día del evento",
+   "flyer": "",
+   "direccion_display": "MundoLoco El Chante, San Pedro, Montes de Oca",
+   "region": "San José",
+   "fuente": "https://www.instagram.com/p/DgOG4IJBpO5/",
+   "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
+   "entradas": "Reservas WhatsApp 6316 3139"
   },
   {
    "banda": "Liberación Punk",
@@ -1285,7 +1185,21 @@
   },
   {
    "nombre": "Bar Relatos",
-   "direccion": "Bar Relatos, 75 norte de Banco Davivienda, Grecia",
+   "direccion": "75 norte de Banco Davivienda, Grecia",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Cervecería Eremita",
+   "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Trapiche Familia Brenes",
+   "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
    "estilo": "",
    "telefono": "",
    "historial": []

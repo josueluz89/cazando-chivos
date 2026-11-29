@@ -558,5 +558,31 @@
   "estilo": "",
   "telefono": "",
   "historial": []
+ },
+ {
+  "nombre": "Cervecería Eremita",
+  "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
+  "estilo": "Cervecería artesanal / LDR Metalhood House, metal en vivo",
+  "telefono": "",
+  "historial": [
+   "Laberinto de Reyes",
+   "Inkharma",
+   "mantis",
+   "Morfinx"
+  ]
+ },
+ {
+  "nombre": "Trapiche Familia Brenes",
+  "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
+  "estilo": "Trapiche / espacio rural, música en vivo",
+  "telefono": "",
+  "historial": [
+   "Punto de Quiebre",
+   "Impaciencia",
+   "Voltaje",
+   "Advertencia",
+   "Los Buitres",
+   "The Ketos"
+  ]
  }
 ]

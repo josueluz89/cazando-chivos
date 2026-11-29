@@ -1,0 +1,41 @@
+{
+ "candidatos": [
+  {
+   "banda": "Carnoso (+ Butts / Carcinoma)",
+   "bar": "Por confirmar (Butts Bar o Biblioteca de Hatillo)",
+   "cover": "",
+   "direccion_display": "San José",
+   "fecha": "2026-11-29",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgRFm9KnO9r/",
+   "hora": "",
+   "nota": "Punk/hardcore, domingo 29-nov (HOY). LUGAR SIN CONFIRMAR: el Instagram de Butts Bar Metal (27-nov) dice que el evento es en Butts encabezado por Carnoso; el flyer de CRDiscos (26-nov) dice 'Alrededor en Biblioteca de Hatillo' con Carcinoma + Butts. El único comentario del reel de CRDiscos ('domingo caigo') no aclara el lugar. Tampoco hay hora confirmada. No publicar hasta resolver el lugar.",
+   "region": "San José"
+  },
+  {
+   "banda": "Mimayato + cuarteto de cuerdas",
+   "bar": "El Sótano (Amón Solar)",
+   "cover": "₡11.000",
+   "direccion_display": "El Sótano, Amón Solar, Barrio Amón, San José",
+   "fecha": "2026-12-05",
+   "flyer": "",
+   "fuente": "https://delfino.cr/2026/11/mimayato-presentara-su-primer-album-con-cuarteto-de-cuerdas-en-el-sotano",
+   "hora": "18:00",
+   "nota": "DUDOSO DE GÉNERO (decisión de Josué): dúo instrumental (bajo eléctrico + contrabajo) + cuarteto de cuerdas y poesía; influencias de rock progresivo, música de cámara y elementos sinfónicos; presentado por Rock Fest. Sin guitarras ni batería; no es un chivo de rock típico. Dos funciones (18:00 y 20:30); entradas en tiquetebox.app.",
+   "region": "San José"
+  },
+  {
+   "banda": "MTV Unplugged: Una noche para revivir los 90's",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Jazz Café Escazú",
+   "fecha": "2027-01-28",
+   "flyer": "",
+   "fuente": "",
+   "hora": "20:00",
+   "nota": "Noche tributo rock de los 90 en formato unplugged, pero SIN BANDA ANUNCIADA en el listado de GAM Cultural (Jazz Café Escazú) ni en redes del Jazz Café. No publicar hasta confirmar el acto. Precedente: Time After Producciones hizo Nirvana Unplugged el 25-nov en el mismo lugar.",
+   "region": "San José"
+  }
+ ],
+ "nota": "Actualizado 2026-11-29-tarde. PUBLICADOS HOY (4): The Sad Lunatics + Soft Damage (5-dic, El Muro), RITUAL LUNAR DEL ROCK III (5-dic, Cervecería Eremita — venue nuevo), UNIDOS POR UN AMIGO (12-dic, Trapiche Familia Brenes, Corralillo — venue nuevo), STONE DIVE Rock de Microondas (27-dic, MundoLoco). CORRECCIONES: Scream for me (10-dic, MundoLoco) hora 14:30 → 20:30 según flyer oficial (GAM marcaba mal) y cover → ₡6.565–₡10.000; Stereo Fest (20-dic) Overdose → Overlord (flyer 26-nov + póster de Overlord; set 16:00), hora 14:30, cover ₡5.000/₡7.000. Bandas nuevas agregadas a personas (10): The Sad Lunatics, Soft Damage, Laberinto de Reyes, mantis, Punto de Quiebre, Impaciencia, Advertencia, Los Buitres, The Ketos, Stone Dive. Venues nuevos: Cervecería Eremita, Trapiche Familia Brenes (locales.json + sources.json). DESCARTADOS: Jay Weinberg 29-nov (clínica/masterclass, no concierto de banda; ya descartado ayer), Stereo Caníbal Aniversario 11-dic (listado viejo: Starticket dice 11 DIC 2025, sold out), Nonpalidece 13-dic (reggae), Cocofunka 14-ene (funk/reggae), Mon Laferte 5-dic (pop), Rawayana 12-dic (reggae), LOUD pop rock 9-dic (pop), Duran Duran & Simply Red 16-dic (pop/new wave), The Blues Dilemma 7-ene (blues), D'Classics 3-dic (pop nostálgico), Enuff Z'Nuff (Jacó, fuera del GAM), Santos Rock 16-ene (Dota, fuera del GAM), NECROFEST III (Ciudad Quesada, fuera del GAM), ACERO Puntarenas Metal Fest (fuera del GAM), Karretero 8-ene (DJ techno), KURI FEST 19-20 dic (anime/cosplay), Dancefloor Inferno 5-dic (DJs), Huba Watson 2-dic (electrónica). FB events discover x4: sin resultados. Homel Lewis: nada próximo (último chivo 28-nov Jacó, fuera del GAM). Páginas FB de bares siguen 403. CIC ANDE volvió (solo encuentro pentecostal 12-dic, no rock). Passline no verificable completo (home sin listado navegable). Pendientes: 3 (Carnoso 29-nov, Mimayato 5-dic, MTV Unplugged 28-ene)."
+}
