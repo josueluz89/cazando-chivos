@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:14:19-06:00",
+ "actualizado": "2026-11-30T15:13:21-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -8,30 +8,6 @@
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Especial de Imagine Dragons",
-   "bar": "Jazz Café Escazú",
-   "cover": "₡7.500–₡9.500",
-   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
-   "fecha": "2026-11-29",
-   "flyer": "flyers/especial-de-imagine-dragons-2026-11-29.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1864648/especial-de-imagine-dragons",
-   "hora": "19:00",
-   "nota": "Tributo en vivo, banda de 5 músicos: Carlos Cisneros, Pablo Mesen, Ariel Arroyo, David Solano, Omar Arroyo; pop-rock/alternativo",
-   "region": "San José"
-  },
-  {
-   "banda": "El Último Ke Zierre (EUKZ)",
-   "bar": "Pepper's Club",
-   "fecha": "2026-11-29",
-   "hora": "20:00",
-   "cover": "General ₡30.000 / VIP ₡40.000",
-   "flyer": "",
-   "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
-   "region": "San José",
-   "fuente": "https://eleven-to.com/product/eukz-el-tour-mas-esperado/",
-   "nota": "Punk en español; regreso a Pepper's Club. Puertas 18:00. +15 con adulto."
-  },
   {
    "banda": "Mustang65",
    "bar": "Hooligan's City Mall",
@@ -119,6 +95,18 @@
    "nota": "Punk rock tico (Endemia) + punk español (Bihotza) + Vendaval + DJ Six. Entradas: La Tiquetera CR / SINPE 8308-6619."
   },
   {
+   "banda": "INNER SUN x My Sweet Agony",
+   "bar": "Oasis",
+   "cover": "Gratis",
+   "direccion_display": "Oasis, La Calle, San Pedro",
+   "fecha": "2026-12-04",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgYAaOqFRDd/",
+   "hora": "20:00",
+   "nota": "Metal/rock tico en vivo, entrada gratis. Anunciado hoy por @innersuncr.",
+   "region": "San José"
+  },
+  {
    "banda": "Dave Matthews Band (tributo, The Central Park Concert)",
    "bar": "El Muro ArtPub & Comedy Club",
    "fecha": "2026-12-04",
@@ -141,6 +129,19 @@
    "hora": "14:00",
    "nota": "Sábado de Rock (gratis, al aire libre): NOX Melodiam + Banda Pesacabal + Descafeinados + Contratempo.",
    "region": "Cartago"
+  },
+  {
+   "banda": "Core Collapse Festival: Everlasting Brutality + Voice of Vultures + Heresy + Eye of Fate + Terminal Force + Ablaze The Embers + Eris Devotion + Shadeborn",
+   "bar": "Utopía Club",
+   "cover": "₡5.000 preventa / ₡7.000 taquilla",
+   "direccion_display": "Utopía Club, San Pedro",
+   "entradas": "Preventa en maetickets.com (sin comisión) y TiqueteBox; +18",
+   "fecha": "2026-12-05",
+   "flyer": "",
+   "fuente": "https://maetickets.com/corecollapse",
+   "hora": "15:00",
+   "nota": "8 bandas metalcore/deathcore en vivo. Puertas 2:00 PM, inicia 3:00 PM. Confirmado por el flyer oficial y maetickets.",
+   "region": "San José"
   },
   {
    "banda": "Grecia Metal Fest: Death Invocation + God Misanthropy XX + Dead Planet + Trenches of Hadal + Demencia",
@@ -240,6 +241,18 @@
    "direccion_display": "Montaña Viva, Fraijanes",
    "region": "Alajuela",
    "fuente": "flyers/badmoon-tour.jpg"
+  },
+  {
+   "banda": "Gorilla Fun",
+   "bar": "MundoLoco El Chante",
+   "cover": "",
+   "direccion_display": "MundoLoco El Chante, San Pedro",
+   "fecha": "2026-12-06",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgRo6ult1gf/",
+   "hora": "13:00",
+   "nota": "Hora según el póster oficial de la banda: 1:00 PM; Bandsintown indica 3:00 PM. Rock en vivo.",
+   "region": "San José"
   },
   {
    "banda": "UFO 30 años: UFO + Seka + El Guato + Tropa 56 + Wise Up + Deznuke + Endemia + Bastardos Oi! + Mala Fama",
@@ -533,7 +546,7 @@
    "entradas": "Reservas WhatsApp 6316 3139"
   },
   {
-   "banda": "Liberación Punk",
+   "banda": "Liberación Punk + Gorilla Fun",
    "bar": "Bar Klandestino",
    "fecha": "2027-01-09",
    "hora": "17:00",
@@ -542,7 +555,7 @@
    "direccion_display": "Bar Klandestino, San Pedro, San José",
    "region": "San José",
    "fuente": "https://www.bandsintown.com/es/c/san-pedro-costa-rica/all-dates/genre/all-genres?free=true",
-   "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco)."
+   "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco). Gorilla Fun se suma esa noche según su póster oficial (28-nov)."
   },
   {
    "banda": "Blaze Bayley (Iron Maiden Anniversary)",
@@ -626,6 +639,31 @@
    "fuente": "https://starticket.cr/e/hellripper/9302?ref=startickethome",
    "hora": "19:00",
    "nota": "Black/speed metal (Escocia), gira Latinoamérica 2027; GAM Cultural indica 20:00 — hora por confirmar; cover por confirmar",
+   "region": "San José"
+  },
+  {
+   "banda": "MTV Unplugged: Una noche para revivir los 90's",
+   "bar": "Jazz Café Escazú",
+   "cover": "₡10.000",
+   "direccion_display": "Jazz Café Escazú",
+   "entradas": "TiqueteBox",
+   "fecha": "2027-01-28",
+   "flyer": "flyers/mtv-unplugged-una-noche-para-revivir-los-90-s-2027-01-28.jpg",
+   "fuente": "https://www.gamcultural.com/cr/events/1891353/mtv-unplugged-una-noche-para-revivir-los-90-s",
+   "hora": "20:00",
+   "nota": "Tributo en vivo a los 90: Nirvana, Alice in Chains, Pearl Jam, The Cranberries, Alanis Morissette, Stone Temple Pilots. Músicos: Jimena Bermúdez, Luis Bermúdez, Javier Chaves, Beto Durán, José Pérez, Juan Manuel Rodríguez Orozco y Ari Lotringer. Produce Bermúdez Entertainment.",
+   "region": "San José"
+  },
+  {
+   "banda": "Gorilla Fun (showcase acústico)",
+   "bar": "MundoLoco El Chante",
+   "cover": "",
+   "direccion_display": "MundoLoco El Chante, San Pedro",
+   "fecha": "2027-01-28",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgRo6ult1gf/",
+   "hora": "20:00",
+   "nota": "Showcase acústico en vivo, según el póster oficial de la banda.",
    "region": "San José"
   }
  ],
@@ -1193,13 +1231,32 @@
   {
    "nombre": "Cervecería Eremita",
    "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
-   "estilo": "",
+   "estilo": "Cervecería artesanal / LDR Metalhood House, metal en vivo",
    "telefono": "",
-   "historial": []
+   "historial": [
+    "Laberinto de Reyes",
+    "Inkharma",
+    "mantis",
+    "Morfinx"
+   ]
   },
   {
    "nombre": "Trapiche Familia Brenes",
    "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
+   "estilo": "Trapiche / espacio rural, música en vivo",
+   "telefono": "",
+   "historial": [
+    "Punto de Quiebre",
+    "Impaciencia",
+    "Voltaje",
+    "Advertencia",
+    "Los Buitres",
+    "The Ketos"
+   ]
+  },
+  {
+   "nombre": "Utopía Club",
+   "direccion": "Utopía Club, San Pedro",
    "estilo": "",
    "telefono": "",
    "historial": []
