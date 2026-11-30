@@ -1,5 +1,5 @@
 {
- "stamp": "20261129-2207",
+ "stamp": "20261130-0759",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,16 +7,10 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261129-2207/mercadito-la-california-0a94d4dd.png",
-    "candidatos/20261129-2207/mercadito-la-california-4911bde0.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-fcdd458a.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-6cde7c7b.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-6f70f3ee.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-75cacb37.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-7855d942.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-08a99769.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-bd88c2d1.jpg",
-    "candidatos/20261129-2207/mercadito-la-california-214cba6e.jpg"
+    "candidatos/20261130-0759/mercadito-la-california-fcc6d400.jpg",
+    "candidatos/20261130-0759/mercadito-la-california-6fc5f627.jpg",
+    "candidatos/20261130-0759/mercadito-la-california-f5344062.png",
+    "candidatos/20261130-0759/mercadito-la-california-214cba6e.jpg"
    ]
   },
   {
@@ -24,20 +18,20 @@
    "fuente": "https://www.eticket.cr",
    "tipo": "cambio_detectado",
    "titulo": "",
-   "imagenes": []
+   "imagenes": [
+    "candidatos/20261130-0759/anfiteatro-imperial-parque-viva-9b72d5f7.jpg",
+    "candidatos/20261130-0759/anfiteatro-imperial-parque-viva-ce0a70ae.jpg",
+    "candidatos/20261130-0759/anfiteatro-imperial-parque-viva-e003131b.jpg",
+    "candidatos/20261130-0759/anfiteatro-imperial-parque-viva-fe1fcacd.jpg",
+    "candidatos/20261130-0759/anfiteatro-imperial-parque-viva-8274a2b0.jpg",
+    "candidatos/20261130-0759/anfiteatro-imperial-parque-viva-3ebd13e5.jpg"
+   ]
   },
   {
-   "bar": "Central Pub London Room",
-   "fuente": "https://www.gamcultural.com/cr/p/v-CentralPubLondonRoom",
+   "bar": "Music Factory",
+   "fuente": "https://musicfactorycr.com",
    "tipo": "cambio_detectado",
-   "titulo": "Central Pub London Room - GAM Cultural",
-   "imagenes": []
-  },
-  {
-   "bar": "Fulcro Gastro Bar",
-   "fuente": "https://linktr.ee/fulcrogastrobar",
-   "tipo": "cambio_detectado",
-   "titulo": "@fulcrogastrobarr Restaurant - Visit to Find Food Options & See @fulcrogastrobarr Social Media & Official Accounts | Linktree",
+   "titulo": "Music Factory CR - 3 Restaurantes y Música en Vivo",
    "imagenes": []
   },
   {

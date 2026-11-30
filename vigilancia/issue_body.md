@@ -1,31 +1,27 @@
-# Vigilancia 20261129-2207 (2x/dia)
+# Vigilancia 20261130-0759 (2x/dia)
 
-Novedades: 5 | Fuentes pendientes: 50
+Novedades: 4 | Fuentes pendientes: 50
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-0a94d4dd.png
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-4911bde0.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-fcdd458a.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-75cacb37.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-7855d942.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-08a99769.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-bd88c2d1.jpg
-  - Imagen original: candidatos/20261129-2207/mercadito-la-california-214cba6e.jpg
+  - Imagen original: candidatos/20261130-0759/mercadito-la-california-fcc6d400.jpg
+  - Imagen original: candidatos/20261130-0759/mercadito-la-california-6fc5f627.jpg
+  - Imagen original: candidatos/20261130-0759/mercadito-la-california-f5344062.png
+  - Imagen original: candidatos/20261130-0759/mercadito-la-california-214cba6e.jpg
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
+  - Imagen original: candidatos/20261130-0759/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261130-0759/anfiteatro-imperial-parque-viva-ce0a70ae.jpg
+  - Imagen original: candidatos/20261130-0759/anfiteatro-imperial-parque-viva-e003131b.jpg
+  - Imagen original: candidatos/20261130-0759/anfiteatro-imperial-parque-viva-fe1fcacd.jpg
+  - Imagen original: candidatos/20261130-0759/anfiteatro-imperial-parque-viva-8274a2b0.jpg
+  - Imagen original: candidatos/20261130-0759/anfiteatro-imperial-parque-viva-3ebd13e5.jpg
 
-## Central Pub London Room
-- Fuente: https://www.gamcultural.com/cr/p/v-CentralPubLondonRoom | Tipo: cambio_detectado
-- Titulo: Central Pub London Room - GAM Cultural
-
-## Fulcro Gastro Bar
-- Fuente: https://linktr.ee/fulcrogastrobar | Tipo: cambio_detectado
-- Titulo: @fulcrogastrobarr Restaurant - Visit to Find Food Options & See @fulcrogastrobarr Social Media & Official Accounts | Linktree
+## Music Factory
+- Fuente: https://musicfactorycr.com | Tipo: cambio_detectado
+- Titulo: Music Factory CR - 3 Restaurantes y Música en Vivo
 
 ## CIC ANDE (Anfiteatro)
 - Fuente: https://www.ande.cr/ | Tipo: fuente_caida
