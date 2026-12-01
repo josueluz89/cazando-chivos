@@ -1,27 +1,23 @@
-# Vigilancia 20261201-0544 (2x/dia)
+# Vigilancia 20261201-1555 (2x/dia)
 
-Novedades: 4 | Fuentes pendientes: 51
+Novedades: 3 | Fuentes pendientes: 51
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-4911bde0.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-bd88c2d1.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-0a94d4dd.png
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-75cacb37.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-08a99769.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-7855d942.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261201-0544/mercadito-la-california-fcdd458a.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-75cacb37.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-6cde7c7b.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-fcdd458a.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-7855d942.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-0a94d4dd.png
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-bd88c2d1.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-08a99769.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-6f70f3ee.jpg
+  - Imagen original: candidatos/20261201-1555/mercadito-la-california-b1fdefe2.jpg
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261201-0544/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
-
-## Fulcro Gastro Bar
-- Fuente: https://linktr.ee/fulcrogastrobar | Tipo: cambio_detectado
-- Titulo: @fulcrogastrobarr Official: TikTok, Instagram, Facebook | Linktree
+  - Imagen original: candidatos/20261201-1555/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
 
 ## CIC ANDE (Anfiteatro)
 - Fuente: https://www.ande.cr/ | Tipo: fuente_caida
