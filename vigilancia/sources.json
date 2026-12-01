@@ -401,6 +401,36 @@
    "facebook": null,
    "instagram": null,
    "nota": "Agregado 2026-11-30 por regla viceversa: Core Collapse Festival 2026-12-05 (8 bandas metalcore/deathcore); Utopía Club, San Pedro (Los Yoses); sin página encontrada"
+  },
+  {
+   "bar": "Cosmos Restaurante",
+   "web": null,
+   "facebook": null,
+   "instagram": null
+  },
+  {
+   "bar": "Tempo Restaurante",
+   "web": null,
+   "facebook": null,
+   "instagram": null
+  },
+  {
+   "bar": "Mechas Rock Bar",
+   "web": null,
+   "facebook": "https://www.facebook.com/mechasbat",
+   "instagram": null
+  },
+  {
+   "bar": "La Pista Classics",
+   "web": null,
+   "facebook": null,
+   "instagram": "https://www.instagram.com/la_pista_classics"
+  },
+  {
+   "bar": "El Sótano (Amón Solar)",
+   "web": null,
+   "facebook": null,
+   "instagram": null
   }
  ],
  "personas": [
@@ -1343,6 +1373,86 @@
    "nombre": "Shadeborn",
    "facebook": null,
    "nota": "Agregado 2026-11-30 por regla: toca en Core Collapse Festival (Utopía Club, 5-dic-2026); revisar sus posts por eventos. Sin página de Facebook encontrada."
+  },
+  {
+   "nombre": "Los Perfect Strangers",
+   "facebook": "https://www.facebook.com/profile.php?id=100075653396149",
+   "nota": "Agregado 2026-12-01: rock clásico en vivo; toca Krampus Revenge 5-dic en Bar Reflexiones"
+  },
+  {
+   "nombre": "The Glorious Bastards",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: classic rock; Rock Navidad '26 4-dic en Cosmos Restaurante"
+  },
+  {
+   "nombre": "Rotten Layer",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: metal; Riff and Toys 17-dic en Tempo Restaurante (San Ramón)"
+  },
+  {
+   "nombre": "Suplicio",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: metal; Riff and Toys 17-dic en Tempo Restaurante (San Ramón)"
+  },
+  {
+   "nombre": "Neurosis",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: metal; Riff and Toys 17-dic en Tempo Restaurante (San Ramón)"
+  },
+  {
+   "nombre": "Desorden",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: metal; Riff and Toys 17-dic en Tempo Restaurante (San Ramón)"
+  },
+  {
+   "nombre": "Navidarks",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: metal; Navidarks 4-dic en La Esquina Rock Bar"
+  },
+  {
+   "nombre": "D.H.A.R.M.A",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: metal; Navidarks 4-dic en La Esquina Rock Bar (IG @dharmabandcr)"
+  },
+  {
+   "nombre": "Red Apple Cvlt",
+   "facebook": "https://www.facebook.com/redapplecvltmusic",
+   "nota": "Agregado 2026-12-01: rock alternativo/gótico; pre-lanzamiento EP 12-dic en El Sótano"
+  },
+  {
+   "nombre": "RODYA",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: banda invitada de Red Apple Cvlt 12-dic en El Sótano"
+  },
+  {
+   "nombre": "Vinilo 24",
+   "facebook": "https://www.facebook.com/profile.php?id=61579837023767",
+   "nota": "Agregado 2026-12-01: rock clásico en vivo; 5-dic en La Pista Classics"
+  },
+  {
+   "nombre": "Finados",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: rock en vivo; Chivo del Juguete 5-dic en La Esquina Rock Bar"
+  },
+  {
+   "nombre": "Tony Delgado",
+   "facebook": "https://www.facebook.com/tonydelgadoartista",
+   "nota": "Agregado 2026-12-01: rock en vivo; Chivo del Juguete 5-dic en La Esquina Rock Bar"
+  },
+  {
+   "nombre": "Sweet Complex",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: rock en vivo; Chivo del Juguete 5-dic en La Esquina Rock Bar"
+  },
+  {
+   "nombre": "Leunamme Zenemij",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: rock en vivo; Chivo del Juguete 5-dic en La Esquina Rock Bar"
+  },
+  {
+   "nombre": "La Experiencia",
+   "facebook": "sin página encontrada",
+   "nota": "Agregado 2026-12-01: tributo a Queen (Ed Quesada & full banda); 4-dic en Yellow Submarine Bar (IG @experienciamusic)"
   }
  ]
 }

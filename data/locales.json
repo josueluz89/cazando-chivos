@@ -591,5 +591,33 @@
   "estilo": "",
   "telefono": "",
   "historial": []
+ },
+ {
+  "nombre": "Cosmos Restaurante",
+  "direccion": "Cosmos Restaurante, Ruta Nacional Secundaria 211, San José",
+  "estilo": "",
+  "telefono": "",
+  "historial": []
+ },
+ {
+  "nombre": "La Pista Classics",
+  "direccion": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
+  "estilo": "",
+  "telefono": "",
+  "historial": []
+ },
+ {
+  "nombre": "Mechas Rock Bar",
+  "direccion": "Mechas Rock Bar, Orosi, Cartago",
+  "estilo": "",
+  "telefono": "",
+  "historial": []
+ },
+ {
+  "nombre": "Tempo Restaurante",
+  "direccion": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
+  "estilo": "",
+  "telefono": "",
+  "historial": []
  }
 ]

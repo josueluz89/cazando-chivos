@@ -1,27 +1,29 @@
-# Vigilancia 20261201-1555 (2x/dia)
+# Vigilancia 20261201-2108 (2x/dia)
 
-Novedades: 3 | Fuentes pendientes: 51
+Novedades: 4 | Fuentes pendientes: 51
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
-- Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-75cacb37.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-fcdd458a.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-7855d942.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-0a94d4dd.png
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-bd88c2d1.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-08a99769.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261201-1555/mercadito-la-california-b1fdefe2.jpg
+- Fuente: https://starticket.cr | Tipo: fuente_caida
+- Detalle: HTTPError: HTTP Error 403: Forbidden
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261201-1555/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-8274a2b0.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-3c5cf67b.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-5a41518b.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-a41a436e.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-735f596d.jpg
+  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-3ebd13e5.jpg
 
 ## CIC ANDE (Anfiteatro)
 - Fuente: https://www.ande.cr/ | Tipo: fuente_caida
-- Detalle: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
+- Detalle: RemoteDisconnected: Remote end closed connection without response
+
+## Xcape Bar La Calle
+- Fuente: https://starticket.cr/o/3186/xcape-bar-la-calle | Tipo: fuente_caida
+- Detalle: HTTPError: HTTP Error 403: Forbidden
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
