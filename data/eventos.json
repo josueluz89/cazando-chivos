@@ -1,63 +1,5 @@
 [
  {
-  "banda": "Forever Grey (post-punk/darkwave)",
-  "bar": "Amon Solar",
-  "fecha": "2026-10-16",
-  "hora": "20:00",
-  "cover": "Preventa ₡15,000",
-  "flyer": "flyers/forever-grey-post-punk-darkwave-2026-10-16.jpg",
-  "direccion_display": "Calle 3, Barrio Amón, San José",
-  "region": "San José",
-  "fuente": "https://www.passline.com/eventos/forever-grey-en-costa-rica",
-  "entradas": "Evento +18. Una noche de post-punk, darkwave, coldwave y gothic rock en vivo."
- },
- {
-  "banda": "Mustang65 — Tributo a Pearl Jam (35° aniversario de 'Ten')",
-  "bar": "Central Pub London Room",
-  "fecha": "2026-10-16",
-  "hora": "20:00",
-  "cover": "",
-  "flyer": "flyers/mustang65-tributo-a-pearl-jam-35-aniversario-de-ten-2026-10-16.jpg",
-  "direccion_display": "Av 2, Calle 38-40, Paseo Colón, San José",
-  "region": "San José",
-  "fuente": "https://www.gamcultural.com/cr/events/1312603/ccr-tributo-bad-moon-rising-tour-london-room"
- },
- {
-  "banda": "Endemia — Noche endémica (27 años de punk)",
-  "bar": "El Corsa",
-  "cover": "₡3,500",
-  "direccion_display": "El Corsa, Calle de la Amargura, San Pedro, Montes de Oca",
-  "entradas": "27 años de punk tico; exposición de fotos y afiches; todas las edades (menores con adulto responsable).",
-  "fecha": "2026-10-16",
-  "flyer": "flyers/endemia-noche-endémica-27-años-de-punk-2026-10-16.jpg",
-  "fuente": "https://www.teletica.com/entretenimiento/endemia-invita-a-sus-seguidores-a-celebrar-27-anos-de-punk_418237",
-  "hora": "20:00",
-  "region": "San José"
- },
- {
-  "banda": "¡Iconos de Inglaterra! (tributo rock británico: Led Zeppelin, Rolling Stones, Oasis, The Beatles)",
-  "bar": "Music Factory",
-  "fecha": "2026-10-16",
-  "hora": "21:00",
-  "cover": "",
-  "flyer": "flyers/iconos-de-inglaterra-tributo-rock-británico-led-zeppelin-rolling-stones-oasis-the-beatles-2026-10-16.jpg",
-  "direccion_display": "Centro Comercial Veritas, Zapote, San José",
-  "region": "San José",
-  "fuente": "https://musicfactorycr.com/eventos",
-  "nota": "Voces Luis Bermúdez y Jimena Bermúdez; banda: Mario Álvarez, Adrián Navarro, Jason Parra."
- },
- {
-  "banda": "Diesel & D'Classics: Lo mejor de Rock & Pop (tributos: Guns N' Roses, Metallica, Nirvana, Queen, AC/DC, Kiss y más)",
-  "bar": "Jazz Café",
-  "fecha": "2026-10-16",
-  "hora": "",
-  "cover": "Info entradas: 8325-1957 / 8830-1591",
-  "flyer": "flyers/diesel-jazzcafe.jpg",
-  "nota": "16 y 17 de octubre",
-  "direccion_display": "Paralela a la Autopista Próspero Fernández, Escazú",
-  "region": "San José"
- },
- {
   "banda": "Homel Lewis Duoband",
   "bar": "Art Fest Urbano",
   "fecha": "2026-10-17",
@@ -1647,18 +1589,6 @@
   "nota": "Pactum Producciones presenta tarde de metal y rock en vivo (La Linea Restaurant and Bar / Starview Bar)."
  },
  {
-  "banda": "Gorilla Fun",
-  "bar": "La Linea Restaurant and Bar",
-  "cover": "",
-  "direccion_display": "",
-  "fecha": "2026-12-13",
-  "flyer": "",
-  "fuente": "https://www.bandsintown.com/es/c/san-jose-costa-rica/all-dates/genre/rock",
-  "hora": "15:00",
-  "nota": "Rock alternativo tico (confirmado en GAM: Sin Anestesia 13-nov, Stereo Caníbal). Solo Bandsintown como fuente del show; banda ya guardada en sources.json. Bar nuevo: La Linea Restaurant and Bar no está en data/locales.json — agregar al publicar.",
-  "region": "San José"
- },
- {
   "banda": "Clínica de Guitarra Rex Carroll + Jam",
   "bar": "Auditorio Vida Abundante",
   "fecha": "2026-12-18",
@@ -1673,13 +1603,13 @@
  {
   "banda": "Malpaís — Concierto de Navidad y Fin de Año",
   "bar": "Mercadito La California",
-  "cover": "₡5.000",
+  "cover": "General ₡5.000 / VIP ₡10.000",
   "direccion_display": "Calle 21, Av 0-1, Barrio La California, San José",
   "fecha": "2026-12-19",
   "flyer": "",
   "fuente": "https://www.facebook.com/GrupoMalpais/posts/pfbid0284m1trrt9xrDVGUoj5ojkbqyWEcHA7aPe3kD57jEp1DeDccsTz4EF3yDEVPyeW4ml",
   "hora": "18:00",
-  "nota": "Entradas en mistickets.com",
+  "nota": "Entradas en mistickets.com. Puertas 6:00 pm; Malpaís sube al escenario a las 8:00 pm.",
   "region": "San José"
  },
  {
