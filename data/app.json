@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T15:14:06-06:00",
+ "actualizado": "2026-12-02T09:25:54-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -42,6 +42,18 @@
    "flyer": "",
    "fuente": "https://www.facebook.com/reel/1617596156719075/",
    "direccion_display": "Yellow Submarine Bar, C.C. Plaza Los Colegios, Av 65, Moravia, San José",
+   "region": "San José"
+  },
+  {
+   "banda": "Askatasuna (24 aniversario)",
+   "bar": "Casa Felix",
+   "cover": "Gratis hasta 10 PM / 11 PM; ₡3.000 después",
+   "direccion_display": "Casa Felix, La California, San José",
+   "fecha": "2026-12-03",
+   "flyer": "",
+   "fuente": "https://www.facebook.com/askatasunacr/posts/pfbid02znShzPgSQ9PihBdeUJaDoFin3XUqtcVgwfr2JTKscSfGMDEHNDFkbVmW37CWzdL6l",
+   "hora": "Por confirmar",
+   "nota": "Ska-punk; 24 aniversario con Golpe de Estado",
    "region": "San José"
   },
   {
@@ -201,6 +213,18 @@
    "entradas": "Reservas 8657-4626"
   },
   {
+   "banda": "Mimayato + Cuarteto de Cuerdas",
+   "bar": "El Sótano",
+   "cover": "General ₡11.000 / ₡16.000 + disco / ₡21.000 + camiseta o libro",
+   "direccion_display": "Barrio Amón, San José",
+   "fecha": "2026-12-05",
+   "flyer": "flyers/mimayato-cuarteto-de-cuerdas-2026-12-05.jpg",
+   "fuente": "https://delfino.cr/2026/11/mimayato-presentara-su-primer-album-con-cuarteto-de-cuerdas-en-el-sotano",
+   "hora": "18:00",
+   "nota": "Presenta su primer álbum en vivo; dúo Abel Guier (bajo eléctrico) + Alberto Moreno (contrabajo) con cuarteto de cuerdas; entradas en Tiquetebox; presentado por Rock Fest",
+   "region": "San José"
+  },
+  {
    "banda": "The Sad Lunatics + Soft Damage",
    "bar": "El Muro ArtPub & Comedy Club",
    "fecha": "2026-12-05",
@@ -257,6 +281,18 @@
    "flyer": "",
    "fuente": "https://www.instagram.com/p/DgQkBYKpotx/",
    "direccion_display": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
+   "region": "San José"
+  },
+  {
+   "banda": "Mimayato + Cuarteto de Cuerdas",
+   "bar": "El Sótano",
+   "cover": "General ₡11.000 / ₡16.000 + disco / ₡21.000 + camiseta o libro",
+   "direccion_display": "Barrio Amón, San José",
+   "fecha": "2026-12-05",
+   "flyer": "flyers/mimayato-cuarteto-de-cuerdas-2026-12-05.jpg",
+   "fuente": "https://delfino.cr/2026/11/mimayato-presentara-su-primer-album-con-cuarteto-de-cuerdas-en-el-sotano",
+   "hora": "20:30",
+   "nota": "Presenta su primer álbum en vivo; dúo Abel Guier (bajo eléctrico) + Alberto Moreno (contrabajo) con cuarteto de cuerdas; entradas en Tiquetebox; presentado por Rock Fest",
    "region": "San José"
   },
   {
@@ -1386,6 +1422,13 @@
   {
    "nombre": "Tempo Restaurante",
    "direccion": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Casa Felix",
+   "direccion": "Casa Felix, La California, San José",
    "estilo": "",
    "telefono": "",
    "historial": []

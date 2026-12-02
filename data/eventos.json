@@ -1,62 +1,5 @@
 [
  {
-  "banda": "Homel Lewis Duoband",
-  "bar": "Art Fest Urbano",
-  "fecha": "2026-10-17",
-  "hora": "16:00",
-  "cover": "",
-  "flyer": "flyers/homel-lewis-duoband-artfest.jpg",
-  "fuente": "https://www.facebook.com/homel.lewis",
-  "direccion_display": "Curridabat, San José",
-  "region": "San José"
- },
- {
-  "banda": "Macbeth (regreso) + Buenaire + Bufonic",
-  "bar": "Stein Room",
-  "cover": "",
-  "direccion_display": "Stein Room, Edificio Steinvorth, El Carmen, San José",
-  "fecha": "2026-10-17",
-  "flyer": "",
-  "fuente": "https://www.teletica.com/entretenimiento/macbeth-prepara-su-regreso-a-los-escenarios-con-un-nuevo-ep_417713",
-  "hora": "19:00",
-  "nota": "Punk tico: regreso de Macbeth (nacida 2004) con EP 'Veinte años después'; invitadas Buenaire (banda nueva) y Bufonic.",
-  "region": "San José"
- },
- {
-  "banda": "Brutal Assault: Six Feet Under + Malevolent Creation + Mystic Circle",
-  "bar": "Pepper's Club",
-  "fecha": "2026-10-17",
-  "hora": "19:30",
-  "cover": "",
-  "flyer": "flyers/brutal-assault-six-feet-under-malevolent-creation-mystic-circle-2026-10-17.webp",
-  "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
-  "region": "San José",
-  "fuente": "https://eleven-to.com/"
- },
- {
-  "banda": "Tributo a Avenged Sevenfold",
-  "bar": "Amon Solar",
-  "cover": "",
-  "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-  "fecha": "2026-10-17",
-  "flyer": "",
-  "fuente": "https://www.gamcultural.com/cr/events/1356950/twin-tribes",
-  "hora": "20:00",
-  "nota": "Tributo en vivo. Hora 20:00 según patrón GAM Cultural (ficha 2026-10-18T02:00).",
-  "region": "San José"
- },
- {
-  "banda": "The KILLERS Experience (tributo a The Killers)",
-  "bar": "Central Pub London Room",
-  "fecha": "2026-10-17",
-  "hora": "20:00",
-  "cover": "",
-  "flyer": "flyers/the-killers-experience-tributo-a-the-killers-2026-10-17.jpg",
-  "direccion_display": "Av 2, Calle 38-40, Paseo Colón, San José",
-  "region": "San José",
-  "fuente": "https://www.gamcultural.com/cr/events/1312603/ccr-tributo-bad-moon-rising-tour-london-room"
- },
- {
   "banda": "Metamorfeame — Especial Caifanes & Jaguares",
   "bar": "Fulcro Gastro Bar",
   "fecha": "2026-10-18",
@@ -1209,6 +1152,18 @@
   "region": "San José"
  },
  {
+  "banda": "Askatasuna (24 aniversario)",
+  "bar": "Casa Felix",
+  "cover": "Gratis hasta 10 PM / 11 PM; ₡3.000 después",
+  "direccion_display": "Casa Felix, La California, San José",
+  "fecha": "2026-12-03",
+  "flyer": "",
+  "fuente": "https://www.facebook.com/askatasunacr/posts/pfbid02znShzPgSQ9PihBdeUJaDoFin3XUqtcVgwfr2JTKscSfGMDEHNDFkbVmW37CWzdL6l",
+  "hora": "",
+  "nota": "Ska-punk; 24 aniversario con Golpe de Estado",
+  "region": "San José"
+ },
+ {
   "banda": "Golpe Bajo 10° Aniversario",
   "bar": "Stein Room",
   "fecha": "2026-12-04",
@@ -1365,6 +1320,18 @@
   "entradas": "Reservas 8657-4626"
  },
  {
+  "banda": "Mimayato + Cuarteto de Cuerdas",
+  "bar": "El Sótano",
+  "cover": "General ₡11.000 / ₡16.000 + disco / ₡21.000 + camiseta o libro",
+  "direccion_display": "Barrio Amón, San José",
+  "fecha": "2026-12-05",
+  "flyer": "flyers/mimayato-cuarteto-de-cuerdas-2026-12-05.jpg",
+  "fuente": "https://delfino.cr/2026/11/mimayato-presentara-su-primer-album-con-cuarteto-de-cuerdas-en-el-sotano",
+  "hora": "18:00",
+  "nota": "Presenta su primer álbum en vivo; dúo Abel Guier (bajo eléctrico) + Alberto Moreno (contrabajo) con cuarteto de cuerdas; entradas en Tiquetebox; presentado por Rock Fest",
+  "region": "San José"
+ },
+ {
   "banda": "The Sad Lunatics + Soft Damage",
   "bar": "El Muro ArtPub & Comedy Club",
   "fecha": "2026-12-05",
@@ -1421,6 +1388,18 @@
   "flyer": "",
   "fuente": "https://www.instagram.com/p/DgQkBYKpotx/",
   "direccion_display": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
+  "region": "San José"
+ },
+ {
+  "banda": "Mimayato + Cuarteto de Cuerdas",
+  "bar": "El Sótano",
+  "cover": "General ₡11.000 / ₡16.000 + disco / ₡21.000 + camiseta o libro",
+  "direccion_display": "Barrio Amón, San José",
+  "fecha": "2026-12-05",
+  "flyer": "flyers/mimayato-cuarteto-de-cuerdas-2026-12-05.jpg",
+  "fuente": "https://delfino.cr/2026/11/mimayato-presentara-su-primer-album-con-cuarteto-de-cuerdas-en-el-sotano",
+  "hora": "20:30",
+  "nota": "Presenta su primer álbum en vivo; dúo Abel Guier (bajo eléctrico) + Alberto Moreno (contrabajo) con cuarteto de cuerdas; entradas en Tiquetebox; presentado por Rock Fest",
   "region": "San José"
  },
  {
