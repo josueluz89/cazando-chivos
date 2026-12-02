@@ -1,11 +1,16 @@
 {
- "stamp": "20261201-2108",
+ "stamp": "20261202-1303",
  "novedades": [
   {
    "bar": "Mercadito La California",
    "fuente": "https://starticket.cr",
-   "tipo": "fuente_caida",
-   "detalle": "HTTPError: HTTP Error 403: Forbidden"
+   "tipo": "cambio_detectado",
+   "titulo": "",
+   "imagenes": [
+    "candidatos/20261202-1303/mercadito-la-california-f5344062.png",
+    "candidatos/20261202-1303/mercadito-la-california-6fc5f627.jpg",
+    "candidatos/20261202-1303/mercadito-la-california-fcc6d400.jpg"
+   ]
   },
   {
    "bar": "Anfiteatro Imperial (Parque Viva)",
@@ -13,26 +18,27 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-9b72d5f7.jpg",
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-8274a2b0.jpg",
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-3c5cf67b.jpg",
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-5a41518b.jpg",
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-a41a436e.jpg",
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-735f596d.jpg",
-    "candidatos/20261201-2108/anfiteatro-imperial-parque-viva-3ebd13e5.jpg"
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-9b72d5f7.jpg",
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-3ebd13e5.jpg",
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-ce0a70ae.jpg",
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-5a41518b.jpg",
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-735f596d.jpg",
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-d37ac2b0.jpg",
+    "candidatos/20261202-1303/anfiteatro-imperial-parque-viva-3fab9f82.jpg"
    ]
+  },
+  {
+   "bar": "Fulcro Gastro Bar",
+   "fuente": "https://linktr.ee/fulcrogastrobar",
+   "tipo": "cambio_detectado",
+   "titulo": "@fulcrogastrobarr Restaurant - Visit to Find Food Options & See @fulcrogastrobarr Social Media & Official Accounts | Linktree",
+   "imagenes": []
   },
   {
    "bar": "CIC ANDE (Anfiteatro)",
    "fuente": "https://www.ande.cr/",
    "tipo": "fuente_caida",
-   "detalle": "RemoteDisconnected: Remote end closed connection without response"
-  },
-  {
-   "bar": "Xcape Bar La Calle",
-   "fuente": "https://starticket.cr/o/3186/xcape-bar-la-calle",
-   "tipo": "fuente_caida",
-   "detalle": "HTTPError: HTTP Error 403: Forbidden"
+   "detalle": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
   }
  ],
  "pendientes": [
@@ -86,7 +92,12 @@
   "Bar Relatos: sin fuente web, revision manual o WhatsApp",
   "Cervecería Eremita: sin fuente web, revision manual o WhatsApp",
   "Trapiche Familia Brenes: sin fuente web, revision manual o WhatsApp",
-  "Utopía Club: sin fuente web, revision manual o WhatsApp"
+  "Utopía Club: sin fuente web, revision manual o WhatsApp",
+  "Cosmos Restaurante: sin fuente web, revision manual o WhatsApp",
+  "Tempo Restaurante: sin fuente web, revision manual o WhatsApp",
+  "Mechas Rock Bar: FB/IG configurado pero requiere token o revision manual",
+  "La Pista Classics: FB/IG configurado pero requiere token o revision manual",
+  "El Sótano (Amón Solar): sin fuente web, revision manual o WhatsApp"
  ],
  "eventos_conocidos": 21
 }

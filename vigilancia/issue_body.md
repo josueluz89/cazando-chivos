@@ -1,29 +1,31 @@
-# Vigilancia 20261201-2108 (2x/dia)
+# Vigilancia 20261202-1303 (2x/dia)
 
-Novedades: 4 | Fuentes pendientes: 51
+Novedades: 4 | Fuentes pendientes: 56
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
-- Fuente: https://starticket.cr | Tipo: fuente_caida
-- Detalle: HTTPError: HTTP Error 403: Forbidden
+- Fuente: https://starticket.cr | Tipo: cambio_detectado
+  - Imagen original: candidatos/20261202-1303/mercadito-la-california-f5344062.png
+  - Imagen original: candidatos/20261202-1303/mercadito-la-california-6fc5f627.jpg
+  - Imagen original: candidatos/20261202-1303/mercadito-la-california-fcc6d400.jpg
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-8274a2b0.jpg
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-3c5cf67b.jpg
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-5a41518b.jpg
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-a41a436e.jpg
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-735f596d.jpg
-  - Imagen original: candidatos/20261201-2108/anfiteatro-imperial-parque-viva-3ebd13e5.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-3ebd13e5.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-ce0a70ae.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-5a41518b.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-735f596d.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-d37ac2b0.jpg
+  - Imagen original: candidatos/20261202-1303/anfiteatro-imperial-parque-viva-3fab9f82.jpg
+
+## Fulcro Gastro Bar
+- Fuente: https://linktr.ee/fulcrogastrobar | Tipo: cambio_detectado
+- Titulo: @fulcrogastrobarr Restaurant - Visit to Find Food Options & See @fulcrogastrobarr Social Media & Official Accounts | Linktree
 
 ## CIC ANDE (Anfiteatro)
 - Fuente: https://www.ande.cr/ | Tipo: fuente_caida
-- Detalle: RemoteDisconnected: Remote end closed connection without response
-
-## Xcape Bar La Calle
-- Fuente: https://starticket.cr/o/3186/xcape-bar-la-calle | Tipo: fuente_caida
-- Detalle: HTTPError: HTTP Error 403: Forbidden
+- Detalle: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
@@ -77,3 +79,8 @@ Novedades: 4 | Fuentes pendientes: 51
 - Cervecería Eremita: sin fuente web, revision manual o WhatsApp
 - Trapiche Familia Brenes: sin fuente web, revision manual o WhatsApp
 - Utopía Club: sin fuente web, revision manual o WhatsApp
+- Cosmos Restaurante: sin fuente web, revision manual o WhatsApp
+- Tempo Restaurante: sin fuente web, revision manual o WhatsApp
+- Mechas Rock Bar: FB/IG configurado pero requiere token o revision manual
+- La Pista Classics: FB/IG configurado pero requiere token o revision manual
+- El Sótano (Amón Solar): sin fuente web, revision manual o WhatsApp
