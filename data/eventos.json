@@ -1,17 +1,5 @@
 [
  {
-  "banda": "Metamorfeame — Especial Caifanes & Jaguares",
-  "bar": "Fulcro Gastro Bar",
-  "fecha": "2026-10-18",
-  "hora": "17:00",
-  "cover": "",
-  "flyer": "flyers/metamorfeame-especial-caifanes-jaguares-2026-10-18.jpg",
-  "direccion_display": "Quebradilla, Cartago",
-  "region": "Cartago",
-  "fuente": "https://starticket.cr/e/especial-caifanes-jaguares-con-el-vampiro-y-federico-fong/9783",
-  "nota": "Tributo en vivo a Caifanes y Jaguares (rock mexicano)."
- },
- {
   "banda": "Candlelight Stories + Emma Stoner + Seraph",
   "bar": "MundoLoco El Chante",
   "cover": "₡4,000",
@@ -1139,6 +1127,18 @@
   "region": "San José",
   "fuente": "https://www.facebook.com/TheCastrosMusic/posts/pfbid02LvzMzH8JfjiWeXZsPsuXerNFFx9ioBBsZtVBFNeJmNY3BRZ3KXEqc3nSafRLuXo5l",
   "nota": "Indie Music Night; con Emma Brott y Hierba Mala Social Cult; se piden víveres o juguetes para donar."
+ },
+ {
+  "banda": "D'Classics — Hola Juventud en Concierto",
+  "bar": "Jazz Café Escazú",
+  "cover": "₡10.000 – ₡13.000",
+  "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+  "fecha": "2026-12-03",
+  "flyer": "flyers/d-classics-hola-juventud-en-concierto-2026-12-03.jpg",
+  "fuente": "https://www.gamcultural.com/cr/events/1883053/d-classics-presenta-hola-juventud-en-concierto",
+  "hora": "20:00",
+  "nota": "Homenaje en vivo a Hola Juventud, clásicos de los 60–80. Preventa ₡10.000/₡12.000; día del evento ₡13.000. Cupo limitado, una sola función.",
+  "region": "San José"
  },
  {
   "banda": "Stone Dive — Tributo a Red Hot Chili Peppers",
