@@ -1,27 +1,27 @@
-# Vigilancia 20261202-2125 (2x/dia)
+# Vigilancia 20261203-1713 (2x/dia)
 
 Novedades: 4 | Fuentes pendientes: 56
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-6405871f.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-b1fdefe2.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-08a99769.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-75cacb37.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-0a94d4dd.png
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-fcdd458a.jpg
-  - Imagen original: candidatos/20261202-2125/mercadito-la-california-7855d942.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-fcdd458a.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-7855d942.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-0a94d4dd.png
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-75cacb37.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-b1fdefe2.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-6f70f3ee.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-08a99769.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-bd88c2d1.jpg
+  - Imagen original: candidatos/20261203-1713/mercadito-la-california-6cde7c7b.jpg
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261202-2125/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261203-1713/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
 
-## Fulcro Gastro Bar
-- Fuente: https://linktr.ee/fulcrogastrobar | Tipo: cambio_detectado
-- Titulo: @fulcrogastrobarr Official: TikTok, Instagram, Facebook | Linktree
+## Music Factory
+- Fuente: https://musicfactorycr.com | Tipo: cambio_detectado
+- Titulo: Music Factory CR - 3 Restaurantes y Música en Vivo
 
 ## CIC ANDE (Anfiteatro)
 - Fuente: https://www.ande.cr/ | Tipo: fuente_caida
