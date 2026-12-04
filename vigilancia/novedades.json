@@ -1,5 +1,5 @@
 {
- "stamp": "20261203-1713",
+ "stamp": "20261204-0057",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,15 +7,16 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261203-1713/mercadito-la-california-fcdd458a.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-7855d942.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-0a94d4dd.png",
-    "candidatos/20261203-1713/mercadito-la-california-75cacb37.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-b1fdefe2.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-6f70f3ee.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-08a99769.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-bd88c2d1.jpg",
-    "candidatos/20261203-1713/mercadito-la-california-6cde7c7b.jpg"
+    "candidatos/20261204-0057/mercadito-la-california-08a99769.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-75cacb37.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-6cde7c7b.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-0a94d4dd.png",
+    "candidatos/20261204-0057/mercadito-la-california-6405871f.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-bd88c2d1.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-fcdd458a.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-b1fdefe2.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-7855d942.jpg",
+    "candidatos/20261204-0057/mercadito-la-california-6f70f3ee.jpg"
    ]
   },
   {
@@ -23,15 +24,6 @@
    "fuente": "https://www.eticket.cr",
    "tipo": "cambio_detectado",
    "titulo": "",
-   "imagenes": [
-    "candidatos/20261203-1713/anfiteatro-imperial-parque-viva-9b72d5f7.jpg"
-   ]
-  },
-  {
-   "bar": "Music Factory",
-   "fuente": "https://musicfactorycr.com",
-   "tipo": "cambio_detectado",
-   "titulo": "Music Factory CR - 3 Restaurantes y Música en Vivo",
    "imagenes": []
   },
   {
@@ -39,6 +31,13 @@
    "fuente": "https://www.ande.cr/",
    "tipo": "fuente_caida",
    "detalle": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+  },
+  {
+   "bar": "Palacio de los Deportes",
+   "fuente": "https://www.heredia.go.cr/",
+   "tipo": "cambio_detectado",
+   "titulo": "Portal Municipalidad de Heredia",
+   "imagenes": []
   }
  ],
  "pendientes": [
