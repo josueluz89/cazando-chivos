@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:11:07-06:00",
+ "actualizado": "2026-12-04T15:15:30-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -8,66 +8,6 @@
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Voltaje + Liberacion Punk + Dosis DK (Ruido por Sonrisas)",
-   "bar": "Bar Restaurante LA SODA del Guarco",
-   "cover": "Un regalo sin envolver y no bélico",
-   "direccion_display": "25 sur del parque, El Tejar, El Guarco, Cartago",
-   "entradas": "Concierto benéfico Ruido por Sonrisas; punk en vivo.",
-   "fecha": "2026-12-03",
-   "flyer": "",
-   "fuente": "https://www.bandsintown.com/es/e/109147928-liberacion-punk-at-bar-restaurante-la-soda-del-guarco",
-   "hora": "19:00",
-   "nota": "Confirmado por Bandsintown: Voltaje, Liberación Punk y Dosis DK; entrada un regalo sin envolver y no bélico; organizan El Fest y Dona con Amor.",
-   "region": "Cartago"
-  },
-  {
-   "banda": "The Castros",
-   "bar": "Las Arcadas",
-   "fecha": "2026-12-03",
-   "hora": "19:00",
-   "cover": "₡5.000",
-   "flyer": "",
-   "direccion_display": "Las Arcadas, San José",
-   "region": "San José",
-   "fuente": "https://www.facebook.com/TheCastrosMusic/posts/pfbid02LvzMzH8JfjiWeXZsPsuXerNFFx9ioBBsZtVBFNeJmNY3BRZ3KXEqc3nSafRLuXo5l",
-   "nota": "Indie Music Night; con Emma Brott y Hierba Mala Social Cult; se piden víveres o juguetes para donar."
-  },
-  {
-   "banda": "D'Classics — Hola Juventud en Concierto",
-   "bar": "Jazz Café Escazú",
-   "cover": "₡10.000 – ₡13.000",
-   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
-   "fecha": "2026-12-03",
-   "flyer": "flyers/d-classics-hola-juventud-en-concierto-2026-12-03.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1883053/d-classics-presenta-hola-juventud-en-concierto",
-   "hora": "20:00",
-   "nota": "Homenaje en vivo a Hola Juventud, clásicos de los 60–80. Preventa ₡10.000/₡12.000; día del evento ₡13.000. Cupo limitado, una sola función.",
-   "region": "San José"
-  },
-  {
-   "banda": "Stone Dive — Tributo a Red Hot Chili Peppers",
-   "bar": "Yellow Submarine Bar",
-   "fecha": "2026-12-03",
-   "hora": "21:00",
-   "cover": "₡2.000",
-   "flyer": "",
-   "fuente": "https://www.facebook.com/reel/1617596156719075/",
-   "direccion_display": "Yellow Submarine Bar, C.C. Plaza Los Colegios, Av 65, Moravia, San José",
-   "region": "San José"
-  },
-  {
-   "banda": "Askatasuna (24 aniversario)",
-   "bar": "Casa Felix",
-   "cover": "Gratis hasta 10 PM / 11 PM; ₡3.000 después",
-   "direccion_display": "Casa Felix, La California, San José",
-   "fecha": "2026-12-03",
-   "flyer": "",
-   "fuente": "https://www.facebook.com/askatasunacr/posts/pfbid02znShzPgSQ9PihBdeUJaDoFin3XUqtcVgwfr2JTKscSfGMDEHNDFkbVmW37CWzdL6l",
-   "hora": "Por confirmar",
-   "nota": "Ska-punk; 24 aniversario con Golpe de Estado",
-   "region": "San José"
-  },
   {
    "banda": "Golpe Bajo 10° Aniversario",
    "bar": "Stein Room",
@@ -548,18 +488,6 @@
    "region": "Heredia",
    "fuente": "https://www.bandsintown.com/es/e/109097679-acero-heavy-metal-costa-rica-at-esquina-rock-bar",
    "nota": "Chivo del Clan Agotaras. Heavy metal costarricense en vivo."
-  },
-  {
-   "banda": "Navidad Metal Fest: Insanity + Salt + Gorilla Fun",
-   "bar": "Bar Starview",
-   "fecha": "2026-12-13",
-   "hora": "15:00",
-   "cover": "Un regalo no bélico sin envolver para niño/a",
-   "flyer": "",
-   "direccion_display": "La Línea, Barrio Otoya, San José",
-   "region": "San José",
-   "fuente": "https://www.bandsintown.com/es/e/109105994-gorilla-fun-at-la-linea-restaurant-and-bar",
-   "nota": "Pactum Producciones presenta tarde de metal y rock en vivo (La Linea Restaurant and Bar / Starview Bar)."
   },
   {
    "banda": "Tributo a Nirvana (Nevermind)",
