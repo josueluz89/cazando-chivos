@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T15:15:30-06:00",
+ "actualizado": "2026-12-05T15:15:40-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -8,112 +8,6 @@
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Golpe Bajo 10° Aniversario",
-   "bar": "Stein Room",
-   "fecha": "2026-12-04",
-   "hora": "19:00",
-   "cover": "₡6.000/₡8.000",
-   "flyer": "flyers/golpe-bajo-10-aniversario-2026-12-04.jpg",
-   "direccion_display": "Stein Room, San José",
-   "region": "San José",
-   "fuente": "https://www.teletica.com/entretenimiento/golpe-bajo-celebrara-sus-10-anos-con-un-concierto_421751",
-   "nota": "10° aniversario; con Sobre Tormentas, Sin Caer y Overseas; DJ set de Feeling This solo en el after party; preventa ₡6.000 / día ₡8.000."
-  },
-  {
-   "banda": "A Night Like This: Tributo a The Cure",
-   "bar": "Amon Solar",
-   "cover": "$7,98",
-   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-   "fecha": "2026-12-04",
-   "flyer": "flyers/a-night-like-this-tributo-a-the-cure-2026-12-04.png",
-   "fuente": "https://starticket.cr/e/a-night-like-this-tributo-the-cure/10248",
-   "hora": "20:00",
-   "nota": "Homenaje a The Cure (post-punk / rock alternativo).",
-   "region": "San José"
-  },
-  {
-   "banda": "ALT NATION (Carter's: Arctic Monkeys, The Strokes, Foo Fighters, The Killers, Incubus, Muse)",
-   "bar": "Central Pub London Room",
-   "fecha": "2026-12-04",
-   "hora": "20:00",
-   "cover": "₡10.000",
-   "flyer": "flyers/alt-nation-carter-s-arctic-monkeys-the-strokes-foo-fighters-the-killers-incubus-muse-2026-12-04.jpg",
-   "direccion_display": "Av 2, Calle 38-40, Paseo Colón, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1870558/alt-nation",
-   "entradas": "Venta en Tiquetebox"
-  },
-  {
-   "banda": "Endemia + Bihotza + Vendaval",
-   "bar": "Club Oasis",
-   "fecha": "2026-12-04",
-   "hora": "20:00",
-   "cover": "",
-   "flyer": "flyers/endemia-bihotza-2026-12-04.jpg",
-   "direccion_display": "Club Oasis, Calle de la Amargura, San Pedro",
-   "region": "San José",
-   "fuente": "https://www.bandsintown.com/e/108567320-endemia-at-oasis-la-calle",
-   "entradas": "Punk rock tico (Endemia) + punk español (Bihotza) + Vendaval + DJ Six. Entradas: La Tiquetera CR / SINPE 8308-6619.",
-   "nota": "Punk rock tico (Endemia) + punk español (Bihotza) + Vendaval + DJ Six. Entradas: La Tiquetera CR / SINPE 8308-6619."
-  },
-  {
-   "banda": "The Glorious Bastards — Rock Navidad '26",
-   "bar": "Cosmos Restaurante",
-   "fecha": "2026-12-04",
-   "hora": "20:00",
-   "cover": "₡3.000",
-   "flyer": "",
-   "fuente": "https://www.facebook.com/reel/1035343656281052/",
-   "direccion_display": "Cosmos Restaurante, Ruta Nacional Secundaria 211, San José",
-   "region": "San José"
-  },
-  {
-   "banda": "INNER SUN x My Sweet Agony",
-   "bar": "Oasis",
-   "cover": "Gratis",
-   "direccion_display": "Oasis, La Calle, San Pedro",
-   "fecha": "2026-12-04",
-   "flyer": "",
-   "fuente": "https://www.instagram.com/p/DgYAaOqFRDd/",
-   "hora": "20:00",
-   "nota": "Metal/rock tico en vivo, entrada gratis. Anunciado hoy por @innersuncr.",
-   "region": "San José"
-  },
-  {
-   "banda": "Dave Matthews Band (tributo, The Central Park Concert)",
-   "bar": "El Muro ArtPub & Comedy Club",
-   "fecha": "2026-12-04",
-   "hora": "20:30",
-   "cover": "₡8.500–₡10.000",
-   "flyer": "flyers/dave-matthews-band-tributo-the-central-park-concert-2026-12-04.jpg",
-   "direccion_display": "Calle 7, Avenida 5 y 7, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1867939/dave-matthews-band",
-   "entradas": "Venta en Tiquetebox"
-  },
-  {
-   "banda": "Navidarks: Navidarks + In Front To Doom + D.H.A.R.M.A + The Skarlatas",
-   "bar": "La Esquina Rock Bar",
-   "fecha": "2026-12-04",
-   "hora": "20:30",
-   "cover": "₡3.000",
-   "flyer": "",
-   "fuente": "https://www.instagram.com/p/DgawLqjGHQQ/",
-   "direccion_display": "La Esquina Rock Bar, Heredia",
-   "region": "Heredia"
-  },
-  {
-   "banda": "La Experiencia — Tributo a Queen",
-   "bar": "Yellow Submarine Bar",
-   "fecha": "2026-12-04",
-   "hora": "21:15",
-   "cover": "₡4.000",
-   "flyer": "",
-   "fuente": "https://www.instagram.com/p/DgVkuGOiXUe/",
-   "direccion_display": "Yellow Submarine Bar, C.C. Plaza Los Colegios, Av 65, Moravia, San José",
-   "region": "San José"
-  },
   {
    "banda": "NOX Melodiam",
    "bar": "Cartago Ruins",
@@ -318,6 +212,18 @@
    "fuente": "https://www.bandsintown.com/es/e/108912399-endemia-at-mercadito-la-california",
    "hora": "15:00",
    "nota": "El Chopo Tico presenta: 30 años de UFO (punk tico), 15:00-22:00. UFO + Seka + El Guato + Tropa 56 + Wise Up + Deznuke + Endemia + Bastardos Oi! + Mala Fama en vivo. Fuentes: Gamma Digital 4-nov-2026 y Bandsintown.",
+   "region": "San José"
+  },
+  {
+   "banda": "Calibre 40 (Rock Pop 80's 90's)",
+   "bar": "Mini Taberna Rock",
+   "cover": "₡2.500",
+   "direccion_display": "Mini Taberna Rock, Gravilias, Desamparados",
+   "fecha": "2026-12-06",
+   "flyer": "",
+   "fuente": "https://facebook.com/100063661623738/posts/pfbid0GssHoggCv3x5dcjZWBRVbzLXhGSyEgHWSNruB1qgSAKndwtD2MvXoNRzxTmZTwHYl/",
+   "hora": "16:00",
+   "nota": "Tarde de Rock en vivo, clásicos rock-pop 80s/90s. Confirmado 5-dic por re-lectura del carrusel 'Afiches CHIVOS DICIEMBRE 2026' de Chivos Ticos (facebook-cli post read): flyer legible con fecha, hora, cover y contactos de la banda (FB calibre40cr, calibre40music@gmail.com). Precedente publicado: Vinilo 24.",
    "region": "San José"
   },
   {
@@ -741,6 +647,18 @@
    "fuente": "https://www.instagram.com/p/DgRo6ult1gf/",
    "hora": "20:00",
    "nota": "Showcase acústico en vivo, según el póster oficial de la banda.",
+   "region": "San José"
+  },
+  {
+   "banda": "SOFT VEIN",
+   "bar": "Amón Solar",
+   "cover": "",
+   "direccion_display": "Amón Solar, Calle 3, Av 9-11, Barrio Amón, San José",
+   "fecha": "2027-02-03",
+   "flyer": "",
+   "fuente": "https://www.bandsintown.com/es/v/10089598-amon-solar",
+   "hora": "19:00",
+   "nota": "Darkwave/post-punk en vivo (proyecto solista, gira 2027). Confirmado por Bandsintown (página del venue Amón Solar y listado San José): mié 3-feb-2027 19:00. Último día de la ventana de 60 días. Precedente publicado: Soft Damage (darkwave) 5-dic.",
    "region": "San José"
   }
  ],
@@ -1369,6 +1287,13 @@
   {
    "nombre": "Casa Felix",
    "direccion": "Casa Felix, La California, San José",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Mini Taberna Rock",
+   "direccion": "Mini Taberna Rock, Gravilias, Desamparados",
    "estilo": "",
    "telefono": "",
    "historial": []
