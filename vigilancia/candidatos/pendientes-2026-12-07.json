@@ -1,0 +1,136 @@
+{
+ "candidatos": [
+  {
+   "banda": "Concierto benéfico por Starview (bandas por anunciar)",
+   "bar": "Amón Solar",
+   "cover": "",
+   "direccion_display": "Amón Solar, Barrio Amón, San José",
+   "fecha": "2026-12-12",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgTRpt2vYu6/",
+   "hora": "",
+   "nota": "Revisado 7-dic: sigue sin cartel anunciado (el post original dice 'las bandas se anunciarán próximamente'; GAM Cultural no lista evento en Amón Solar el 12-dic). Vigilar el anuncio del cartel.",
+   "region": "San José"
+  },
+  {
+   "banda": "Concierto benéfico El Muro + Starview (bandas por anunciar)",
+   "bar": "El Muro",
+   "cover": "",
+   "direccion_display": "El Muro ArtPub & Comedy Club, San José",
+   "fecha": "2026-12-17",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgVexLOsy2d/",
+   "hora": "",
+   "nota": "Revisado 7-dic: sigue sin cartel; el post original era una convocatoria a bandas (WhatsApp 8996-2077). Sin rastro en web ni en GAM Cultural. Vigilar.",
+   "region": "San José"
+  },
+  {
+   "banda": "Fiesta navideña del rock 2026",
+   "bar": "",
+   "cover": "",
+   "direccion_display": "",
+   "fecha": "2026-12-12",
+   "flyer": "",
+   "fuente": "https://facebook.com/100063661623738/posts/pfbid0GssHoggCv3x5dcjZWBRVbzLXhGSyEgHWSNruB1qgSAKndwtD2MvXoNRzxTmZTwHYl/",
+   "hora": "19:00",
+   "nota": "Revisado 7-dic: el lugar sigue sin identificarse (flyer dice 'Lugar: COMIDA CARIBEÑA', sin resultados web para esas bandas). No publicable sin bar confirmado.",
+   "region": "San José"
+  },
+  {
+   "banda": "Mr Riff (Classic Rock Covers) — 5º aniversario Amistad Sobre Ruedas 506",
+   "bar": "Bar Restaurante Katmandu",
+   "cover": "₡2.000",
+   "direccion_display": "Bar Restaurante Katmandu, Tejar del Guarco, Cartago (100 m oeste y 50 m norte de Dekra)",
+   "fecha": "2026-12-20",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/reel/DgaYAMGpw1F/",
+   "hora": "12:00",
+   "nota": "Re-lectura 5-dic del carrusel Chivos Ticos: el flyer confirma 20-dic 12:00 MD, cover ₡2.000, 'MÚSICA EN VIVO, DJ, RIFAS, CONCURSOS'. DUDOSO: el '5to aniversario' del 20-dic NO es de Mr Riff, es del grupo motero Amistad Sobre Ruedas 506; Mr Riff es solo la banda en vivo de esa fiesta biker (hay DJ anunciado). Publicar solo si Josué acepta el formato fiesta biker con DJ.",
+   "region": "Cartago"
+  },
+  {
+   "banda": "Festival Santos Rock 2027 (cartel por revelar)",
+   "bar": "Rancho Turístico El Guayabal",
+   "cover": "₡10.000 – ₡16.000",
+   "direccion_display": "Rancho Turístico El Guayabal, Santa María de Dota",
+   "fecha": "2027-01-16",
+   "flyer": "",
+   "fuente": "https://latiqueteracr.com/producto/festival-santos-rock-2027/",
+   "hora": "12:00",
+   "nota": "Revisado 7-dic: La Tiquetera sigue diciendo 'El cartel completo se revela muy pronto'; Bandsintown ya muestra Cocofunka (16-ene 13:00) y Rana Bruja (16-ene 12:00) ligados al festival. Lugar FUERA DEL GAM (Dota). No se publica hasta que se revele el cartel y Josué decida si la cobertura incluye Los Santos.",
+   "region": "San José"
+  },
+  {
+   "banda": "LOUD: Concierto Pop Rock (Vocal Studio)",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "fecha": "2026-12-09",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1885294/loud-concierto-pop-rock",
+   "hora": "20:00",
+   "nota": "Revisado 7-dic: sigue anunciado (GAM Cultural y Maracuyá, mar 9-dic 20:00 Jazz Café Escazú). DUDOSO DE GÉNERO: pop rock, showcase de escuela. No se publica sin decisión de Josué.",
+   "region": "San José"
+  },
+  {
+   "banda": "Modska 30 años (con República Fortuna + Social + Mortal Kumbia)",
+   "bar": "Amon Solar",
+   "cover": "₡7.000",
+   "direccion_display": "Amon Solar, Barrio Amón, San José",
+   "fecha": "2026-12-13",
+   "flyer": "",
+   "fuente": "https://www.teletica.com/entretenimiento/modska-celebrara-30-anos-de-trayectoria-junto-a-bandas-amigas_421905",
+   "hora": "15:00",
+   "nota": "Revisado 7-dic: sigue anunciado (Teletica: dom 13-dic 15:00 Amón Solar, con República Fortuna, Social y Mortal Kumbia, ₡7.000). DUDOSO POR GÉNERO: ska (y Mortal Kumbia es cumbia). No se publica sin decisión expresa de Josué.",
+   "region": "San José"
+  },
+  {
+   "banda": "Tributo Duran Duran & Simply Red ('Wild Boys & Stars')",
+   "bar": "Jazz Café Escazú",
+   "cover": "₡12.500–₡15.000",
+   "direccion_display": "Jazz Café Escazú, San Rafael, Escazú",
+   "fecha": "2026-12-16",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1879512/duran-duran-simply-red-una-noche-para-volver-a-los-80-s",
+   "hora": "",
+   "nota": "DUDOSO POR GÉNERO: pop rock / new wave / soul, más suave que rock. Hora en conflicto: ficha GAM 14:00 vs texto del evento 20:00. No se publica sin decisión de Josué. Sin novedad el 5-dic.",
+   "region": "San José"
+  },
+  {
+   "banda": "Orquesta Filarmónica de Costa Rica — 'We Will Rock You, Lo mejor de Queen'",
+   "bar": "Teatro Popular Melico Salazar",
+   "cover": "₡26.000",
+   "direccion_display": "Teatro Popular Melico Salazar, San José",
+   "fecha": "2026-12-17",
+   "flyer": "",
+   "fuente": "https://observador.cr/que-suene-queen-la-filarmonica-despedira-el-2026-con-dos-noches-dedicadas-a-los-grandes-himnos-del-rock/",
+   "hora": "20:00",
+   "nota": "NUEVO 5-dic: tributo sinfónico a Queen por la Orquesta Filarmónica, jue 17 y vie 18-dic 20:00, ₡26.000, publitickets.com (confirmado por El Observador, La República y Periódico Gente). DUDOSO: concierto orquestal, no banda de rock en vivo. No se publica sin decisión de Josué. Teatro nuevo (no está en sources.json).",
+   "region": "San José"
+  },
+  {
+   "banda": "NegroFest (bandas por confirmar)",
+   "bar": "Ciudad Quesada",
+   "cover": "Preventa ₡3.500 / día del evento ₡4.000",
+   "direccion_display": "Ciudad Quesada, San Carlos",
+   "fecha": "2026-12-12",
+   "flyer": "",
+   "fuente": "https://facebook.com/100063661623738/posts/pfbid0GssHoggCv3x5dcjZWBRVbzLXhGSyEgHWSNruB1qgSAKndwtD2MvXoNRzxTmZTwHYl/",
+   "hora": "16:00",
+   "nota": "Revisado 7-dic: sin rastro en web (ni 'NegroFest' ni 'Clande Arte Rock' en Quesada). Quesada (San Carlos) está FUERA DEL GAM. Verificar lugar, bandas y si aplica la cobertura.",
+   "region": "Alajuela"
+  },
+  {
+   "banda": "Chivo Navideño (Colemesis + por confirmar)",
+   "bar": "",
+   "cover": "",
+   "direccion_display": "",
+   "fecha": "2026-12-19",
+   "flyer": "",
+   "fuente": "https://facebook.com/100063661623738/posts/pfbid0GssHoggCv3x5dcjZWBRVbzLXhGSyEgHWSNruB1qgSAKndwtD2MvXoNRzxTmZTwHYl/",
+   "hora": "",
+   "nota": "Revisado 7-dic: el lugar sigue sin conocerse; no hay rastro web de un chivo de Colemesis el 19-dic. No publicable sin bar confirmado.",
+   "region": "San José"
+  }
+ ]
+}

@@ -846,8 +846,8 @@
   },
   {
    "nombre": "Solocarne",
-   "facebook": "",
-   "nota": "Agregada 2026-11-10-tarde: banda tica de punk rock (desde 1995); tocó en Amon Solar (30 años, 15-nov) con Codefendants y Bufonic. Sin página de Facebook encontrada."
+   "facebook": "https://www.facebook.com/solocarnecr",
+   "nota": "Agregada 2026-11-10-tarde: banda tica de punk rock (desde 1995); tocó en Amon Solar (30 años, 15-nov) con Codefendants y Bufonic. Sin página de Facebook encontrada. FB confirmada 2026-12-07 (GAM Cultural, evento Tungas)."
   },
   {
    "nombre": "Codefendants",
@@ -1463,6 +1463,11 @@
    "nombre": "Askatasuna",
    "facebook": "https://www.facebook.com/askatasunacr",
    "nota": "Agregado 2026-12-02: ska / ska-punk; publicado por sí de Josué como excepción de género acotada (24 aniversario, Casa Felix 3-dic-2026)"
+  },
+  {
+   "nombre": "Reforma Protestante",
+   "facebook": null,
+   "nota": "Agregada 2026-12-07-tarde por regla (cartelera): punk rock, Metal y Fe, Auditorio Vida Abundante 2027-02-05; sin página encontrada"
   }
  ]
 }

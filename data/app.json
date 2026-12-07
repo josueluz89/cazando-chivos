@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:16:43-06:00",
+ "actualizado": "2026-12-07T15:13:34-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -8,54 +8,6 @@
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Navidad Metal Fest: Moikano + Gorilla Fun + Salt",
-   "bar": "MundoLoco El Chante",
-   "cover": "₡1.000 + juguete",
-   "direccion_display": "MundoLoco El Chante, San Pedro",
-   "fecha": "2026-12-06",
-   "flyer": "flyers/navidad-metal-fest-2026-12-06.jpg",
-   "fuente": "https://www.instagram.com/p/DgRo6ult1gf/",
-   "hora": "13:00",
-   "nota": "Hora según el póster oficial de la banda: 1:00 PM; Bandsintown indica 3:00 PM. Rock en vivo. Festival de Pactum Producciones; entrada ₡1.000 + juguete sin envolver (no bélico).",
-   "region": "San José"
-  },
-  {
-   "banda": "UFO 30 años: UFO + Seka + El Guato + Tropa 56 + Wise Up + Deznuke + Endemia + Bastardos Oi! + Mala Fama",
-   "bar": "Mercadito La California",
-   "cover": "",
-   "direccion_display": "Mercadito La California, Barrio La California, San José",
-   "fecha": "2026-12-06",
-   "flyer": "flyers/endemia-2026-12-06.jpg",
-   "fuente": "https://www.bandsintown.com/es/e/108912399-endemia-at-mercadito-la-california",
-   "hora": "15:00",
-   "nota": "El Chopo Tico presenta: 30 años de UFO (punk tico), 15:00-22:00. UFO + Seka + El Guato + Tropa 56 + Wise Up + Deznuke + Endemia + Bastardos Oi! + Mala Fama en vivo. Fuentes: Gamma Digital 4-nov-2026 y Bandsintown.",
-   "region": "San José"
-  },
-  {
-   "banda": "Calibre 40 (Rock Pop 80's 90's)",
-   "bar": "Mini Taberna Rock",
-   "cover": "₡2.500",
-   "direccion_display": "Mini Taberna Rock, Gravilias, Desamparados",
-   "fecha": "2026-12-06",
-   "flyer": "flyers/calibre-40-2026-12-06.jpg",
-   "fuente": "https://facebook.com/100063661623738/posts/pfbid0GssHoggCv3x5dcjZWBRVbzLXhGSyEgHWSNruB1qgSAKndwtD2MvXoNRzxTmZTwHYl/",
-   "hora": "16:00",
-   "nota": "Tarde de Rock en vivo, clásicos rock-pop 80s/90s. Confirmado 5-dic por re-lectura del carrusel 'Afiches CHIVOS DICIEMBRE 2026' de Chivos Ticos (facebook-cli post read): flyer legible con fecha, hora, cover y contactos de la banda (FB calibre40cr, calibre40music@gmail.com). Precedente publicado: Vinilo 24.",
-   "region": "San José"
-  },
-  {
-   "banda": "KREATOR y DIMMU BORGIR — The Grand Karmageddon",
-   "bar": "Palacio de los Deportes",
-   "fecha": "2026-12-06",
-   "hora": "20:00",
-   "cover": "General ₡37,000 / Preferencial ₡47,000 / VIP ₡52,000",
-   "flyer": "flyers/kreator-y-dimmu-borgir-the-grand-karmageddon-2026-12-06.jpg",
-   "direccion_display": "Palacio de los Deportes, Heredia",
-   "region": "Heredia",
-   "fuente": "https://eleven-to.com/product/kreator-y-dimmu-borgir-the-grand-karmageddon/",
-   "entradas": "Fecha única en Centroamérica. Apertura de puertas 18:00."
-  },
   {
    "banda": "Tributo a BUNBURY (Secuencia)",
    "bar": "Jazz Café",
@@ -238,6 +190,18 @@
    "nota": "El flyer no nombra a la banda ejecutante."
   },
   {
+   "banda": "Whitecross & MKL — Noche especial",
+   "bar": "Auditorio Vida Abundante",
+   "cover": "",
+   "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
+   "fecha": "2026-12-13",
+   "flyer": "flyers/whitecross-mkl-noche-especial-2026-12-13.jpg",
+   "fuente": "https://www.gamcultural.com/cr/events/1769861/whitecross-mkl-en-concierto-noche-especial",
+   "hora": "18:00",
+   "nota": "Metal y Fe: cierre de año, Whitecross + MKL en concierto; entrada por confirmar ('Pronto mas información'). Show distinto del Whitecross & MKL del 20-dic en el mismo auditorio.",
+   "region": "San José"
+  },
+  {
    "banda": "Riff and Toys: Rotten Layer + Suplicio + Neurosis + Desorden",
    "bar": "Tempo Restaurante",
    "fecha": "2026-12-17",
@@ -383,6 +347,18 @@
    "region": "San José"
   },
   {
+   "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
+   "bar": "Oasis",
+   "cover": "",
+   "direccion_display": "Oasis, San Pedro",
+   "fecha": "2027-01-16",
+   "flyer": "",
+   "fuente": "https://subterraneoamerical.com/nomat-presenta-suenos-y-sombras/",
+   "hora": "Por confirmar",
+   "nota": "Punk rock melódico; presentación del EP Sueños y Sombras con SoloCarne como invitada; hora y más bandas por anunciar.",
+   "region": "San José"
+  },
+  {
    "banda": "Avatar",
    "bar": "Pepper's Club",
    "cover": "",
@@ -489,6 +465,18 @@
    "fuente": "https://www.bandsintown.com/es/v/10089598-amon-solar",
    "hora": "19:00",
    "nota": "Darkwave/post-punk en vivo (proyecto solista, gira 2027). Confirmado por Bandsintown (página del venue Amón Solar y listado San José): mié 3-feb-2027 19:00. Último día de la ventana de 60 días. Precedente publicado: Soft Damage (darkwave) 5-dic.",
+   "region": "San José"
+  },
+  {
+   "banda": "REFORMA PROTESTANTE — Punk Rock",
+   "bar": "Auditorio Vida Abundante",
+   "cover": "Gratis",
+   "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
+   "fecha": "2027-02-05",
+   "flyer": "flyers/reforma-protestante-punk-rock-2027-02-05.jpg",
+   "fuente": "https://www.gamcultural.com/cr/events/1874721/reforma-protestante-punk-rock",
+   "hora": "19:00",
+   "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
    "region": "San José"
   }
  ],

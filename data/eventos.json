@@ -1,28 +1,5 @@
 [
  {
-  "banda": "Niña Lobo + A Su Ladera",
-  "bar": "Bar Starview",
-  "cover": "",
-  "direccion_display": "La Línea, Barrio Otoya, San José",
-  "fecha": "2026-10-22",
-  "flyer": "flyers/niña-lobo-a-su-ladera-2026-10-22.jpg",
-  "fuente": "https://www.bandsintown.com/es/e/109055367-nina-lobo-at-la-linea-restaurant-and-bar",
-  "hora": "20:00",
-  "region": "San José"
- },
- {
-  "banda": "Diesel Rock CR — Night of the Damned (Halloween Sessions)",
-  "bar": "Teatro Espressivo",
-  "cover": "¢12.500",
-  "direccion_display": "Teatro Espressivo, Momentum Pinares, Curridabat",
-  "fecha": "2026-10-22",
-  "flyer": "flyers/diesel-rock-cr-night-of-the-damned-halloween-sessions-2026-10-22.jpg",
-  "fuente": "https://boleteria.espressivo.cr/eventperformances.asp?evt=521",
-  "hora": "20:00",
-  "nota": "Única presentación; repertorio rock + ambientación Halloween. Precio IVA y cargos incluidos.",
-  "region": "San José"
- },
- {
   "banda": "SEKA | Desorden Siniestro | Adrián Poveda",
   "bar": "Amon Solar",
   "cover": "",
@@ -1658,6 +1635,18 @@
   "nota": "El flyer no nombra a la banda ejecutante."
  },
  {
+  "banda": "Whitecross & MKL — Noche especial",
+  "bar": "Auditorio Vida Abundante",
+  "cover": "",
+  "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
+  "fecha": "2026-12-13",
+  "flyer": "flyers/whitecross-mkl-noche-especial-2026-12-13.jpg",
+  "fuente": "https://www.gamcultural.com/cr/events/1769861/whitecross-mkl-en-concierto-noche-especial",
+  "hora": "18:00",
+  "nota": "Metal y Fe: cierre de año, Whitecross + MKL en concierto; entrada por confirmar ('Pronto mas información'). Show distinto del Whitecross & MKL del 20-dic en el mismo auditorio.",
+  "region": "San José"
+ },
+ {
   "banda": "Riff and Toys: Rotten Layer + Suplicio + Neurosis + Desorden",
   "bar": "Tempo Restaurante",
   "fecha": "2026-12-17",
@@ -1803,6 +1792,18 @@
   "region": "San José"
  },
  {
+  "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
+  "bar": "Oasis",
+  "cover": "",
+  "direccion_display": "Oasis, San Pedro",
+  "fecha": "2027-01-16",
+  "flyer": "",
+  "fuente": "https://subterraneoamerical.com/nomat-presenta-suenos-y-sombras/",
+  "hora": "",
+  "nota": "Punk rock melódico; presentación del EP Sueños y Sombras con SoloCarne como invitada; hora y más bandas por anunciar.",
+  "region": "San José"
+ },
+ {
   "banda": "Avatar",
   "bar": "Pepper's Club",
   "cover": "",
@@ -1909,6 +1910,18 @@
   "fuente": "https://www.bandsintown.com/es/v/10089598-amon-solar",
   "hora": "19:00",
   "nota": "Darkwave/post-punk en vivo (proyecto solista, gira 2027). Confirmado por Bandsintown (página del venue Amón Solar y listado San José): mié 3-feb-2027 19:00. Último día de la ventana de 60 días. Precedente publicado: Soft Damage (darkwave) 5-dic.",
+  "region": "San José"
+ },
+ {
+  "banda": "REFORMA PROTESTANTE — Punk Rock",
+  "bar": "Auditorio Vida Abundante",
+  "cover": "Gratis",
+  "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
+  "fecha": "2027-02-05",
+  "flyer": "flyers/reforma-protestante-punk-rock-2027-02-05.jpg",
+  "fuente": "https://www.gamcultural.com/cr/events/1874721/reforma-protestante-punk-rock",
+  "hora": "19:00",
+  "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
   "region": "San José"
  }
 ]
