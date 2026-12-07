@@ -1,27 +1,35 @@
-# Vigilancia 20261206-2220 (2x/dia)
+# Vigilancia 20261207-0753 (2x/dia)
 
-Novedades: 3 | Fuentes pendientes: 56
+Novedades: 5 | Fuentes pendientes: 56
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-7855d942.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-fcdd458a.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-08a99769.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-4911bde0.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-7db738b9.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-bd88c2d1.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261206-2220/mercadito-la-california-628e4aad.png
+  - Imagen original: candidatos/20261207-0753/mercadito-la-california-fcc6d400.jpg
+  - Imagen original: candidatos/20261207-0753/mercadito-la-california-628e4aad.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261206-2220/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-ab796e15.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-e003131b.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-f4861e7a.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-5a41518b.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-735f596d.jpg
+  - Imagen original: candidatos/20261207-0753/anfiteatro-imperial-parque-viva-d37ac2b0.jpg
+
+## Music Factory
+- Fuente: https://musicfactorycr.com | Tipo: cambio_detectado
+- Titulo: Music Factory CR - 3 Restaurantes y Música en Vivo
+  - Imagen original: candidatos/20261207-0753/music-factory-582009bd.jpg
 
 ## CIC ANDE (Anfiteatro)
 - Fuente: https://www.ande.cr/ | Tipo: fuente_caida
 - Detalle: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
+
+## Palacio de los Deportes
+- Fuente: https://www.heredia.go.cr/ | Tipo: fuente_caida
+- Detalle: TimeoutError: The read operation timed out
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual

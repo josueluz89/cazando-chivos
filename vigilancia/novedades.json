@@ -1,5 +1,5 @@
 {
- "stamp": "20261206-2220",
+ "stamp": "20261207-0753",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,15 +7,8 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261206-2220/mercadito-la-california-7855d942.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-fcdd458a.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-08a99769.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-6cde7c7b.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-4911bde0.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-7db738b9.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-bd88c2d1.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-6f70f3ee.jpg",
-    "candidatos/20261206-2220/mercadito-la-california-628e4aad.png"
+    "candidatos/20261207-0753/mercadito-la-california-fcc6d400.jpg",
+    "candidatos/20261207-0753/mercadito-la-california-628e4aad.png"
    ]
   },
   {
@@ -24,7 +17,22 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261206-2220/anfiteatro-imperial-parque-viva-9b72d5f7.jpg"
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-9b72d5f7.jpg",
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-ab796e15.jpg",
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-e003131b.jpg",
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-f4861e7a.jpg",
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-5a41518b.jpg",
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-735f596d.jpg",
+    "candidatos/20261207-0753/anfiteatro-imperial-parque-viva-d37ac2b0.jpg"
+   ]
+  },
+  {
+   "bar": "Music Factory",
+   "fuente": "https://musicfactorycr.com",
+   "tipo": "cambio_detectado",
+   "titulo": "Music Factory CR - 3 Restaurantes y Música en Vivo",
+   "imagenes": [
+    "candidatos/20261207-0753/music-factory-582009bd.jpg"
    ]
   },
   {
@@ -32,6 +40,12 @@
    "fuente": "https://www.ande.cr/",
    "tipo": "fuente_caida",
    "detalle": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+  },
+  {
+   "bar": "Palacio de los Deportes",
+   "fuente": "https://www.heredia.go.cr/",
+   "tipo": "fuente_caida",
+   "detalle": "TimeoutError: The read operation timed out"
   }
  ],
  "pendientes": [
