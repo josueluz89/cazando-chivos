@@ -1,5 +1,5 @@
 {
- "stamp": "20261208-0416",
+ "stamp": "20261208-1049",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,16 +7,16 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261208-0416/mercadito-la-california-7db738b9.jpg",
-    "candidatos/20261208-0416/mercadito-la-california-6f70f3ee.jpg",
-    "candidatos/20261208-0416/mercadito-la-california-6cde7c7b.jpg",
-    "candidatos/20261208-0416/mercadito-la-california-29e378c4.png",
-    "candidatos/20261208-0416/mercadito-la-california-b7927ad7.png",
-    "candidatos/20261208-0416/mercadito-la-california-f0a5c568.png",
-    "candidatos/20261208-0416/mercadito-la-california-e832d9f8.png",
-    "candidatos/20261208-0416/mercadito-la-california-a8205238.png",
-    "candidatos/20261208-0416/mercadito-la-california-a82bcebe.png",
-    "candidatos/20261208-0416/mercadito-la-california-e56144b6.png"
+    "candidatos/20261208-1049/mercadito-la-california-6f70f3ee.jpg",
+    "candidatos/20261208-1049/mercadito-la-california-7db738b9.jpg",
+    "candidatos/20261208-1049/mercadito-la-california-6cde7c7b.jpg",
+    "candidatos/20261208-1049/mercadito-la-california-29e378c4.png",
+    "candidatos/20261208-1049/mercadito-la-california-b7927ad7.png",
+    "candidatos/20261208-1049/mercadito-la-california-f0a5c568.png",
+    "candidatos/20261208-1049/mercadito-la-california-e832d9f8.png",
+    "candidatos/20261208-1049/mercadito-la-california-a8205238.png",
+    "candidatos/20261208-1049/mercadito-la-california-a82bcebe.png",
+    "candidatos/20261208-1049/mercadito-la-california-e56144b6.png"
    ]
   },
   {
@@ -24,13 +24,6 @@
    "fuente": "https://www.eticket.cr",
    "tipo": "cambio_detectado",
    "titulo": "",
-   "imagenes": []
-  },
-  {
-   "bar": "Music Factory",
-   "fuente": "https://musicfactorycr.com",
-   "tipo": "cambio_detectado",
-   "titulo": "Music Factory CR - 3 Restaurantes y Música en Vivo",
    "imagenes": []
   },
   {
