@@ -1,20 +1,20 @@
-# Vigilancia 20261208-1049 (2x/dia)
+# Vigilancia 20261209-0116 (2x/dia)
 
 Novedades: 4 | Fuentes pendientes: 56
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-7db738b9.jpg
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-29e378c4.png
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-b7927ad7.png
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-f0a5c568.png
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-e832d9f8.png
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-a8205238.png
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-a82bcebe.png
-  - Imagen original: candidatos/20261208-1049/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-6cde7c7b.jpg
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-6f70f3ee.jpg
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-f0a5c568.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-a8205238.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-a82bcebe.png
+  - Imagen original: candidatos/20261209-0116/mercadito-la-california-e832d9f8.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
@@ -24,8 +24,8 @@ Novedades: 4 | Fuentes pendientes: 56
 - Detalle: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Palacio de los Deportes
-- Fuente: https://www.heredia.go.cr/ | Tipo: fuente_caida
-- Detalle: TimeoutError: The read operation timed out
+- Fuente: https://www.heredia.go.cr/ | Tipo: cambio_detectado
+- Titulo: Portal Municipalidad de Heredia
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
