@@ -1,52 +1,5 @@
 [
  {
-  "banda": "SEKA | Desorden Siniestro | Adrián Poveda",
-  "bar": "Amon Solar",
-  "cover": "",
-  "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-  "fecha": "2026-10-23",
-  "flyer": "",
-  "fuente": "https://www.gamcultural.com/cr/events/1356950/twin-tribes",
-  "hora": "19:00",
-  "nota": "Punk tico (Seka) en vivo. Hora 19:00 explícita en GAM Cultural.",
-  "region": "San José"
- },
- {
-  "banda": "Crypt Monarch + AVERSION (Total Doom Vol. 2, presenta MORBID SOUND)",
-  "bar": "Bar Starview",
-  "cover": "₡5,000",
-  "direccion_display": "La Línea, Barrio Otoya, San José",
-  "fecha": "2026-10-23",
-  "flyer": "flyers/crypt-monarch-aversion-total-doom-vol-2-presenta-morbid-sound-2026-10-23.jpg",
-  "fuente": "https://www.bandsintown.com/es/e/108806932-crypt-monarch-at-la-linea-restaurant-and-bar",
-  "hora": "20:00",
-  "region": "San José"
- },
- {
-  "banda": "The Glorious Bastards CR + Bad Moon (tributo a Creedence Clearwater Revival)",
-  "bar": "Mangisfera",
-  "fecha": "2026-10-24",
-  "hora": "20:00",
-  "flyer": "flyers/badmoon-tour.jpg",
-  "direccion_display": "Grecia",
-  "region": "Alajuela",
-  "cover": "₡5000",
-  "fuente": "https://www.facebook.com/events/1768115011137905/"
- },
- {
-  "banda": "Homel Lewis",
-  "bar": "El Corsa",
-  "fecha": "2026-10-24",
-  "hora": "20:30",
-  "cover": "",
-  "flyer": "",
-  "formato": "solista",
-  "rama": "chivo_en_solista",
-  "fuente": "https://facebook.com/100000918916945/posts/pfbid026fGdAzppT6Hzak3a1qR36dFhK5v8Ei1QbKd5FfWQxWmjJsMp2hMi9DdB54j3khqjl/",
-  "direccion_display": "Calle de la Amargura, San Pedro, Montes de Oca",
-  "region": "San José"
- },
- {
   "banda": "Acústico en el Boulevard: Pesacabal + Descafeinados + LANNN + NOX Melodiam",
   "bar": "Cartago Ruins",
   "cover": "",
@@ -1815,6 +1768,18 @@
   "hora": "18:30",
   "nota": "Confirmado por Bandsintown: Avatar (metal, Suecia) en Pepper's Club.",
   "region": "San José"
+ },
+ {
+  "banda": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
+  "bar": "Jazz Café Escazú",
+  "fecha": "2027-01-20",
+  "hora": "20:00",
+  "cover": "₡6.000",
+  "flyer": "flyers/el-rito-soda-stereo-20-años-de-gira-me-verás-volver-tributo-a-soda-stereo-2027-01-20.png",
+  "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+  "region": "San José",
+  "fuente": "https://www.gamcultural.com/cr/events/1897700/soda-stereo-20-anos-de-gira-me-veras-volver",
+  "nota": "Reservaciones WA 8404-2923"
  },
  {
   "banda": "Evergreen Terrace",

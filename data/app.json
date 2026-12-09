@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T15:13:34-06:00",
+ "actualizado": "2026-12-09T15:10:21-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -370,6 +370,18 @@
    "hora": "18:30",
    "nota": "Confirmado por Bandsintown: Avatar (metal, Suecia) en Pepper's Club.",
    "region": "San José"
+  },
+  {
+   "banda": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
+   "bar": "Jazz Café Escazú",
+   "fecha": "2027-01-20",
+   "hora": "20:00",
+   "cover": "₡6.000",
+   "flyer": "flyers/el-rito-soda-stereo-20-años-de-gira-me-verás-volver-tributo-a-soda-stereo-2027-01-20.png",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "region": "San José",
+   "fuente": "https://www.gamcultural.com/cr/events/1897700/soda-stereo-20-anos-de-gira-me-veras-volver",
+   "nota": "Reservaciones WA 8404-2923"
   },
   {
    "banda": "Evergreen Terrace",
