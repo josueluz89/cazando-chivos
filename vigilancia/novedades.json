@@ -1,30 +1,30 @@
 {
- "stamp": "20261210-0540",
+ "stamp": "20261210-1418",
  "novedades": [
-  {
-   "bar": "Mercadito La California",
-   "fuente": "https://starticket.cr",
-   "tipo": "cambio_detectado",
-   "titulo": "",
-   "imagenes": [
-    "candidatos/20261210-0540/mercadito-la-california-304f512a.png",
-    "candidatos/20261210-0540/mercadito-la-california-6cde7c7b.jpg",
-    "candidatos/20261210-0540/mercadito-la-california-6f70f3ee.jpg",
-    "candidatos/20261210-0540/mercadito-la-california-7db738b9.jpg",
-    "candidatos/20261210-0540/mercadito-la-california-29e378c4.png",
-    "candidatos/20261210-0540/mercadito-la-california-b7927ad7.png",
-    "candidatos/20261210-0540/mercadito-la-california-f0a5c568.png",
-    "candidatos/20261210-0540/mercadito-la-california-e56144b6.png",
-    "candidatos/20261210-0540/mercadito-la-california-a8205238.png",
-    "candidatos/20261210-0540/mercadito-la-california-e832d9f8.png"
-   ]
-  },
   {
    "bar": "Anfiteatro Imperial (Parque Viva)",
    "fuente": "https://www.eticket.cr",
    "tipo": "cambio_detectado",
    "titulo": "",
-   "imagenes": []
+   "imagenes": [
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-9b72d5f7.jpg",
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-e53b27be.jpg",
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-9ff5515c.jpg",
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-8ba356e6.png",
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-d37ac2b0.jpg",
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-2c38e756.jpg",
+    "candidatos/20261210-1418/anfiteatro-imperial-parque-viva-ce0a70ae.jpg"
+   ]
+  },
+  {
+   "bar": "Music Factory",
+   "fuente": "https://musicfactorycr.com",
+   "tipo": "cambio_detectado",
+   "titulo": "Music Factory CR - 3 Restaurantes y Música en Vivo",
+   "imagenes": [
+    "candidatos/20261210-1418/music-factory-0ea87f61.jpg",
+    "candidatos/20261210-1418/music-factory-b590d98c.jpg"
+   ]
   },
   {
    "bar": "CIC ANDE (Anfiteatro)",
