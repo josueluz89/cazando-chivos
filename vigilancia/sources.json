@@ -431,6 +431,12 @@
    "web": null,
    "facebook": null,
    "instagram": null
+  },
+  {
+   "bar": "Bar Barbudos",
+   "web": null,
+   "facebook": null,
+   "instagram": null
   }
  ],
  "personas": [
@@ -1468,6 +1474,11 @@
    "nombre": "Reforma Protestante",
    "facebook": null,
    "nota": "Agregada 2026-12-07-tarde por regla (cartelera): punk rock, Metal y Fe, Auditorio Vida Abundante 2027-02-05; sin página encontrada"
+  },
+  {
+   "nombre": "Senda'91",
+   "facebook": null,
+   "nota": "Tributo a Héroes del Silencio/Bunbury (full banda). Agregada 2026-12-10; sin página encontrada en la web."
   }
  ]
 }

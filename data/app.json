@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T15:10:21-06:00",
+ "actualizado": "2026-12-10T15:12:43-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -166,6 +166,17 @@
    "nota": "Chivo del Clan Agotaras. Heavy metal costarricense en vivo."
   },
   {
+   "banda": "Senda'91 — Tributo a Héroes del Silencio",
+   "bar": "Bar Barbudos",
+   "cover": "₡5.000 preventa / ₡6.000 día del evento",
+   "direccion_display": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
+   "fecha": "2026-12-12",
+   "flyer": "flyers/senda-91-tributo-a-heroes-del-silencio-2026-12-12.jpg",
+   "fuente": "https://www.gamcultural.com/cr/events/1897919/senda-91-tributo-a-heroes-del-silencio",
+   "hora": "20:30",
+   "region": "Cartago"
+  },
+  {
    "banda": "Gorilla Fun",
    "bar": "Bar Starview",
    "cover": "",
@@ -258,6 +269,17 @@
    "fuente": "https://latiqueteracr.com/producto/fiesta-navidena-de-mentados/",
    "hora": "20:00",
    "nota": "Fiesta Navideña con Ara Macao como artista invitado. Entradas en latiqueteracr.com.",
+   "region": "San José"
+  },
+  {
+   "banda": "Senda'91 — Especial Bunbury & Héroes del Silencio",
+   "bar": "Club Oasis",
+   "cover": "₡4.000 preventa / ₡6.000 día del evento",
+   "direccion_display": "Oasis, La Calle, Calle 61, San Pedro, Montes de Oca",
+   "fecha": "2026-12-19",
+   "flyer": "flyers/senda-91-especial-bunbury-heroes-del-silencio-2026-12-19.jpg",
+   "fuente": "https://www.gamcultural.com/cr/events/1898383/senda-91-tributo-a-bunbury-y-heroes-del-silencio-en-bar-oasis",
+   "hora": "21:00",
    "region": "San José"
   },
   {
@@ -1124,6 +1146,13 @@
   {
    "nombre": "Mini Taberna Rock",
    "direccion": "Mini Taberna Rock, Gravilias, Desamparados",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Bar Barbudos",
+   "direccion": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
    "estilo": "",
    "telefono": "",
    "historial": []

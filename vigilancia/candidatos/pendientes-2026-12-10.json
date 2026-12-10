@@ -1,0 +1,40 @@
+{
+ "candidatos": [
+  {
+   "banda": "Orquesta Filarmónica de Costa Rica — 'We Will Rock You, Lo mejor de Queen' (2ª función)",
+   "bar": "Teatro Popular Melico Salazar",
+   "cover": "₡26.000",
+   "direccion_display": "Teatro Popular Melico Salazar, San José",
+   "fecha": "2026-12-18",
+   "flyer": "",
+   "fuente": "https://www.larepublica.net/filarmonica-tributo-a-queen/",
+   "hora": "20:00",
+   "nota": "Novedad 10-dic: segunda función el 18-dic además de la del 17-dic ya pendiente. Sigue dudoso: formato orquestal, no banda de rock en vivo. No se publica sin decisión de Josué.",
+   "region": "San José"
+  },
+  {
+   "banda": "Comics (por confirmar)",
+   "bar": "La Casa del Rock",
+   "cover": "",
+   "direccion_display": "La Casa del Rock, Cartago",
+   "fecha": "2026-12-12",
+   "flyer": "",
+   "fuente": "https://www.facebook.com/reel/1680522770202434/",
+   "hora": "",
+   "nota": "Detectado 10-dic en reel de Miguel La Máquina Del Rock (8-dic): evento 12-dic en La Casa del Rock, Cartago, con Comics. Sin hora, cover ni confirmación web. No publicable hasta confirmar datos.",
+   "region": "Cartago"
+  },
+  {
+   "banda": "Porteñita Classic (banda por confirmar)",
+   "bar": "La Porteñita",
+   "cover": "",
+   "direccion_display": "Moravia",
+   "fecha": "2026-12-20",
+   "flyer": "",
+   "fuente": "https://www.facebook.com/reel/1680522770202434/",
+   "hora": "",
+   "nota": "Mencionado 10-dic en el mismo reel: 'Porteñita Classic' 20-dic en Moravia. Sin banda, hora ni confirmación web. No publicable hasta confirmar.",
+   "region": "San José"
+  }
+ ]
+}

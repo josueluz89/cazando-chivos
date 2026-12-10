@@ -1,40 +1,5 @@
 [
  {
-  "banda": "Acústico en el Boulevard: Pesacabal + Descafeinados + LANNN + NOX Melodiam",
-  "bar": "Cartago Ruins",
-  "cover": "",
-  "direccion_display": "Boulevard de Cartago, a un costado de la Municipalidad, Cartago",
-  "fecha": "2026-10-25",
-  "flyer": "flyers/acústico-en-el-boulevard-pesacabal-descafeinados-lannn-nox-melodiam-2026-10-25.jpg",
-  "fuente": "https://www.bandsintown.com/es/e/109045409-descafeinados-at-cartago-ruins",
-  "hora": "13:00",
-  "region": "Cartago"
- },
- {
-  "banda": "Ploho (post-punk, Rusia)",
-  "bar": "Amon Solar",
-  "fecha": "2026-10-25",
-  "hora": "19:00",
-  "cover": "",
-  "flyer": "flyers/ploho-post-punk-rusia-2026-10-25.jpg",
-  "direccion_display": "Calle 3, Barrio Amón, San José",
-  "region": "San José",
-  "fuente": "https://gosconcerts.com/ploho/",
-  "entradas": "Gira por Latinoamérica 2026 de la banda siberiana de post-punk."
- },
- {
-  "banda": "Gorilla Fun + bandas invitadas",
-  "bar": "La Esquina Rock Bar",
-  "cover": "",
-  "direccion_display": "La Esquina Rock Bar, Heredia",
-  "fecha": "2026-10-25",
-  "flyer": "flyers/gorilla-fun-bandas-invitadas-2026-10-25.jpg",
-  "fuente": "https://www.bandsintown.com/es/e/108973923-gorilla-fun-at-esquina-rock-bar",
-  "hora": "20:00",
-  "nota": "GORILLA FUN LIVE: 4 bandas en tarima, cumpleaños de Gerson, entrada gratis. Rock en vivo confirmado.",
-  "region": "Heredia"
- },
- {
   "banda": "Enrique Bunbury",
   "bar": "Anfiteatro Imperial (Parque Viva)",
   "cover": "",
@@ -1564,6 +1529,17 @@
   "nota": "Chivo del Clan Agotaras. Heavy metal costarricense en vivo."
  },
  {
+  "banda": "Senda'91 — Tributo a Héroes del Silencio",
+  "bar": "Bar Barbudos",
+  "cover": "₡5.000 preventa / ₡6.000 día del evento",
+  "direccion_display": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
+  "fecha": "2026-12-12",
+  "flyer": "flyers/senda-91-tributo-a-heroes-del-silencio-2026-12-12.jpg",
+  "fuente": "https://www.gamcultural.com/cr/events/1897919/senda-91-tributo-a-heroes-del-silencio",
+  "hora": "20:30",
+  "region": "Cartago"
+ },
+ {
   "banda": "Gorilla Fun",
   "bar": "Bar Starview",
   "cover": "",
@@ -1656,6 +1632,17 @@
   "fuente": "https://latiqueteracr.com/producto/fiesta-navidena-de-mentados/",
   "hora": "20:00",
   "nota": "Fiesta Navideña con Ara Macao como artista invitado. Entradas en latiqueteracr.com.",
+  "region": "San José"
+ },
+ {
+  "banda": "Senda'91 — Especial Bunbury & Héroes del Silencio",
+  "bar": "Club Oasis",
+  "cover": "₡4.000 preventa / ₡6.000 día del evento",
+  "direccion_display": "Oasis, La Calle, Calle 61, San Pedro, Montes de Oca",
+  "fecha": "2026-12-19",
+  "flyer": "flyers/senda-91-especial-bunbury-heroes-del-silencio-2026-12-19.jpg",
+  "fuente": "https://www.gamcultural.com/cr/events/1898383/senda-91-tributo-a-bunbury-y-heroes-del-silencio-en-bar-oasis",
+  "hora": "21:00",
   "region": "San José"
  },
  {
