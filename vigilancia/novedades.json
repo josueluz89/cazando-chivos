@@ -1,5 +1,5 @@
 {
- "stamp": "20261209-1106",
+ "stamp": "20261210-0540",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,16 +7,16 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261209-1106/mercadito-la-california-304f512a.png",
-    "candidatos/20261209-1106/mercadito-la-california-6cde7c7b.jpg",
-    "candidatos/20261209-1106/mercadito-la-california-7db738b9.jpg",
-    "candidatos/20261209-1106/mercadito-la-california-6f70f3ee.jpg",
-    "candidatos/20261209-1106/mercadito-la-california-29e378c4.png",
-    "candidatos/20261209-1106/mercadito-la-california-b7927ad7.png",
-    "candidatos/20261209-1106/mercadito-la-california-f0a5c568.png",
-    "candidatos/20261209-1106/mercadito-la-california-e56144b6.png",
-    "candidatos/20261209-1106/mercadito-la-california-a8205238.png",
-    "candidatos/20261209-1106/mercadito-la-california-e832d9f8.png"
+    "candidatos/20261210-0540/mercadito-la-california-304f512a.png",
+    "candidatos/20261210-0540/mercadito-la-california-6cde7c7b.jpg",
+    "candidatos/20261210-0540/mercadito-la-california-6f70f3ee.jpg",
+    "candidatos/20261210-0540/mercadito-la-california-7db738b9.jpg",
+    "candidatos/20261210-0540/mercadito-la-california-29e378c4.png",
+    "candidatos/20261210-0540/mercadito-la-california-b7927ad7.png",
+    "candidatos/20261210-0540/mercadito-la-california-f0a5c568.png",
+    "candidatos/20261210-0540/mercadito-la-california-e56144b6.png",
+    "candidatos/20261210-0540/mercadito-la-california-a8205238.png",
+    "candidatos/20261210-0540/mercadito-la-california-e832d9f8.png"
    ]
   },
   {
@@ -27,23 +27,10 @@
    "imagenes": []
   },
   {
-   "bar": "Fulcro Gastro Bar",
-   "fuente": "https://linktr.ee/fulcrogastrobar",
-   "tipo": "cambio_detectado",
-   "titulo": "@fulcrogastrobarr Official: TikTok, Instagram, Facebook | Linktree",
-   "imagenes": []
-  },
-  {
    "bar": "CIC ANDE (Anfiteatro)",
    "fuente": "https://www.ande.cr/",
    "tipo": "fuente_caida",
    "detalle": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-  },
-  {
-   "bar": "Palacio de los Deportes",
-   "fuente": "https://www.heredia.go.cr/",
-   "tipo": "fuente_caida",
-   "detalle": "TimeoutError: The read operation timed out"
   }
  ],
  "pendientes": [
