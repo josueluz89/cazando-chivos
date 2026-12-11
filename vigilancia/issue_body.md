@@ -1,27 +1,23 @@
-# Vigilancia 20261210-1418 (2x/dia)
+# Vigilancia 20261211-0735 (2x/dia)
 
-Novedades: 3 | Fuentes pendientes: 56
+Novedades: 2 | Fuentes pendientes: 57
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
+
+## Mercadito La California
+- Fuente: https://starticket.cr | Tipo: cambio_detectado
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-304f512a.png
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-6f70f3ee.jpg
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-6cde7c7b.jpg
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-f0a5c568.png
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-a8205238.png
+  - Imagen original: candidatos/20261211-0735/mercadito-la-california-cbd1e549.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-e53b27be.jpg
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-9ff5515c.jpg
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-8ba356e6.png
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-d37ac2b0.jpg
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-2c38e756.jpg
-  - Imagen original: candidatos/20261210-1418/anfiteatro-imperial-parque-viva-ce0a70ae.jpg
-
-## Music Factory
-- Fuente: https://musicfactorycr.com | Tipo: cambio_detectado
-- Titulo: Music Factory CR - 3 Restaurantes y Música en Vivo
-  - Imagen original: candidatos/20261210-1418/music-factory-0ea87f61.jpg
-  - Imagen original: candidatos/20261210-1418/music-factory-b590d98c.jpg
-
-## CIC ANDE (Anfiteatro)
-- Fuente: https://www.ande.cr/ | Tipo: fuente_caida
-- Detalle: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
@@ -80,3 +76,4 @@ Novedades: 3 | Fuentes pendientes: 56
 - Mechas Rock Bar: FB/IG configurado pero requiere token o revision manual
 - La Pista Classics: FB/IG configurado pero requiere token o revision manual
 - El Sótano (Amón Solar): sin fuente web, revision manual o WhatsApp
+- Bar Barbudos: sin fuente web, revision manual o WhatsApp
