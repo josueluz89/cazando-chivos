@@ -1,27 +1,27 @@
-# Vigilancia 20261211-1454 (2x/dia)
+# Vigilancia 20261212-0739 (2x/dia)
 
 Novedades: 3 | Fuentes pendientes: 57
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-6cde7c7b.jpg
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-6f70f3ee.jpg
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-7db738b9.jpg
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-304f512a.png
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-29e378c4.png
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-b7927ad7.png
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-e56144b6.png
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-f0a5c568.png
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-a8205238.png
-  - Imagen original: candidatos/20261211-1454/mercadito-la-california-2b8f49fc.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-6cde7c7b.jpg
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-304f512a.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-6f70f3ee.jpg
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-f0a5c568.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-cbd1e549.png
+  - Imagen original: candidatos/20261212-0739/mercadito-la-california-a8205238.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
 
-## Xcape Bar La Calle
-- Fuente: https://starticket.cr/o/3186/xcape-bar-la-calle | Tipo: cambio_detectado
-- Titulo: Xcape Bar La Calle
+## Music Factory
+- Fuente: https://musicfactorycr.com | Tipo: cambio_detectado
+- Titulo: Music Factory CR - 3 Restaurantes y Música en Vivo
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
