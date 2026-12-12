@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T15:12:43-06:00",
+ "actualizado": "2026-12-12T15:21:34-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -8,103 +8,6 @@
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Tributo a BUNBURY (Secuencia)",
-   "bar": "Jazz Café",
-   "cover": "",
-   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
-   "fecha": "2026-12-10",
-   "flyer": "flyers/tributo-a-bunbury-secuencia-2026-12-10.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1883054/tributo-a-bunbury",
-   "hora": "20:30",
-   "nota": "Último show de Secuencia del año 2026, Nuevas Mutaciones Tour 2026. Entradas por WhatsApp (wa.link/77z99h).",
-   "region": "San José"
-  },
-  {
-   "banda": "Scream for me Mundoloco!! (Especial Iron Maiden — World Slavery Tour)",
-   "bar": "MundoLoco El Chante",
-   "fecha": "2026-12-10",
-   "hora": "20:30",
-   "cover": "₡6.565–₡10.000",
-   "flyer": "flyers/scream-for-me-mundoloco-especial-iron-maiden-world-slavery-tour-2026-12-10.jpg",
-   "direccion_display": "Av 0, Calle 5-7, San Pedro - Montes de Oca",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1869306/scream-for-me-mundoloco",
-   "entradas": "Venta en Tiquetebox",
-   "nota": "Tributo Iron Maiden — World Slavery Tour. Corrección 2026-11-29: el flyer oficial dice 8:30 PM (GAM Cultural marcaba 14:30 por error); early bird ₡6.565, diciembre ₡8.565, 2x ₡15.000, puerta ₡10.000."
-  },
-  {
-   "banda": "Señor Loop — «La Leña Que Prende Madera»",
-   "bar": "Mercadito La California",
-   "cover": "$80 (Fase 2)",
-   "direccion_display": "Calle 21, Av 0-1, Barrio La California, San José",
-   "fecha": "2026-12-11",
-   "flyer": "flyers/senor-loop-2026-12-11.jpg",
-   "fuente": "https://www.facebook.com/backstagemagazinecr/posts/pfbid0LixbdmeAg4PWRTBYKNcarVDFHD7BU3HjDPn2VXzpQJQx1ov2nPkdQxrcW3WLiTDLl",
-   "hora": "18:00",
-   "nota": "Rock alternativo/indie en vivo (Panamá); Fase 2 en La Tiquetera CR; VIP y Fase 1 agotadas",
-   "region": "San José"
-  },
-  {
-   "banda": "Adiós Cometa + RosaViolento + SRUF",
-   "bar": "Stein Room",
-   "fecha": "2026-12-11",
-   "hora": "19:00",
-   "cover": "₡8.000–₡10.000",
-   "flyer": "flyers/adiós-cometa-rosaviolento-sruf-2026-12-11.jpg",
-   "direccion_display": "Stein Room, Edificio Steinvorth, El Carmen, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1879509/adios-cometa-en-el-stein-room",
-   "entradas": "Tiquetebox: https://www.tiquetebox.app/e/adios_cometa_en_el_stein_room",
-   "nota": "GAM muestra 13:00 pero el póster oficial dice 19:00; se publica 19:00."
-  },
-  {
-   "banda": "Diesel Rock — «Appetite for Rock» (tributo a Guns N' Roses)",
-   "bar": "Jazz Café Escazú",
-   "cover": "₡12.000 preventa / ₡14.000 semana del evento",
-   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
-   "fecha": "2026-12-11",
-   "flyer": "flyers/diesel-rock-2026-12-11.jpg",
-   "fuente": "https://www.facebook.com/rockfmcostarica/posts/pfbid0tA8U9H8ictYAbUj4bGaUdLrCviwo33U2tGb7tTiUxWsU9wkFkoGf54mrmh6RaVuol",
-   "hora": "19:45",
-   "nota": "Reservas por teléfono",
-   "region": "San José"
-  },
-  {
-   "banda": "CATARSIS",
-   "bar": "Music Factory",
-   "fecha": "2026-12-11",
-   "hora": "20:00",
-   "cover": "",
-   "flyer": "",
-   "direccion_display": "Centro Comercial Veritas, Zapote, San José",
-   "region": "San José",
-   "fuente": "https://musicfactorycr.com/eventos",
-   "nota": "Canciones originales y éxitos del rock en español."
-  },
-  {
-   "banda": "Tributo a Tool & A Perfect Circle",
-   "bar": "El Muro",
-   "fecha": "2026-12-11",
-   "hora": "21:00",
-   "cover": "",
-   "flyer": "flyers/tributo-a-tool-2026-12-11.jpg",
-   "direccion_display": "Calle 7, Avenida 5 y 7, San José",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1777199/pop-hits",
-   "nota": "Por Sweet Insanity; entradas en tiquetebox.app."
-  },
-  {
-   "banda": "Rock Chivos CR (Tributo a Zoé)",
-   "bar": "MundoLoco El Chante",
-   "cover": "Preventa ₡5.000 / Puerta ₡5.500",
-   "direccion_display": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
-   "fecha": "2026-12-11",
-   "flyer": "flyers/tributo-a-zoe-2026-12-11.jpg",
-   "fuente": "https://www.instagram.com/reel/DgLRv9xyE3q/",
-   "hora": "21:00",
-   "region": "San José"
-  },
   {
    "banda": "UNIDOS POR UN AMIGO: Punto de Quiebre + Impaciencia + Voltaje + Advertencia + Los Buitres + The Ketos",
    "bar": "Trapiche Familia Brenes",
@@ -512,6 +415,18 @@
    "hora": "19:00",
    "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
    "region": "San José"
+  },
+  {
+   "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
+   "bar": "Pepper's Club",
+   "fecha": "2027-02-09",
+   "hora": "20:00",
+   "cover": "₡31.000 general / ₡41.000 VIP",
+   "flyer": "",
+   "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
+   "region": "San José",
+   "fuente": "https://eleven-to.com/product/alcest-les-chants-de-laurore-latin-america-2027/",
+   "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log)."
   }
  ],
  "locales": [

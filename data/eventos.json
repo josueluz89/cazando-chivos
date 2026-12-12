@@ -1,27 +1,5 @@
 [
  {
-  "banda": "Enrique Bunbury",
-  "bar": "Anfiteatro Imperial (Parque Viva)",
-  "cover": "",
-  "direccion_display": "Parque Viva, La Guácima, Alajuela",
-  "entradas": "eticket",
-  "fecha": "2026-10-26",
-  "flyer": "flyers/enrique-bunbury-2026-10-26.jpg",
-  "fuente": "https://eticket.cr/eventos.aspx?idartista=682",
-  "hora": "20:00",
-  "region": "Alajuela"
- },
- {
-  "banda": "Def Leppard + Extreme (Live 2026)",
-  "bar": "Anfiteatro Imperial (Parque Viva)",
-  "fecha": "2026-10-27",
-  "hora": "18:00",
-  "entradas": "eticket",
-  "flyer": "flyers/defleppard-parqueviva.jpg",
-  "direccion_display": "Parque Viva, La Guácima, Alajuela",
-  "region": "Alajuela"
- },
- {
   "banda": "ADN Rock: Pedro Capmany y Jose Mata (con banda Mr.Beat)",
   "bar": "Jazz Café",
   "cover": "₡9,000",
@@ -1875,5 +1853,17 @@
   "hora": "19:00",
   "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
   "region": "San José"
+ },
+ {
+  "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
+  "bar": "Pepper's Club",
+  "fecha": "2027-02-09",
+  "hora": "20:00",
+  "cover": "₡31.000 general / ₡41.000 VIP",
+  "flyer": "",
+  "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
+  "region": "San José",
+  "fuente": "https://eleven-to.com/product/alcest-les-chants-de-laurore-latin-america-2027/",
+  "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log)."
  }
 ]
