@@ -1,0 +1,53 @@
+{
+ "candidatos": [
+  {
+   "banda": "Cocofunka",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Jazz Café, Escazú",
+   "fecha": "2027-01-14",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1888111/cocofunka-live-at-jazz-cafe",
+   "hora": "20:00",
+   "nota": "Detectado 13-dic en GAM Cultural y Starticket (entradas agotadas en Starticket). DUDOSO DE GENERO: funk/fusion, mas suave que rock; no se publica sin decision de Josue.",
+   "region": "San José"
+  },
+  {
+   "banda": "BRAGOLIN + CARRELLEE",
+   "bar": "Amón Solar",
+   "cover": "₡12.000 preventa",
+   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+   "fecha": "2027-02-12",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1878390/bragolin-carrellee",
+   "hora": "20:00",
+   "nota": "FUERA DE VENTANA hoy (FIN 2027-02-11); entra en la ventana de manana 14-dic. Darkwave/post-punk segun GAM Cultural. Evaluar genero al entrar: post-punk entra en solo rock para arriba, darkwave electronico es dudoso.",
+   "region": "San José"
+  },
+  {
+   "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario",
+   "bar": "Jazz Café Escazú",
+   "cover": "₡10.000",
+   "direccion_display": "Jazz Café, Escazú",
+   "fecha": "2027-02-20",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
+   "hora": "20:00",
+   "nota": "FUERA DE VENTANA (20-feb-2027). Detectado 13-dic en GAM Cultural; la ficha no nombra la banda ejecutante. Vigilar cuando entre en ventana (~22-dic).",
+   "region": "San José"
+  },
+  {
+   "banda": "Concierto benéfico El Muro + Starview (bandas por anunciar)",
+   "bar": "El Muro",
+   "cover": "",
+   "direccion_display": "El Muro ArtPub & Comedy Club, San José",
+   "fecha": "2026-12-17",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DgVexLOsy2d/",
+   "hora": "",
+   "nota": "Revisado 13-dic: sigue sin cartel anunciado en web ni GAM Cultural. Vigilar; faltan 4 dias.",
+   "region": "San José"
+  }
+ ],
+ "nota": "Corrida 2026-12-13 tarde: 0 eventos nuevos confirmados. FB events discover x4 sin resultados; GAM Cultural, Bandsintown, Starticket, eticket, Passline, eventos.cr, Eleven-To y Chivos Ticos (post 11-dic, fin de semana 11-13) revisados: todo lo de rock en ventana ya estaba en cartelera o es dudoso de genero (Modska 13-dic ska, Duran Duran & Simply Red 16-dic, Filharmonica Queen 17-18 dic, Blues Dilemma 7-ene, Cocofunka 14-ene). ACERO 12-dic La Esquina fue CANCELADO (post de la banda 11-dic y lista Chivos Ticos); ya es pasado y sale de app.json al regenerar. Homel Lewis: nada proximo en el GAM (open mic 10-dic pasado, Jaco 5-dic). Paginas FB de bares: 403 como siempre, no fingidas."
+}
