@@ -1,16 +1,5 @@
 [
  {
-  "banda": "ADN Rock: Pedro Capmany y Jose Mata (con banda Mr.Beat)",
-  "bar": "Jazz Café",
-  "cover": "₡9,000",
-  "direccion_display": "Jazz Café, Escazú",
-  "fecha": "2026-10-29",
-  "flyer": "flyers/adn-rock-pedro-capmany-y-jose-mata-con-banda-mr-beat-2026-10-29.jpg",
-  "fuente": "https://www.gamcultural.com/cr/events/1860626/adn-rock-pedro-capmany-y-jose-mata",
-  "hora": "20:00",
-  "region": "San José"
- },
- {
   "banda": "Los Cuchillos (Fiesta de Halloween)",
   "bar": "Amon Solar",
   "fecha": "2026-10-31",
@@ -1566,6 +1555,18 @@
   "nota": "3ra edición; benéfico para niños de escasos recursos."
  },
  {
+  "banda": "CHIVO EN BENEFICIO AL STARVIEW: Zor Maria Riot + Inviernø + Jug Bundish + Amäth + Buenaire + Enemigos del Crimen",
+  "bar": "El Muro",
+  "fecha": "2026-12-17",
+  "hora": "19:30",
+  "cover": "₡4.000",
+  "flyer": "flyers/chivo-solidario-starview-2026-12-17.jpg",
+  "direccion_display": "Calle 7, Avenida 5 y 7, San José",
+  "region": "San José",
+  "fuente": "https://www.facebook.com/JugBundish/posts/pfbid0zZTJ8KSdRjUE8jW2yMaWLYUvfcVxBZEcHrsxJqimASjFDACEtZYY3EiJH63C1DKcl",
+  "nota": "Chivo solidario: el 100% de lo recaudado y donaciones adicionales van a la reconstrucción de Bar Starview tras el incendio del 28-nov. Seis bandas punk/hardcore en vivo."
+ },
+ {
   "banda": "Clínica de Guitarra Rex Carroll + Jam",
   "bar": "Auditorio Vida Abundante",
   "fecha": "2026-12-18",
@@ -1778,7 +1779,7 @@
   "flyer": "flyers/ultimo-asalto-2027-01-24.jpg",
   "fuente": "https://starticket.cr/e/ultimo-asalto/10584?ref=startickethome",
   "hora": "17:00",
-  "nota": "Oi!/street punk (Barcelona, 25+ años); bandas nacionales por anunciar; entradas en Starticket",
+  "nota": "Oi!/street punk (Barcelona, 25+ años); abren The Agrios, Golpe de Estado y Disturbio Kallejero (flyer confirmado 14-dic); entradas en Starticket",
   "region": "San José"
  },
  {

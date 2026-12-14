@@ -1,48 +1,11 @@
 {
- "actualizado": "2026-12-13T15:12:01-06:00",
+ "actualizado": "2026-12-14T15:13:15-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
-  "Cartago",
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Gorilla Fun",
-   "bar": "Bar Starview",
-   "cover": "",
-   "direccion_display": "Bar Starview, La Línea, Av 7B Calle 11, Barrio Otoya, San José",
-   "fecha": "2026-12-13",
-   "flyer": "",
-   "fuente": "https://www.bandsintown.com/es/c/san-jose-costa-rica/all-dates/genre/rock",
-   "hora": "15:00",
-   "nota": "Confirmado 6-dic por Bandsintown (listado rock San José). Bar Starview: tras el incendio del 28-nov, Geocontexto confirma que el fuego afectó el teatro pero el segundo nivel y el bar principal no sufrieron daños y las actividades agendadas en ese sector continúan en pie. Banda ya en cartelera (Navidad Metal Fest 6-dic, 9-ene Bar Klandestino).",
-   "region": "San José"
-  },
-  {
-   "banda": "Tributo a Nirvana (Nevermind)",
-   "bar": "Mechas Rock Bar",
-   "fecha": "2026-12-13",
-   "hora": "16:00",
-   "cover": "Gratis",
-   "flyer": "flyers/tributo-a-nirvana-2026-12-13.jpg",
-   "fuente": "https://www.facebook.com/mechasbat/posts/pfbid02XKHhNpAahd3teJvzSPWc9u2XeyrRJWkjWPALnuz17EDoB1Ei4ZikmUgkjyyrjgrsl",
-   "direccion_display": "Mechas Rock Bar, Orosi, Cartago",
-   "region": "Cartago",
-   "nota": "El flyer no nombra a la banda ejecutante."
-  },
-  {
-   "banda": "Whitecross & MKL — Noche especial",
-   "bar": "Auditorio Vida Abundante",
-   "cover": "",
-   "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
-   "fecha": "2026-12-13",
-   "flyer": "flyers/whitecross-mkl-noche-especial-2026-12-13.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1769861/whitecross-mkl-en-concierto-noche-especial",
-   "hora": "18:00",
-   "nota": "Metal y Fe: cierre de año, Whitecross + MKL en concierto; entrada por confirmar ('Pronto mas información'). Show distinto del Whitecross & MKL del 20-dic en el mismo auditorio.",
-   "region": "San José"
-  },
   {
    "banda": "Riff and Toys: Rotten Layer + Suplicio + Neurosis + Desorden",
    "bar": "Tempo Restaurante",
@@ -54,6 +17,18 @@
    "direccion_display": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
    "region": "Alajuela",
    "nota": "3ra edición; benéfico para niños de escasos recursos."
+  },
+  {
+   "banda": "CHIVO EN BENEFICIO AL STARVIEW: Zor Maria Riot + Inviernø + Jug Bundish + Amäth + Buenaire + Enemigos del Crimen",
+   "bar": "El Muro",
+   "fecha": "2026-12-17",
+   "hora": "19:30",
+   "cover": "₡4.000",
+   "flyer": "flyers/chivo-solidario-starview-2026-12-17.jpg",
+   "direccion_display": "Calle 7, Avenida 5 y 7, San José",
+   "region": "San José",
+   "fuente": "https://www.facebook.com/JugBundish/posts/pfbid0zZTJ8KSdRjUE8jW2yMaWLYUvfcVxBZEcHrsxJqimASjFDACEtZYY3EiJH63C1DKcl",
+   "nota": "Chivo solidario: el 100% de lo recaudado y donaciones adicionales van a la reconstrucción de Bar Starview tras el incendio del 28-nov. Seis bandas punk/hardcore en vivo."
   },
   {
    "banda": "Clínica de Guitarra Rex Carroll + Jam",
@@ -268,7 +243,7 @@
    "flyer": "flyers/ultimo-asalto-2027-01-24.jpg",
    "fuente": "https://starticket.cr/e/ultimo-asalto/10584?ref=startickethome",
    "hora": "17:00",
-   "nota": "Oi!/street punk (Barcelona, 25+ años); bandas nacionales por anunciar; entradas en Starticket",
+   "nota": "Oi!/street punk (Barcelona, 25+ años); abren The Agrios, Golpe de Estado y Disturbio Kallejero (flyer confirmado 14-dic); entradas en Starticket",
    "region": "San José"
   },
   {
