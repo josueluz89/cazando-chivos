@@ -1,17 +1,23 @@
-# Vigilancia 20261216-1141 (2x/dia)
+# Vigilancia 20261216-2236 (2x/dia)
 
-Novedades: 1 | Fuentes pendientes: 57
+Novedades: 2 | Fuentes pendientes: 58
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
+
+## Mercadito La California
+- Fuente: https://starticket.cr | Tipo: cambio_detectado
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-304f512a.png
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-6f70f3ee.jpg
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-6cde7c7b.jpg
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-2b8f49fc.png
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-a82bcebe.png
+  - Imagen original: candidatos/20261216-2236/mercadito-la-california-8f9f41f7.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-ce0a70ae.jpg
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-8af1a2ec.jpg
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-fe1fcacd.jpg
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-735f596d.jpg
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-8ba356e6.png
-  - Imagen original: candidatos/20261216-1141/anfiteatro-imperial-parque-viva-8274a2b0.jpg
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
@@ -71,3 +77,4 @@ Novedades: 1 | Fuentes pendientes: 57
 - La Pista Classics: FB/IG configurado pero requiere token o revision manual
 - El Sótano (Amón Solar): sin fuente web, revision manual o WhatsApp
 - Bar Barbudos: sin fuente web, revision manual o WhatsApp
+- Twistin' Bones: sin fuente web, revision manual o WhatsApp
