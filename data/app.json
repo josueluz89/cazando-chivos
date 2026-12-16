@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T15:13:15-06:00",
+ "actualizado": "2026-12-16T15:13:15-06:00",
  "ventana_dias": 60,
  "zonas": [
   "Alajuela",
@@ -41,6 +41,30 @@
    "region": "San José",
    "fuente": "https://www.facebook.com/events/1763833128370744/",
    "nota": "Clínica de guitarra con Rex Carroll (Whitecross) seguida de jam en vivo con Rex Carroll, Alberto Chaves y Allan Murillo \"Kalay\". Entrada incluye refresco, hamburguesa y choripán, BBQ después. Cupo limitado, entradas WhatsApp 8813-4040, traducción inglés-español."
+  },
+  {
+   "banda": "Centro Sónico III: ALTURAS + Nomeolvides + Maldito DeLorean",
+   "bar": "Twistin' Bones",
+   "fecha": "2026-12-18",
+   "hora": "20:00",
+   "cover": "₡5.000 preventa / ₡6.000 día del evento",
+   "flyer": "",
+   "direccion_display": "Edificio Las Arcadas, San José",
+   "region": "San José",
+   "fuente": "https://www.diarioextra.com/noticia/centro-sonico-hara-vibrar-la-capital-con-la-presentacion-de-diferentes-bandas-nacionales/",
+   "nota": "Tercera edición de Centro Sónico: rock alternativo (shoegaze/dream pop/post-rock) en vivo. Reservaciones 8707-5747."
+  },
+  {
+   "banda": "Tributo a Soda Stereo y Cerati",
+   "bar": "El Muro",
+   "fecha": "2026-12-18",
+   "hora": "21:00",
+   "cover": "₡4.000",
+   "flyer": "",
+   "direccion_display": "Calle 7, Avenida 5 y 7, San José",
+   "region": "San José",
+   "fuente": "https://www.facebook.com/elmuroartpub/posts/pfbid02tzQxfxS8GvfJm8wUUrTm138iW64sw8sMP77GHWz64iR3fYvwp9ywG4BkhS5MLHL7l",
+   "nota": "Agenda semanal de El Muro (15-20 dic): concierto tributo a Soda Stereo y Cerati, 50 m norte del Parque Morazán. La fuente no nombra la banda tributo."
   },
   {
    "banda": "Malpaís — Concierto de Navidad y Fin de Año",
@@ -99,6 +123,18 @@
    "region": "San José",
    "fuente": "https://www.facebook.com/maradentrocr/posts/pfbid02SksmNbhvXf9wsJfhZNwwqKgGGuBLWNc3opxQjfXYGnvGLyUnxGGaauE7HKcNNPoBl",
    "nota": "Mega Chivo Navideño, 3 horas dedicadas a Héroes del Silencio; reservas SINPE 8332-8255."
+  },
+  {
+   "banda": "Las Tortugas — Navidad Rockera",
+   "bar": "Yellow Submarine Bar",
+   "fecha": "2026-12-19",
+   "hora": "21:00",
+   "cover": "₡5.000 preventa",
+   "flyer": "",
+   "direccion_display": "Yellow Submarine Bar, C.C. Plaza Los Colegios, Av 65, Moravia, San José",
+   "region": "San José",
+   "fuente": "https://www.facebook.com/tortugasrock/posts/pfbid07nwARsPwSqvuC9u154JKQmxHVnFT2Znwvrf5ZxkDchd41KaYzpMKLTRh7zQ9yw5Wl",
+   "nota": "Rock clásico en vivo, Navidad Rockera. Reserva al 8342-9214."
   },
   {
    "banda": "Stereo Fest: Joaquín Barquero + Nájera Music + Nandez + Overlord + Inception + Kay-Man",
@@ -971,6 +1007,13 @@
   {
    "nombre": "Bar Barbudos",
    "direccion": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
+   "estilo": "",
+   "telefono": "",
+   "historial": []
+  },
+  {
+   "nombre": "Twistin' Bones",
+   "direccion": "Edificio Las Arcadas, San José",
    "estilo": "",
    "telefono": "",
    "historial": []

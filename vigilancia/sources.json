@@ -437,6 +437,13 @@
    "web": null,
    "facebook": null,
    "instagram": null
+  },
+  {
+   "bar": "Twistin' Bones",
+   "web": null,
+   "facebook": null,
+   "instagram": null,
+   "nota": "Agregado 2026-12-16 por regla: Centro Sónico III 18-dic; sin página encontrada"
   }
  ],
  "personas": [
@@ -792,8 +799,8 @@
   },
   {
    "nombre": "Las Tortugas",
-   "facebook": null,
-   "nota": "Banda tica de rock clásico; agregada 2026-11-06 por regla (cartelera: Rock Clásico en Jazz Café 28-nov); sin página encontrada"
+   "facebook": "https://www.facebook.com/tortugasrock",
+   "nota": "Banda tica de rock clásico; agregada 2026-11-06 por regla. Página encontrada 2026-12-16 (Navidad Rockera 19-dic en Yellow Submarine Bar)."
   },
   {
    "nombre": "Dharma",
@@ -1519,6 +1526,21 @@
    "nombre": "Disturbio Kallejero",
    "facebook": "https://www.facebook.com/DisturbioKallejero",
    "nota": "Oi!/punk tico; agregada 2026-12-14 por regla (cartelera): abre a Último Asalto, Club Oasis 2027-01-24"
+  },
+  {
+   "nombre": "ALTURAS",
+   "facebook": null,
+   "nota": "Agregada 2026-12-16 por regla: rock alternativo, Centro Sónico III 18-dic en Twistin' Bones; sin página encontrada"
+  },
+  {
+   "nombre": "Nomeolvides",
+   "facebook": null,
+   "nota": "Agregada 2026-12-16 por regla: rock alternativo, Centro Sónico III 18-dic en Twistin' Bones; sin página encontrada"
+  },
+  {
+   "nombre": "Maldito DeLorean",
+   "facebook": null,
+   "nota": "Agregada 2026-12-16 por regla: rock alternativo, Centro Sónico III 18-dic en Twistin' Bones; sin página encontrada"
   }
  ]
 }
