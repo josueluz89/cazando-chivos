@@ -1,0 +1,125 @@
+{
+ "candidatos": [
+  {
+   "banda": "Cocofunka",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Jazz Café, Escazú",
+   "fecha": "2027-01-14",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1888111/cocofunka-live-at-jazz-cafe",
+   "hora": "20:00",
+   "nota": "DUDOSO DE GENERO: funk/fusion, mas suave que rock; sigue igual 17-dic.",
+   "region": "San José"
+  },
+  {
+   "banda": "BRAGOLIN + CARRELLEE",
+   "bar": "Amón Solar",
+   "cover": "₡12.000 preventa",
+   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+   "fecha": "2027-02-12",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1878390/bragolin-carrellee",
+   "hora": "20:00",
+   "nota": "Post-punk/darkwave con sintes; borde suave de solo rock para arriba. DUDOSO, decision de Josue.",
+   "region": "San José"
+  },
+  {
+   "banda": "Orquesta Filarmónica de Costa Rica — We Will Rock You: Lo mejor de Queen",
+   "bar": "Teatro Popular Melico Salazar",
+   "cover": "₡23.000–₡38.000",
+   "direccion_display": "Teatro Popular Melico Salazar, San José",
+   "fecha": "2026-12-17",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1897861/we-will-rock-you-lo-mejor-de-queen",
+   "hora": "20:00",
+   "nota": "Funciones HOY 17 y 18-dic 20:00 (confirmado GAM Cultural 17-dic). Repertorio Queen orquestal, no banda de rock en vivo. DUDOSO de formato, no publicado.",
+   "region": "San José"
+  },
+  {
+   "banda": "Ska Day Festival 2027",
+   "bar": "Club Oasis",
+   "cover": "₡6.000",
+   "direccion_display": "Oasis, La Calle, San Pedro, Montes de Oca",
+   "fecha": "2027-02-07",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1875688/ska-day-festival-2027",
+   "hora": "12:00",
+   "nota": "Ska: fuera de solo rock para arriba salvo excepcion explicita tipo Mentados. Sin lineup en la fuente.",
+   "region": "San José"
+  },
+  {
+   "banda": "The Blues Dilemma",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Jazz Café, Escazú",
+   "fecha": "2027-01-07",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/san-jose/escazu/none",
+   "hora": "20:30",
+   "nota": "Blues, por debajo de rock. DUDOSO de genero.",
+   "region": "San José"
+  },
+  {
+   "banda": "DeepSoul",
+   "bar": "Jazz Café Escazú",
+   "cover": "₡15.000",
+   "direccion_display": "Jazz Café, Escazú",
+   "fecha": "2027-01-27",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1883057/deepsoul",
+   "hora": "20:00",
+   "nota": "Soul, no rock. DUDOSO de genero.",
+   "region": "San José"
+  },
+  {
+   "banda": "D'Classics — The Last Dance 2026, Edición 80s",
+   "bar": "Fulcro Gastro Bar",
+   "cover": "USD 14,8 entrada individual (Starticket)",
+   "direccion_display": "Fulcro Gastro Bar, El Guarco, Cartago",
+   "fecha": "2026-12-30",
+   "flyer": "",
+   "fuente": "https://starticket.cr/e/10800/terms-and-conditions",
+   "hora": "20:00",
+   "nota": "Starticket confirma 30-dic 20:00 Fulcro Gastro Bar, Cartago. Retro 80s bailable, mezcla pop. DUDOSO de genero, no publicado.",
+   "region": "Cartago"
+  },
+  {
+   "banda": "Izrael G",
+   "bar": "El Valhalla Restaurante",
+   "cover": "",
+   "direccion_display": "El Valhalla Restaurante",
+   "fecha": "2027-01-15",
+   "flyer": "",
+   "fuente": "https://www.bandsintown.com/es/c/naranjo-costa-rica/all-dates/genre/all-genres",
+   "hora": "20:00",
+   "nota": "Genero y ubicacion GAM no confirmados (solo Bandsintown). DUDOSO.",
+   "region": "San José"
+  },
+  {
+   "banda": "Tributo a Deftones (por confirmar)",
+   "bar": "",
+   "cover": "",
+   "direccion_display": "",
+   "fecha": "2026-12-18",
+   "flyer": "",
+   "fuente": "https://www.instagram.com/p/DhAxSaLF5Fg/",
+   "hora": "",
+   "nota": "Sigue sin confirmar 17-dic: busqueda web no encontro banda, lugar, hora ni cover en CR; solo resumen Vivra CR 16-dic. Es manana 18-dic. NO publicar sin datos.",
+   "region": "San José"
+  },
+  {
+   "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario",
+   "bar": "Jazz Café Escazú",
+   "cover": "₡10.000",
+   "direccion_display": "Jazz Café, Escazú",
+   "fecha": "2027-02-20",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
+   "hora": "20:00",
+   "nota": "FUERA DE VENTANA (20-feb-2027, FIN hoy 2027-02-15). La ficha no nombra la banda ejecutante. Entra en ventana ~22-dic.",
+   "region": "San José"
+  }
+ ],
+ "nota": "Corrida 2026-12-17 tarde: 0 eventos nuevos publicables. FB me OK; FB events discover x4 (rock en vivo/tributo rock/concierto rock/metal en vivo, 30mi, 2026-12-17 a 2027-02-15) = 0 resultados. Paginas FB de bares 403 conocidas, no fingidas. Web revisada: GAM Cultural, Starticket, eticket, Passline, Bandsintown, eventos.cr (solo resultados viejos), tributos y bares (El Muro/Bar Retro/MundoLoco/Central Pub). Todo lo rock/metal en ventana ya estaba en cartelera (30 eventos) o en estos pendientes. Excluidos: Karretero 8-ene Electric Animals (electronico/DJ), Shakira/Ha*Ash (pop), ACERO Puntarenas 19-dic y Santos Rock (fuera GAM), Les Guevara Vida Abundante (culto, no concierto rock abierto), Izrael G CENAC 19-dic (genero no rock confirmado). Fuera de ventana vistos: NOTHING 27-feb Oasis, Clan Of Xymox 14-mar Amon Solar, ACID KING 21-mar Amon Solar. Sin cancelaciones detectadas de eventos publicados."
+}
