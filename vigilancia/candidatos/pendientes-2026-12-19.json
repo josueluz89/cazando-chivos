@@ -1,0 +1,41 @@
+{
+  "candidatos": [
+    {
+      "banda": "Dirty Jack",
+      "bar": "Jazz Café Escazú",
+      "cover": "",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "fecha": "2027-01-06",
+      "flyer": "",
+      "fuente": "https://www.gamcultural.com/cr/events/1900754/dirty-jack",
+      "hora": "20:00",
+      "nota": "12vo aniversario. Genero no confirmado en la fuente ni en busqueda web; DUDOSO, no publicar sin confirmar que es rock para arriba.",
+      "region": "San José"
+    },
+    {
+      "banda": "Lo mejor de Toto & Journey",
+      "bar": "Jazz Café Escazú",
+      "cover": "",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "fecha": "2027-02-18",
+      "flyer": "",
+      "fuente": "https://www.gamcultural.com/cr/events/1900754/dirty-jack",
+      "hora": "20:00",
+      "nota": "FUERA DE VENTANA por 1 dia (FIN 2027-02-17); entra en ventana 2026-12-20. Banda ejecutante no nombrada en el listado.",
+      "region": "San José"
+    },
+    {
+      "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
+      "bar": "Jazz Café Escazú",
+      "cover": "₡10.000",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "fecha": "2027-02-20",
+      "flyer": "",
+      "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
+      "hora": "20:00",
+      "nota": "FUERA DE VENTANA (FIN 2027-02-17); entra ~2026-12-22. La ficha ya nombra a Carters como banda.",
+      "region": "San José"
+    }
+  ],
+  "nota": "Corrida 2026-12-19 tarde: 1 evento nuevo publicado tras confirmacion explicita de Josue pese al chequeo de seguridad fallido (The Heist + Zaguate + The Followers, Amon Solar 2027-01-08). FB me OK; FB events discover x4 = 0. Paginas FB de bares 403 conocidas, no fingidas. Web: GAM Cultural, Bandsintown, Starticket/eticket/Passline/eventos.cr via busqueda. Resto en ventana ya en cartelera (28) o pendientes previos (Cocofunka, Bragolin 12-feb, Ska Day, Blues Dilemma, DeepSoul, D'Classics 30-dic, Izrael G). Excluidos: Santos Rock 16-ene Santa Maria de Dota y ACERO Puntarenas (fuera GAM), Shakira/Ha*Ash pop, Karretero electronico, Les Guevara culto. App en vivo 200, 28 eventos, actualizado 2026-12-18."
+}

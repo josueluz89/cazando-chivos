@@ -1,46 +1,10 @@
 {
- "actualizado": "2026-12-18T15:17:54-06:00",
+ "actualizado": "2026-12-19T15:13:34-06:00",
  "ventana_dias": 60,
  "zonas": [
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Clínica de Guitarra Rex Carroll + Jam",
-   "bar": "Auditorio Vida Abundante",
-   "fecha": "2026-12-18",
-   "hora": "19:00",
-   "cover": "₡30.000",
-   "flyer": "flyers/clinica-rex-carroll-2026-12-18.jpg",
-   "direccion_display": "La Uruca, San José",
-   "region": "San José",
-   "fuente": "https://www.facebook.com/events/1763833128370744/",
-   "nota": "Clínica de guitarra con Rex Carroll (Whitecross) seguida de jam en vivo con Rex Carroll, Alberto Chaves y Allan Murillo \"Kalay\". Entrada incluye refresco, hamburguesa y choripán, BBQ después. Cupo limitado, entradas WhatsApp 8813-4040, traducción inglés-español."
-  },
-  {
-   "banda": "Centro Sónico III: ALTURAS + Nomeolvides + Maldito DeLorean",
-   "bar": "Twistin' Bones",
-   "fecha": "2026-12-18",
-   "hora": "20:00",
-   "cover": "₡5.000 preventa / ₡6.000 día del evento",
-   "flyer": "",
-   "direccion_display": "Edificio Las Arcadas, San José",
-   "region": "San José",
-   "fuente": "https://www.diarioextra.com/noticia/centro-sonico-hara-vibrar-la-capital-con-la-presentacion-de-diferentes-bandas-nacionales/",
-   "nota": "Tercera edición de Centro Sónico: rock alternativo (shoegaze/dream pop/post-rock) en vivo. Reservaciones 8707-5747."
-  },
-  {
-   "banda": "Tributo a Soda Stereo y Cerati",
-   "bar": "El Muro",
-   "fecha": "2026-12-18",
-   "hora": "21:00",
-   "cover": "₡4.000",
-   "flyer": "",
-   "direccion_display": "Calle 7, Avenida 5 y 7, San José",
-   "region": "San José",
-   "fuente": "https://www.facebook.com/elmuroartpub/posts/pfbid02tzQxfxS8GvfJm8wUUrTm138iW64sw8sMP77GHWz64iR3fYvwp9ywG4BkhS5MLHL7l",
-   "nota": "Agenda semanal de El Muro (15-20 dic): concierto tributo a Soda Stereo y Cerati, 50 m norte del Parque Morazán. La fuente no nombra la banda tributo."
-  },
   {
    "banda": "Malpaís — Concierto de Navidad y Fin de Año",
    "bar": "Mercadito La California",
@@ -160,6 +124,18 @@
    "fuente": "https://www.instagram.com/p/DgOG4IJBpO5/",
    "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
    "entradas": "Reservas WhatsApp 6316 3139"
+  },
+  {
+   "banda": "The Heist + Zaguate + The Followers",
+   "bar": "Amón Solar",
+   "cover": "₡2.500",
+   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+   "fecha": "2027-01-08",
+   "flyer": "flyers/the-heist-zaguate-the-followers-2027-01-08.jpg",
+   "fuente": "https://www.gamcultural.com/cr/events/1900729/chivo-the-heist-zaguate-the-followers",
+   "hora": "19:00",
+   "nota": "Chivo de rock alternativo en vivo. Puertas 19:00, cupo limitado, mayores de edad. Entradas en Starticket (https://starticket.cr/e/chivo-the-heist-zaguate-the-followers/10814).",
+   "region": "San José"
   },
   {
    "banda": "Liberación Punk + Gorilla Fun",
