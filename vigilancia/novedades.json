@@ -1,20 +1,37 @@
 {
- "stamp": "20261219-0457",
+ "stamp": "20261219-1904",
  "novedades": [
+  {
+   "bar": "Mercadito La California",
+   "fuente": "https://starticket.cr",
+   "tipo": "cambio_detectado",
+   "titulo": "",
+   "imagenes": [
+    "candidatos/20261219-1904/mercadito-la-california-6f70f3ee.jpg",
+    "candidatos/20261219-1904/mercadito-la-california-7db738b9.jpg",
+    "candidatos/20261219-1904/mercadito-la-california-6cde7c7b.jpg",
+    "candidatos/20261219-1904/mercadito-la-california-4cbb40d7.png",
+    "candidatos/20261219-1904/mercadito-la-california-304f512a.png",
+    "candidatos/20261219-1904/mercadito-la-california-29e378c4.png",
+    "candidatos/20261219-1904/mercadito-la-california-b7927ad7.png",
+    "candidatos/20261219-1904/mercadito-la-california-e56144b6.png",
+    "candidatos/20261219-1904/mercadito-la-california-2b8f49fc.png",
+    "candidatos/20261219-1904/mercadito-la-california-a82bcebe.png"
+   ]
+  },
   {
    "bar": "Anfiteatro Imperial (Parque Viva)",
    "fuente": "https://www.eticket.cr",
    "tipo": "cambio_detectado",
    "titulo": "",
-   "imagenes": [
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-9b72d5f7.jpg",
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-9ff5515c.jpg",
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-ab796e15.jpg",
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-5422de44.jpg",
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-d37ac2b0.jpg",
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-72c27691.jpg",
-    "candidatos/20261219-0457/anfiteatro-imperial-parque-viva-fe1fcacd.jpg"
-   ]
+   "imagenes": []
+  },
+  {
+   "bar": "Music Factory",
+   "fuente": "https://musicfactorycr.com",
+   "tipo": "cambio_detectado",
+   "titulo": "Music Factory CR - 3 Restaurantes y Música en Vivo",
+   "imagenes": []
   }
  ],
  "pendientes": [
