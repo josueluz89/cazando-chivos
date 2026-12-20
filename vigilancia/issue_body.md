@@ -1,23 +1,23 @@
-# Vigilancia 20261220-0448 (2x/dia)
+# Vigilancia 20261220-1916 (2x/dia)
 
 Novedades: 2 | Fuentes pendientes: 58
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-ee7b9370.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-b2c05be5.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-29e378c4.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-b7927ad7.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-e56144b6.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-a82bcebe.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-2b8f49fc.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-dacec4f7.png
-  - Imagen original: candidatos/20261220-0448/mercadito-la-california-e832d9f8.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-4cbb40d7.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-6cde7c7b.jpg
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-304f512a.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-2b8f49fc.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-dacec4f7.png
+  - Imagen original: candidatos/20261220-1916/mercadito-la-california-636d55cd.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261220-0448/anfiteatro-imperial-parque-viva-9b72d5f7.jpg
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
