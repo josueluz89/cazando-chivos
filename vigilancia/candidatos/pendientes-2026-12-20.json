@@ -1,0 +1,77 @@
+{
+ "candidatos": [
+  {
+   "banda": "Lo mejor de Toto & Journey",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "fecha": "2027-02-18",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1461457/diesel-rock",
+   "hora": "20:00",
+   "nota": "ENTRO EN VENTANA hoy 2026-12-20 (FIN 2027-02-18). GAM Cultural confirma fecha/hora/lugar en el listado de Jazz Café, pero NO nombra la banda ejecutante ni cover. Dudoso consistente con corrida 2026-12-19: no publicar hasta confirmar banda en vivo.",
+   "region": "San José"
+  },
+  {
+   "banda": "Dirty Jack",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "fecha": "2027-01-06",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1900754/dirty-jack",
+   "hora": "20:00",
+   "nota": "12vo aniversario. Genero sigue sin confirmar 2026-12-20 en GAM Cultural ni busqueda web; DUDOSO, no publicar sin confirmar rock para arriba.",
+   "region": "San José"
+  },
+  {
+   "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
+   "bar": "Jazz Café Escazú",
+   "cover": "₡10.000",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "fecha": "2027-02-20",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
+   "hora": "20:00",
+   "nota": "FUERA DE VENTANA (FIN 2027-02-18); entra ~2026-12-22. Banda Carters confirmada en la ficha.",
+   "region": "San José"
+  },
+  {
+   "banda": "NOTHING",
+   "bar": "Oasis, La Calle",
+   "cover": "₡17.500–₡20.000",
+   "direccion_display": "Oasis, La Calle, Calle 61, San Pedro, Montes de Oca",
+   "fecha": "2027-02-27",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1875672/nothing",
+   "hora": "20:00",
+   "nota": "FUERA DE VENTANA (FIN 2027-02-18); entra ~2026-12-29. Shoegaze/rock alternativo con guitarras distorsionadas segun GAM Cultural/Starticket.",
+   "region": "San José"
+  },
+  {
+   "banda": "Miguel Mateos — Solos en América 40 años",
+   "bar": "CIC ANDE (Anfiteatro)",
+   "cover": "USD 75–130 (OMTICKET)",
+   "direccion_display": "CIC ANDE, Belén, Heredia",
+   "fecha": "2027-02-28",
+   "flyer": "",
+   "fuente": "https://crhoy.com/entretenimiento/miguel-mateos-prepara-un-viaje-al-pasado-con-su-regreso-a-costa-rica/",
+   "hora": "19:00",
+   "nota": "FUERA DE VENTANA (FIN 2027-02-18); entra ~2026-12-30. Rock en español con banda completa.",
+   "region": "Heredia"
+  },
+  {
+   "banda": "ACERO - Heavy Metal Costa Rica",
+   "bar": "Bar y Restaurante Don Perro",
+   "cover": "",
+   "direccion_display": "Bar y Restaurante Don Perro (ubicacion por confirmar)",
+   "fecha": "2027-02-27",
+   "flyer": "",
+   "fuente": "https://www.bandsintown.com/es/c/heredia-costa-rica",
+   "hora": "19:00",
+   "nota": "FUERA DE VENTANA y lugar sin ubicacion confirmada en Bandsintown. No publicar hasta confirmar que es GAM.",
+   "region": "San José"
+  }
+ ],
+ "nota": "Corrida 2026-12-20 tarde: 0 eventos nuevos confirmados publicables. FB me OK (Josue Alonso Zamora); FB events discover x4 = 0 resultados. Paginas FB de bares 403 conocidas, no fingidas; Homel Lewis anuncia en historias (no legibles por API) y busqueda web sin chivo proximo GAM. Web revisada: GAM Cultural (Jazz Cafe/Amon Solar/Oasis/Fulcro/Music Factory), Bandsintown, Starticket, eticket (sin rock en ventana), Passline (solo Quiet Riot 11-abr-2027 fuera de ventana), eventos.cr via busqueda (sin resultados propios, solo Bandsintown), webs Music Factory (sin eventos anunciados) y amonsolar.com (dominio tomado por sitio de futbol en turco, verificado 2026-12-20; sources.json actualizado). Jazz Cafe web oficial devolvio HTTP 409 al abrirla. Resto en ventana ya en cartelera o dudoso previo (Cocofunka funk, Bragolin/Carrellee darkwave 12-feb, Ska Day 7-feb, Blues Dilemma, DeepSoul, D'Classics retro 30-dic, Izrael G, Karretero electronico). Excluidos: Santos Rock 16-ene Santa Maria de Dota (cartel ya revelado, fuera GAM), Shakira/Ha*Ash pop, Les Guevara culto Vida Abundante, Mr Riff hoy 20-dic fiesta biker con DJ, Clan Of Xymox 14-mar / Acid King 21-mar / La Dispute 18-may Amon Solar (fuera de ventana). Sin cancelaciones detectadas de eventos en cartelera. Ventana regenerada a 2026-12-20..2027-02-18."
+}

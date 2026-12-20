@@ -54,9 +54,10 @@
     },
     {
       "bar": "Amon Solar",
-      "web": "https://amonsolar.com",
+      "web": null,
       "facebook": null,
-      "instagram": null
+      "instagram": null,
+      "nota": "Web anterior amonsolar.com tomada por sitio de futbol en turco (verificado 2026-12-20); sin web oficial, cubrir por GAM Cultural/Starticket"
     },
     {
       "bar": "Yellow Submarine Bar",

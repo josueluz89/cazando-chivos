@@ -1,80 +1,10 @@
 {
- "actualizado": "2026-12-19T15:13:34-06:00",
+ "actualizado": "2026-12-20T15:10:02-06:00",
  "ventana_dias": 60,
  "zonas": [
   "San José"
  ],
  "eventos": [
-  {
-   "banda": "Malpaís — Concierto de Navidad y Fin de Año",
-   "bar": "Mercadito La California",
-   "cover": "General ₡5.000 / VIP ₡10.000",
-   "direccion_display": "Calle 21, Av 0-1, Barrio La California, San José",
-   "fecha": "2026-12-19",
-   "flyer": "flyers/malpais-2026-12-19.jpg",
-   "fuente": "https://www.facebook.com/GrupoMalpais/posts/pfbid0284m1trrt9xrDVGUoj5ojkbqyWEcHA7aPe3kD57jEp1DeDccsTz4EF3yDEVPyeW4ml",
-   "hora": "18:00",
-   "nota": "Entradas en mistickets.com. Puertas 6:00 pm; Malpaís sube al escenario a las 8:00 pm.",
-   "region": "San José"
-  },
-  {
-   "banda": "MACUA FEST 506: Demencia + Fumigador + Malak + Dead Planet",
-   "bar": "Bar Retro",
-   "cover": "₡3.000",
-   "direccion_display": "Bar Retro, Av. 2, 50 m este de la entrada al Barrio Chino, San José",
-   "fecha": "2026-12-19",
-   "flyer": "flyers/macua-fest-506-2026-12-19.jpg",
-   "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid0dRZfBcJq3jyKnLDvFoB11pJdEEj4CYLhNhNSV7Do6gRAZUt4JzoGzSonb2QadNGFl&id=61590304562701",
-   "hora": "19:00",
-   "region": "San José"
-  },
-  {
-   "banda": "Mentados (Fiesta Navideña)",
-   "bar": "Stereo Caníbal",
-   "cover": "General ₡7.000 / VIP ₡10.000",
-   "direccion_display": "Av 1, Calle 11-15, San José",
-   "fecha": "2026-12-19",
-   "flyer": "flyers/mentados-fiesta-navidena-2026-12-19.png",
-   "fuente": "https://latiqueteracr.com/producto/fiesta-navidena-de-mentados/",
-   "hora": "20:00",
-   "nota": "Fiesta Navideña con Ara Macao como artista invitado. Entradas en latiqueteracr.com.",
-   "region": "San José"
-  },
-  {
-   "banda": "Senda'91 — Especial Bunbury & Héroes del Silencio",
-   "bar": "Club Oasis",
-   "cover": "₡4.000 preventa / ₡6.000 día del evento",
-   "direccion_display": "Oasis, La Calle, Calle 61, San Pedro, Montes de Oca",
-   "fecha": "2026-12-19",
-   "flyer": "flyers/senda-91-especial-bunbury-heroes-del-silencio-2026-12-19.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1898383/senda-91-tributo-a-bunbury-y-heroes-del-silencio-en-bar-oasis",
-   "hora": "21:00",
-   "region": "San José"
-  },
-  {
-   "banda": "MarAdentro — Tributo a Héroes del Silencio",
-   "bar": "El Muro",
-   "fecha": "2026-12-19",
-   "hora": "21:00",
-   "cover": "₡10.000",
-   "flyer": "flyers/maradentro-2026-12-19.jpg",
-   "direccion_display": "Calle 7, Avenida 5 y 7, San José",
-   "region": "San José",
-   "fuente": "https://www.facebook.com/maradentrocr/posts/pfbid02SksmNbhvXf9wsJfhZNwwqKgGGuBLWNc3opxQjfXYGnvGLyUnxGGaauE7HKcNNPoBl",
-   "nota": "Mega Chivo Navideño, 3 horas dedicadas a Héroes del Silencio; reservas SINPE 8332-8255."
-  },
-  {
-   "banda": "Las Tortugas — Navidad Rockera",
-   "bar": "Yellow Submarine Bar",
-   "fecha": "2026-12-19",
-   "hora": "21:00",
-   "cover": "₡5.000 preventa",
-   "flyer": "",
-   "direccion_display": "Yellow Submarine Bar, C.C. Plaza Los Colegios, Av 65, Moravia, San José",
-   "region": "San José",
-   "fuente": "https://www.facebook.com/tortugasrock/posts/pfbid07nwARsPwSqvuC9u154JKQmxHVnFT2Znwvrf5ZxkDchd41KaYzpMKLTRh7zQ9yw5Wl",
-   "nota": "Rock clásico en vivo, Navidad Rockera. Reserva al 8342-9214."
-  },
   {
    "banda": "Stereo Fest: Joaquín Barquero + Nájera Music + Nandez + Overlord + Inception + Kay-Man",
    "bar": "Stereo Caníbal",
