@@ -1,5 +1,5 @@
 {
- "stamp": "20261220-1916",
+ "stamp": "20261221-0521",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,16 +7,16 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261220-1916/mercadito-la-california-4cbb40d7.png",
-    "candidatos/20261220-1916/mercadito-la-california-7db738b9.jpg",
-    "candidatos/20261220-1916/mercadito-la-california-6cde7c7b.jpg",
-    "candidatos/20261220-1916/mercadito-la-california-304f512a.png",
-    "candidatos/20261220-1916/mercadito-la-california-29e378c4.png",
-    "candidatos/20261220-1916/mercadito-la-california-b7927ad7.png",
-    "candidatos/20261220-1916/mercadito-la-california-e56144b6.png",
-    "candidatos/20261220-1916/mercadito-la-california-2b8f49fc.png",
-    "candidatos/20261220-1916/mercadito-la-california-dacec4f7.png",
-    "candidatos/20261220-1916/mercadito-la-california-636d55cd.png"
+    "candidatos/20261221-0521/mercadito-la-california-7db738b9.jpg",
+    "candidatos/20261221-0521/mercadito-la-california-304f512a.png",
+    "candidatos/20261221-0521/mercadito-la-california-29e378c4.png",
+    "candidatos/20261221-0521/mercadito-la-california-b7927ad7.png",
+    "candidatos/20261221-0521/mercadito-la-california-e56144b6.png",
+    "candidatos/20261221-0521/mercadito-la-california-2b8f49fc.png",
+    "candidatos/20261221-0521/mercadito-la-california-636d55cd.png",
+    "candidatos/20261221-0521/mercadito-la-california-6b4d4a1f.png",
+    "candidatos/20261221-0521/mercadito-la-california-e832d9f8.png",
+    "candidatos/20261221-0521/mercadito-la-california-11dc2f81.png"
    ]
   },
   {
@@ -36,6 +36,7 @@
   "Casa Azul: sin fuente web, revision manual o WhatsApp",
   "MundoLoco El Chante: sin fuente web, revision manual o WhatsApp",
   "Pepper's Club: sin fuente web, revision manual o WhatsApp",
+  "Amon Solar: sin fuente web, revision manual o WhatsApp",
   "Yellow Submarine Bar: FB/IG configurado pero requiere token o revision manual",
   "Jazz Café: FB/IG configurado pero requiere token o revision manual",
   "Bar Chamuco: sin fuente web, revision manual o WhatsApp",
