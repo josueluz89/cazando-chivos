@@ -1,0 +1,77 @@
+{
+ "candidatos": [
+  {
+   "banda": "Lo mejor de Toto & Journey",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "fecha": "2027-02-18",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1461457/diesel-rock",
+   "hora": "20:00",
+   "nota": "EN VENTANA. GAM Cultural confirma fecha/hora/lugar (2027-02-18 20:00 Jazz Café Escazú) pero sigue sin nombrar la banda ejecutante ni cover al 2026-12-22. Dudoso: no publicar hasta confirmar banda en vivo.",
+   "region": "San José"
+  },
+  {
+   "banda": "Dirty Jack",
+   "bar": "Jazz Café Escazú",
+   "cover": "",
+   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+   "fecha": "2027-01-06",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1900754/dirty-jack",
+   "hora": "20:00",
+   "nota": "12vo aniversario. Genero sigue sin confirmar al 2026-12-22 en GAM Cultural ni busqueda web; DUDOSO, no publicar sin confirmar rock para arriba.",
+   "region": "San José"
+  },
+  {
+   "banda": "NOTHING",
+   "bar": "Oasis, La Calle",
+   "cover": "₡17.500–₡20.000",
+   "direccion_display": "Oasis, La Calle, Calle 61, San Pedro, Montes de Oca",
+   "fecha": "2027-02-27",
+   "flyer": "",
+   "fuente": "https://www.gamcultural.com/cr/events/1875672/nothing",
+   "hora": "20:00",
+   "nota": "FUERA DE VENTANA (FIN 2027-02-20); entra ~2026-12-29. Shoegaze/rock alternativo con guitarras distorsionadas segun GAM Cultural/Starticket.",
+   "region": "San José"
+  },
+  {
+   "banda": "Miguel Mateos — Solos en América 40 años",
+   "bar": "CIC ANDE (Anfiteatro)",
+   "cover": "USD 75–130 (OMTICKET)",
+   "direccion_display": "CIC ANDE, Belén, Heredia",
+   "fecha": "2027-02-28",
+   "flyer": "",
+   "fuente": "https://crhoy.com/entretenimiento/miguel-mateos-prepara-un-viaje-al-pasado-con-su-regreso-a-costa-rica/",
+   "hora": "19:00",
+   "nota": "FUERA DE VENTANA (FIN 2027-02-20); entra ~2026-12-30. Rock en español con banda completa.",
+   "region": "Heredia"
+  },
+  {
+   "banda": "ACERO - Heavy Metal Costa Rica",
+   "bar": "Bar y Restaurante Don Perro",
+   "cover": "",
+   "direccion_display": "Bar y Restaurante Don Perro (ubicacion por confirmar)",
+   "fecha": "2027-02-27",
+   "flyer": "",
+   "fuente": "https://www.bandsintown.com/es/c/heredia-costa-rica",
+   "hora": "19:00",
+   "nota": "FUERA DE VENTANA y lugar sin ubicacion confirmada en Bandsintown. No publicar hasta confirmar que es GAM.",
+   "region": "San José"
+  },
+  {
+   "banda": "Mägo de Oz — La Noche de las Brujas",
+   "bar": "Pepper's Club",
+   "cover": "",
+   "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
+   "fecha": "2027-02-21",
+   "flyer": "",
+   "fuente": "https://events.lat/blog/mago-de-oz-gira-latinoamerica-2027-la-noche-de-las-brujas-fechas",
+   "hora": "19:00",
+   "nota": "FUERA DE VENTANA por un dia (FIN 2027-02-20); entra 2026-12-23. Folk metal espanol; boletera Publitickets segun events.lat (actualizado 2026-12-22); hora 19:00 segun boletera, la pagina de la banda pone 21:00 en todas las fechas — confirmar al publicar.",
+   "region": "San José"
+  }
+ ],
+ "nota": "Corrida 2026-12-22 tarde: 1 evento nuevo publicable (ALL ABOUT ROCK / Carters, Jazz Cafe Escazu, 2027-02-20, entro en ventana hoy). FB me OK; FB events discover x4 (rock en vivo/tributo rock/concierto rock/metal en vivo, San Jose 30mi, 2026-12-22..2027-02-20) = 0 resultados. Paginas FB de bares 403 conocidas, no fingidas; Homel Lewis anuncia en historias (no legibles por API) y busqueda web sin chivo proximo GAM. Web revisada: GAM Cultural (Jazz Cafe/Amon Solar), Bandsintown, Starticket (sin rock nuevo en ventana; Ultimo Asalto ya en cartelera, We Are One 16-abr fuera), eticket (sin rock en ventana), Passline via busqueda (sin rock en ventana), eventos.cr via busqueda (sin resultados propios). Excluidos: Santos Rock 16-ene Santa Maria de Dota (fuera GAM), Shakira/Ha*Ash pop, Cocofunka funk, Bragolin/Carrellee darkwave 12-feb, Gerardo y Los Hicsos tropical, Plancha Live baladas, Karretero electronico, Clan Of Xymox 14-mar / Acid King 21-mar / La Dispute may (fuera de ventana). Hellripper sigue 19:00 Starticket vs 20:00 GAM (ya anotado en cartelera). Sin cancelaciones detectadas. Ventana 2026-12-22..2027-02-20: salen Stereo Fest y Whitecross (20-dic, pasados)."
+}

@@ -1,53 +1,5 @@
 [
  {
-  "banda": "NOX Melodiam + Quienes Somos?",
-  "bar": "Mundoloco El Chante",
-  "cover": "Preventa ₡4,000 (2x₡7,000) / día del evento ₡5,000",
-  "direccion_display": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
-  "fecha": "2026-11-05",
-  "flyer": "flyers/nox-melodiam-quienes-somos-2026-11-05.jpg",
-  "fuente": "https://www.bandsintown.com/es/e/108948088-nox-melodiam-at-mundoloco-el-chante",
-  "hora": "19:30",
-  "nota": "NOXTIFICADOS Vol. 1: noche llena de rock. NOX Melodiam (rock/metal/pop punk de Cartago) + Quienes Somos?. Preventa al 7285-8486.",
-  "region": "San José"
- },
- {
-  "banda": "Tierra Santa + Dragonfly",
-  "bar": "Mercadito La California",
-  "fecha": "2026-11-06",
-  "hora": "18:00",
-  "cover": "",
-  "flyer": "",
-  "direccion_display": "Mercadito La California, San José",
-  "region": "San José",
-  "fuente": "https://passline.cr",
-  "entradas": "Heavy/power metal español."
- },
- {
-  "banda": "Rawhead en concierto — White Metal (covers)",
-  "bar": "Auditorio Vida Abundante",
-  "fecha": "2026-11-06",
-  "hora": "19:00",
-  "cover": "Gratis",
-  "flyer": "",
-  "direccion_display": "50 metros sur de La KIA, La Uruca",
-  "region": "San José",
-  "fuente": "https://www.facebook.com/events/1539369150695684/",
-  "nota": "Metal y Fe presenta. Entrada gratuita."
- },
- {
-  "banda": "Rock Hyrax — The Awakening",
-  "bar": "La Esquina Rock Bar",
-  "cover": "Preventa ₡2.000 / día del evento ₡3.000",
-  "direccion_display": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
-  "fecha": "2026-11-06",
-  "flyer": "flyers/rock-hyrax-the-awakening-2026-11-06.jpg",
-  "fuente": "https://ticoticket.com/event/5/rock-hyrax-the-awakening",
-  "hora": "20:00",
-  "nota": "Concierto debut en vivo: clásicos del rock y metal. Reservas 8941-6204 / 7114-7439.",
-  "region": "Heredia"
- },
- {
   "banda": "Kaos Urbano + Bastardos Oi!",
   "bar": "Mercadito La California",
   "cover": "₡27.000 final",
@@ -1849,5 +1801,17 @@
   "region": "San José",
   "fuente": "https://eleven-to.com/product/alcest-les-chants-de-laurore-latin-america-2027/",
   "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log)."
+ },
+ {
+  "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
+  "bar": "Jazz Café Escazú",
+  "fecha": "2027-02-20",
+  "hora": "20:00",
+  "cover": "₡10.000",
+  "flyer": "flyers/all-about-rock-nuestro-10-aniversario-carters-2027-02-20.jpg",
+  "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+  "region": "San José",
+  "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
+  "nota": "10 aniversario de Carters; clásicos del rock en vivo (Beatles, Guns N' Roses, AC/DC, Queen, Led Zeppelin y más). Entró en ventana el 2026-12-22."
  }
 ]
