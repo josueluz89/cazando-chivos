@@ -1,890 +1,902 @@
 {
- "actualizado": "2026-12-22T15:10:26-06:00",
- "ventana_dias": 60,
- "zonas": [
-  "San José"
- ],
- "eventos": [
-  {
-   "banda": "FIN DE AÑO FIESTA METALERA: Fumigador + Trenches of Hadal + Golgota + Insanity + Dead Planet",
-   "bar": "Bar Starview",
-   "cover": "₡2.000",
-   "direccion_display": "Bar Starview, La Línea, Barrio Otoya, San José",
-   "fecha": "2026-12-26",
-   "flyer": "flyers/fiesta-metalera-2026-12-26.jpg",
-   "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid0dRZfBcJq3jyKnLDvFoB11pJdEEj4CYLhNhNSV7Do6gRAZUt4JzoGzSonb2QadNGFl&id=61590304562701",
-   "hora": "Por confirmar",
-   "nota": "El flyer de Trenches of Hadal en Threads lista a Boleota en lugar de Golgota; se publica con Golgota según el flyer de Fumigador y de Golgota CR.",
-   "region": "San José"
-  },
-  {
-   "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
-   "bar": "MundoLoco El Chante",
-   "fecha": "2026-12-27",
-   "hora": "14:00",
-   "cover": "₡8.500 preventa / ₡9.500 día del evento",
-   "flyer": "flyers/stone-dive-2026-12-27.jpg",
-   "direccion_display": "MundoLoco El Chante, San Pedro, Montes de Oca",
-   "region": "San José",
-   "fuente": "https://www.instagram.com/p/DgOG4IJBpO5/",
-   "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
-   "entradas": "Reservas WhatsApp 6316 3139"
-  },
-  {
-   "banda": "The Heist + Zaguate + The Followers",
-   "bar": "Amón Solar",
-   "cover": "₡2.500",
-   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-   "fecha": "2027-01-08",
-   "flyer": "flyers/the-heist-zaguate-the-followers-2027-01-08.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1900729/chivo-the-heist-zaguate-the-followers",
-   "hora": "19:00",
-   "nota": "Chivo de rock alternativo en vivo. Puertas 19:00, cupo limitado, mayores de edad. Entradas en Starticket (https://starticket.cr/e/chivo-the-heist-zaguate-the-followers/10814).",
-   "region": "San José"
-  },
-  {
-   "banda": "Liberación Punk + Gorilla Fun",
-   "bar": "Bar Klandestino",
-   "fecha": "2027-01-09",
-   "hora": "17:00",
-   "cover": "",
-   "flyer": "flyers/liberacion-punk-2027-01-09.jpg",
-   "direccion_display": "Bar Klandestino, San Pedro, San José",
-   "region": "San José",
-   "fuente": "https://www.bandsintown.com/es/c/san-pedro-costa-rica/all-dates/genre/all-genres?free=true",
-   "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco). Gorilla Fun se suma esa noche según su póster oficial (28-nov)."
-  },
-  {
-   "banda": "Blaze Bayley (Iron Maiden Anniversary)",
-   "bar": "Mercadito La California",
-   "cover": "",
-   "direccion_display": "Mercadito La California, Barrio La California, San José",
-   "entradas": "Entradas en Passline e Insomnio. Exvocalista de Iron Maiden, temas de The X Factor, Virtual XI y Best of the Beast. Producción Carmona Live.",
-   "fecha": "2027-01-14",
-   "flyer": "flyers/blaze-bayley-2027-01-14.jpg",
-   "fuente": "https://www.facebook.com/costaricaysusconciertos/posts/pfbid0HGMwBZ2ySb7Dq2qH7f2V7W9FFx1p4KkVvWVi4YSVR8wqKe1C7LSj3fAsrAtXAZ1ul",
-   "hora": "Por confirmar",
-   "region": "San José"
-  },
-  {
-   "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
-   "bar": "Oasis",
-   "cover": "",
-   "direccion_display": "Oasis, San Pedro",
-   "fecha": "2027-01-16",
-   "flyer": "",
-   "fuente": "https://subterraneoamerical.com/nomat-presenta-suenos-y-sombras/",
-   "hora": "Por confirmar",
-   "nota": "Punk rock melódico; presentación del EP Sueños y Sombras con SoloCarne como invitada; hora y más bandas por anunciar.",
-   "region": "San José"
-  },
-  {
-   "banda": "Avatar",
-   "bar": "Pepper's Club",
-   "cover": "",
-   "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
-   "entradas": "Metal en vivo; gira internacional.",
-   "fecha": "2027-01-20",
-   "flyer": "flyers/avatar-2027-01-20.jpg",
-   "fuente": "https://www.bandsintown.com/es/e/108758328-avatar-at-pepper's-club",
-   "hora": "18:30",
-   "nota": "Confirmado por Bandsintown: Avatar (metal, Suecia) en Pepper's Club.",
-   "region": "San José"
-  },
-  {
-   "banda": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
-   "bar": "Jazz Café Escazú",
-   "fecha": "2027-01-20",
-   "hora": "20:00",
-   "cover": "₡6.000",
-   "flyer": "flyers/el-rito-soda-stereo-20-años-de-gira-me-verás-volver-tributo-a-soda-stereo-2027-01-20.png",
-   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1897700/soda-stereo-20-anos-de-gira-me-veras-volver",
-   "nota": "Reservaciones WA 8404-2923"
-  },
-  {
-   "banda": "Evergreen Terrace",
-   "bar": "Amon Solar",
-   "cover": "Fase 2 ₡19.850",
-   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-   "fecha": "2027-01-22",
-   "flyer": "flyers/evergreen-terrace-2027-01-22.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1832453/sofi-paez",
-   "hora": "20:00",
-   "nota": "Metalcore de Jacksonville, Florida; regresa a CR después de casi 22 años. Confirmado en Starticket (Fase 1 ₡17.050 agotada, Fase 2 ₡19.850), GAM agenda Amon Solar y Concert Archives. Entra en ventana de 60 días hoy 2026-11-23 (FIN 2027-01-22).",
-   "region": "San José"
-  },
-  {
-   "banda": "Overlord",
-   "bar": "Bar Starview",
-   "cover": "",
-   "direccion_display": "Bar Starview, La Línea, Barrio Otoya, San José",
-   "fecha": "2027-01-24",
-   "flyer": "flyers/overlord-2027-01-24.jpg",
-   "fuente": "https://www.instagram.com/reel/DfX3UV5PN0T/",
-   "hora": "16:00",
-   "region": "San José"
-  },
-  {
-   "banda": "Último Asalto",
-   "bar": "Club Oasis",
-   "cover": "Early bird ₡20.000; general ₡25.450",
-   "direccion_display": "Oasis La Calle, San Pedro, San José",
-   "fecha": "2027-01-24",
-   "flyer": "flyers/ultimo-asalto-2027-01-24.jpg",
-   "fuente": "https://starticket.cr/e/ultimo-asalto/10584?ref=startickethome",
-   "hora": "17:00",
-   "nota": "Oi!/street punk (Barcelona, 25+ años); abren The Agrios, Golpe de Estado y Disturbio Kallejero (flyer confirmado 14-dic); entradas en Starticket",
-   "region": "San José"
-  },
-  {
-   "banda": "Apocalyptica",
-   "bar": "Pepper's Club",
-   "fecha": "2027-01-24",
-   "hora": "19:30",
-   "cover": "",
-   "flyer": "flyers/apocalyptica-2027-01-24.jpg",
-   "direccion_display": "Pepper's Club, Zapote, San José",
-   "region": "San José",
-   "fuente": "https://www.bandsintown.com/es/a/2210-apocalyptica",
-   "nota": "Apocalyptica Plays Metallica Vol. 2 + hits; gira LatAm; entradas eleven.to / insomnio."
-  },
-  {
-   "banda": "Hellripper",
-   "bar": "Amón Solar",
-   "cover": "",
-   "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
-   "fecha": "2027-01-26",
-   "flyer": "flyers/hellripper-2027-01-26.jpg",
-   "fuente": "https://starticket.cr/e/hellripper/9302?ref=startickethome",
-   "hora": "19:00",
-   "nota": "Black/speed metal (Escocia), gira Latinoamérica 2027; GAM Cultural indica 20:00 — hora por confirmar; cover por confirmar",
-   "region": "San José"
-  },
-  {
-   "banda": "MTV Unplugged: Una noche para revivir los 90's",
-   "bar": "Jazz Café Escazú",
-   "cover": "₡10.000",
-   "direccion_display": "Jazz Café Escazú",
-   "entradas": "TiqueteBox",
-   "fecha": "2027-01-28",
-   "flyer": "flyers/mtv-unplugged-una-noche-para-revivir-los-90-s-2027-01-28.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1891353/mtv-unplugged-una-noche-para-revivir-los-90-s",
-   "hora": "20:00",
-   "nota": "Tributo en vivo a los 90: Nirvana, Alice in Chains, Pearl Jam, The Cranberries, Alanis Morissette, Stone Temple Pilots. Músicos: Jimena Bermúdez, Luis Bermúdez, Javier Chaves, Beto Durán, José Pérez, Juan Manuel Rodríguez Orozco y Ari Lotringer. Produce Bermúdez Entertainment.",
-   "region": "San José"
-  },
-  {
-   "banda": "Gorilla Fun (showcase acústico)",
-   "bar": "MundoLoco El Chante",
-   "cover": "",
-   "direccion_display": "MundoLoco El Chante, San Pedro",
-   "fecha": "2027-01-28",
-   "flyer": "flyers/gorilla-fun-2027-01-28.jpg",
-   "fuente": "https://www.instagram.com/p/DgRo6ult1gf/",
-   "hora": "20:00",
-   "nota": "Showcase acústico en vivo, según el póster oficial de la banda.",
-   "region": "San José"
-  },
-  {
-   "banda": "Lebanon Hanover + SOFT VEIN",
-   "bar": "Amón Solar",
-   "cover": "₡25.000/₡30.000/₡40.000",
-   "direccion_display": "Amón Solar, Calle 3, Av 9-11, Barrio Amón, San José",
-   "fecha": "2027-02-03",
-   "flyer": "",
-   "fuente": "https://www.facebook.com/events/1011299834969216",
-   "hora": "19:00",
-   "nota": "Lebanon Hanover principal, SOFT VEIN invitado. Darkwave/post-punk en vivo. Corrección 2026-12-18 según evento de Facebook.",
-   "region": "San José"
-  },
-  {
-   "banda": "REFORMA PROTESTANTE — Punk Rock",
-   "bar": "Auditorio Vida Abundante",
-   "cover": "Gratis",
-   "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
-   "fecha": "2027-02-05",
-   "flyer": "flyers/reforma-protestante-punk-rock-2027-02-05.jpg",
-   "fuente": "https://www.gamcultural.com/cr/events/1874721/reforma-protestante-punk-rock",
-   "hora": "19:00",
-   "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
-   "region": "San José"
-  },
-  {
-   "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
-   "bar": "Pepper's Club",
-   "fecha": "2027-02-09",
-   "hora": "20:00",
-   "cover": "₡31.000 general / ₡41.000 VIP",
-   "flyer": "",
-   "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
-   "region": "San José",
-   "fuente": "https://eleven-to.com/product/alcest-les-chants-de-laurore-latin-america-2027/",
-   "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log)."
-  },
-  {
-   "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
-   "bar": "Jazz Café Escazú",
-   "fecha": "2027-02-20",
-   "hora": "20:00",
-   "cover": "₡10.000",
-   "flyer": "flyers/all-about-rock-nuestro-10-aniversario-carters-2027-02-20.jpg",
-   "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
-   "region": "San José",
-   "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
-   "nota": "10 aniversario de Carters; clásicos del rock en vivo (Beatles, Guns N' Roses, AC/DC, Queen, Led Zeppelin y más). Entró en ventana el 2026-12-22."
-  }
- ],
- "locales": [
-  {
-   "nombre": "Amon Solar",
-   "direccion": "Calle 3, Av 9-11, Barrio Amón, San José",
-   "estilo": "Bar / centro cultural, música en vivo",
-   "historial": [
-    "Rotten Souls",
-    "Belial Horde",
-    "Suppressor",
-    "Enfleshed"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Bar Alcatraz",
-   "direccion": "Av. 1 / Calle 5, Heredia",
-   "estilo": "Rock / alternativo, eventos de tatuajes",
-   "historial": [
-    "Iron Fist"
-   ],
-   "telefono": "83503333"
-  },
-  {
-   "nombre": "Bar Chamuco",
-   "direccion": "Cartago, frente al antiguo Hogares Crea",
-   "estilo": "Bar rock, classics rock show",
-   "historial": [
-    "Flashback"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Bar Legendario",
-   "direccion": "Calle 4, de Correos 100 m oeste y 125 m sur, Heredia (Yesterday Classic Rock Bar, mismo local)",
-   "estilo": "Rock y metal, tributos",
-   "historial": [
-    "Wrathchilds (tributo Iron Maiden)",
-    "Vacíos Cuerpos (México, darkwave/post-punk — 29 may 2026)"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Casa Jimmy",
-   "direccion": "Santa Ana",
-   "estilo": "Bar, tributos de rock",
-   "historial": [
-    "Bad Moon (tributo Creedence)"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "El Muro ArtPub & Comedy Club",
-   "direccion": "50 m norte del Parque Morazán, Barrio Amón, San José",
-   "estilo": "Art pub, tributos de rock",
-   "historial": [
-    "MarAdentro (tributo Héroes del Silencio)"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Pepper's Club",
-   "direccion": "Av. 34, Calle 61-63, Zapote, San José",
-   "estilo": "Live music venue: conciertos nacionales e internacionales",
-   "historial": [
-    "Servile Conceptions (USA)",
-    "Colemesis",
-    "Arsenal",
-    "Golgota"
-   ],
-   "telefono": "63299999"
-  },
-  {
-   "nombre": "Yellow Submarine Bar",
-   "direccion": "C.C. Plaza Los Colegios, Av 65, Moravia",
-   "estilo": "Bar rock, tributos en vivo",
-   "historial": [
-    "Las Tortugas (tributos Pink Floyd, The Doors, Creedence)"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Mercadito La California",
-   "direccion": "Calle 21, Av 0-1, Barrio La California, San José",
-   "estilo": "Mercado urbano, conciertos de rock",
-   "historial": [
-    "Gandhi",
-    "Magpie Jay",
-    "A Flock of Seagulls"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "MundoLoco El Chante",
-   "direccion": "San Pedro",
-   "estilo": "Rock en vivo",
-   "historial": [
-    "Tiempos del Lucero",
-    "Perrozompopo",
-    "Corpse Garden",
-    "Seka"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Jazz Café",
-   "direccion": "Paralela a la Autopista Próspero Fernández, Escazú",
-   "estilo": "Café-concierto, tributos de rock y pop",
-   "historial": [
-    "Diesel",
-    "D'Classics"
-   ],
-   "telefono": "22538933"
-  },
-  {
-   "nombre": "Mangisfera",
-   "direccion": "Grecia",
-   "estilo": "Bar, tributos de rock",
-   "historial": [
-    "Bad Moon (tributo Creedence)"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Anfiteatro Imperial (Parque Viva)",
-   "direccion": "Parque Viva, La Guácima, Alajuela",
-   "estilo": "Anfiteatro, conciertos internacionales",
-   "historial": [
-    "Def Leppard",
-    "Extreme"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Bar Reflexiones",
-   "direccion": "San Rafael de Heredia",
-   "estilo": "Rock clásico, tributos y música original",
-   "historial": [
-    "Black Cat Project (tributo Red Hot Chili Peppers)",
-    "Cannibals Band (rock clásico: Led Zeppelin, Heart, Blondie)",
-    "Rades Band (tributo Iron Maiden)",
-    "Nancy Garita (Fleetwood Mac, ABBA)",
-    "Perfect Strangers",
-    "Homel L.",
-    "Supersticion",
-    "The Regent Noir",
-    "MAMUT (rock clásico: Jethro Tull, Def Leppard, AC/DC, Pink Floyd — 2 mar 2019)",
-    "Easy Rider (ene 2020)"
-   ],
-   "telefono": "88141791"
-  },
-  {
-   "nombre": "Campo Verde",
-   "direccion": "Atenas",
-   "estilo": "Bar, tributos de rock",
-   "historial": [
-    "Bad Moon (tributo Creedence)"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Al Son del Fuego",
-   "direccion": "Detrás de la iglesia del parque central, Heredia",
-   "estilo": "Restaurante/bar, música en vivo: rock español/inglés, trova, reggae",
-   "historial": [
-    "Milton Abarca"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Bar Retro",
-   "direccion": "Av. 2, 50 m este de la entrada al Barrio Chino, frente a parada de Tres Ríos, San José",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Casa Azul",
-   "direccion": "Dirección sin confirmar",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Cheers Cantina",
-   "direccion": "Plaza Real Cariari, Local #1, Heredia",
-   "estilo": "Cantina, música en vivo los viernes",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Mini Taberna",
-   "direccion": "Dirección sin confirmar",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Auditorio Vida Abundante",
-   "direccion": "La Uruca, San José",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Music Factory",
-   "direccion": "Los Yoses",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Centro de Eventos Pedregal",
-   "direccion": "Dirección sin confirmar",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Oasis",
-   "direccion": "San Pedro",
-   "estilo": "",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Butts Bar",
-   "direccion": "",
-   "estilo": "Bar metal, música en vivo",
-   "historial": [],
-   "telefono": ""
-  },
-  {
-   "nombre": "Casey's Bar & Restaurante",
-   "direccion": "San Pedro de Poás, Alajuela",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Art Fest Urbano",
-   "direccion": "Curridabat, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Stein Room",
-   "direccion": "El Carmen, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Fulcro Gastro Bar",
-   "direccion": "Quebradilla, Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Estadio Nacional",
-   "direccion": "Estadio Nacional, La Sabana, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Campo Ferial Hogar de Ancianos",
-   "direccion": "Calle 5 20501, Atenas, Alajuela (Hogar de Ancianos Hortensia Rodríguez Sandoval de Bolaños)",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "London Room",
-   "direccion": "London Room, Paseo Colón, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "El Sótano",
-   "direccion": "San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Central Pub London Room",
-   "direccion": "Av 2, Calle 38-40, Paseo Colón, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "CIC ANDE (Anfiteatro)",
-   "direccion": "CIC ANDE, San Antonio de Belén, Heredia",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Xcape Bar La Calle",
-   "direccion": "Xcape Bar La Calle, San Pedro, Montes de Oca",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Palacio de los Deportes",
-   "direccion": "Palacio de los Deportes, Heredia",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Fonda Mi Viejo",
-   "direccion": "Barva, Heredia",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Teatro Espressivo",
-   "direccion": "Momentum Pinares, Curridabat, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Club de Bello",
-   "direccion": "Club de Bello, Escazú",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Stereo Caníbal",
-   "direccion": "Stereo Caníbal, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Antologías",
-   "direccion": "Antologías, Desamparados",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Montaña Viva",
-   "direccion": "Montaña Viva, Fraijanes",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "El Corsa",
-   "direccion": "El Corsa, Calle de la Amargura, San Pedro, Montes de Oca",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "La Esquina Rock Bar",
-   "direccion": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Mundoloco El Chante",
-   "direccion": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Retro Videos Clasicos Chepe 50's, 60's, 70's Y 80's",
-   "direccion": "75 este del arco del, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Cartago Ruins",
-   "direccion": "Cartago Ruins (Parque de Las Ruinas), Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Bar Starview",
-   "direccion": "La Línea, Barrio Otoya, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Pepper Club",
-   "direccion": "Pepper Club, Zapote, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Clande Arte Rock",
-   "direccion": "Clande Arte Rock, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Teatro Eugene O'Neill",
-   "direccion": "San Pedro, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Club Oasis",
-   "direccion": "Club Oasis, Calle de la Amargura, San Pedro",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Anfiteatro de Cartago",
-   "direccion": "Anfiteatro de Cartago, Cartago",
-   "estilo": "Anfiteatro, música en vivo",
-   "historial": [
-    "Elektra Stroke"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Plaza Mayor de Cartago",
-   "direccion": "Plaza Mayor, Cartago centro",
-   "estilo": "Plaza pública, conciertos municipales gratuitos",
-   "historial": [
-    "Gaviota",
-    "Pimienta Negra",
-    "Contraforma"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Fever Sport Bar",
-   "direccion": "300 m oeste de Casa Presidencial, Zapote, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Pisos Rústicos San Antonio",
-   "direccion": "Pisos Rústicos San Antonio, Quebradilla, Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Bar Restaurante LA SODA del Guarco",
-   "direccion": "25 sur del parque, El Tejar, El Guarco, Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "15NA Pub",
-   "direccion": "Av. 33, Guadalupe, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "La Linea Restaurant and Bar",
-   "direccion": "Dirección sin confirmar",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Amón Solar",
-   "direccion": "Amón Solar, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Las Arcadas",
-   "direccion": "Las Arcadas, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "El Muro",
-   "direccion": "Calle 7, Avenida 5 y 7, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Bar Klandestino",
-   "direccion": "Bar Klandestino, San Pedro, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Kiosko del Parque, Tejar",
-   "direccion": "Kiosko del Parque, Tejar de El Guarco, Cartago",
-   "estilo": "Kiosko / anfiteatro al aire libre, música en vivo",
-   "historial": [
-    "Flashback Rock Show"
-   ],
-   "telefono": ""
-  },
-  {
-   "nombre": "Laika Rock Bar y Café",
-   "direccion": "100 m oeste y 25 m sur de la esquina NO del Parque de la Basílica, Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Parque Central de Grecia",
-   "direccion": "Bulevar del Parque Central, Grecia, Alajuela",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Jazz Café Escazú",
-   "direccion": "Ruta 27, Lateral, San Rafael, Escazú",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Hooligan's City Mall",
-   "direccion": "City Mall, Alajuela",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Restaurante Trova y Más",
-   "direccion": "San Rafael de Heredia",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Bar Relatos",
-   "direccion": "75 norte de Banco Davivienda, Grecia",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Cervecería Eremita",
-   "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
-   "estilo": "Cervecería artesanal / LDR Metalhood House, metal en vivo",
-   "telefono": "",
-   "historial": [
-    "Laberinto de Reyes",
-    "Inkharma",
-    "mantis",
-    "Morfinx"
-   ]
-  },
-  {
-   "nombre": "Trapiche Familia Brenes",
-   "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
-   "estilo": "Trapiche / espacio rural, música en vivo",
-   "telefono": "",
-   "historial": [
-    "Punto de Quiebre",
-    "Impaciencia",
-    "Voltaje",
-    "Advertencia",
-    "Los Buitres",
-    "The Ketos"
-   ]
-  },
-  {
-   "nombre": "Utopía Club",
-   "direccion": "Utopía Club, San Pedro",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Cosmos Restaurante",
-   "direccion": "Cosmos Restaurante, Ruta Nacional Secundaria 211, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "La Pista Classics",
-   "direccion": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Mechas Rock Bar",
-   "direccion": "Mechas Rock Bar, Orosi, Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Tempo Restaurante",
-   "direccion": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Casa Felix",
-   "direccion": "Casa Felix, La California, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Mini Taberna Rock",
-   "direccion": "Mini Taberna Rock, Gravilias, Desamparados",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Bar Barbudos",
-   "direccion": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  },
-  {
-   "nombre": "Twistin' Bones",
-   "direccion": "Edificio Las Arcadas, San José",
-   "estilo": "",
-   "telefono": "",
-   "historial": []
-  }
- ]
+  "actualizado": "2026-12-25T15:27:32-06:00",
+  "ventana_dias": 60,
+  "zonas": [
+    "San José"
+  ],
+  "eventos": [
+    {
+      "banda": "FIN DE AÑO FIESTA METALERA: Fumigador + Trenches of Hadal + Golgota + Insanity + Dead Planet",
+      "bar": "Bar Starview",
+      "cover": "₡2.000",
+      "direccion_display": "Bar Starview, La Línea, Barrio Otoya, San José",
+      "fecha": "2026-12-26",
+      "flyer": "flyers/fiesta-metalera-2026-12-26.jpg",
+      "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid0dRZfBcJq3jyKnLDvFoB11pJdEEj4CYLhNhNSV7Do6gRAZUt4JzoGzSonb2QadNGFl&id=61590304562701",
+      "hora": "Por confirmar",
+      "nota": "El flyer de Trenches of Hadal en Threads lista a Boleota en lugar de Golgota; se publica con Golgota según el flyer de Fumigador y de Golgota CR.",
+      "region": "San José"
+    },
+    {
+      "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
+      "bar": "MundoLoco El Chante",
+      "fecha": "2026-12-27",
+      "hora": "14:00",
+      "cover": "₡8.500 preventa / ₡9.500 día del evento",
+      "flyer": "flyers/stone-dive-2026-12-27.jpg",
+      "direccion_display": "MundoLoco El Chante, San Pedro, Montes de Oca",
+      "region": "San José",
+      "fuente": "https://www.instagram.com/p/DgOG4IJBpO5/",
+      "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
+      "entradas": "Reservas WhatsApp 6316 3139"
+    },
+    {
+      "banda": "Dirty Jack",
+      "bar": "Jazz Café Escazú",
+      "cover": "",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "fecha": "2027-01-06",
+      "flyer": "flyers/dirty-jack-2027-01-06.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1900754/dirty-jack",
+      "hora": "20:00",
+      "nota": "12vo aniversario. Género confirmado 2026-12-25: rock-grunge (GAM Cultural, evento anterior de la banda) y rock en inglés/español (Rock & Grill 2025). Banda nueva para sources.json/personas al publicar.",
+      "region": "San José"
+    },
+    {
+      "banda": "The Heist + Zaguate + The Followers",
+      "bar": "Amón Solar",
+      "cover": "₡2.500",
+      "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+      "fecha": "2027-01-08",
+      "flyer": "flyers/the-heist-zaguate-the-followers-2027-01-08.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1900729/chivo-the-heist-zaguate-the-followers",
+      "hora": "19:00",
+      "nota": "Chivo de rock alternativo en vivo. Puertas 19:00, cupo limitado, mayores de edad. Entradas en Starticket (https://starticket.cr/e/chivo-the-heist-zaguate-the-followers/10814).",
+      "region": "San José"
+    },
+    {
+      "banda": "Liberación Punk + Gorilla Fun",
+      "bar": "Bar Klandestino",
+      "fecha": "2027-01-09",
+      "hora": "17:00",
+      "cover": "",
+      "flyer": "flyers/liberacion-punk-2027-01-09.jpg",
+      "direccion_display": "Bar Klandestino, San Pedro, San José",
+      "region": "San José",
+      "fuente": "https://www.bandsintown.com/es/c/san-pedro-costa-rica/all-dates/genre/all-genres?free=true",
+      "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco). Gorilla Fun se suma esa noche según su póster oficial (28-nov)."
+    },
+    {
+      "banda": "Blaze Bayley (Iron Maiden Anniversary)",
+      "bar": "Mercadito La California",
+      "cover": "",
+      "direccion_display": "Mercadito La California, Barrio La California, San José",
+      "entradas": "Entradas en Passline e Insomnio. Exvocalista de Iron Maiden, temas de The X Factor, Virtual XI y Best of the Beast. Producción Carmona Live.",
+      "fecha": "2027-01-14",
+      "flyer": "flyers/blaze-bayley-2027-01-14.jpg",
+      "fuente": "https://www.facebook.com/costaricaysusconciertos/posts/pfbid0HGMwBZ2ySb7Dq2qH7f2V7W9FFx1p4KkVvWVi4YSVR8wqKe1C7LSj3fAsrAtXAZ1ul",
+      "hora": "Por confirmar",
+      "region": "San José"
+    },
+    {
+      "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
+      "bar": "Oasis",
+      "cover": "",
+      "direccion_display": "Oasis, San Pedro",
+      "fecha": "2027-01-16",
+      "flyer": "",
+      "fuente": "https://subterraneoamerical.com/nomat-presenta-suenos-y-sombras/",
+      "hora": "Por confirmar",
+      "nota": "Punk rock melódico; presentación del EP Sueños y Sombras con SoloCarne como invitada; hora y más bandas por anunciar.",
+      "region": "San José"
+    },
+    {
+      "banda": "Avatar",
+      "bar": "Pepper's Club",
+      "cover": "",
+      "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
+      "entradas": "Metal en vivo; gira internacional.",
+      "fecha": "2027-01-20",
+      "flyer": "flyers/avatar-2027-01-20.jpg",
+      "fuente": "https://www.bandsintown.com/es/e/108758328-avatar-at-pepper's-club",
+      "hora": "18:30",
+      "nota": "Confirmado por Bandsintown: Avatar (metal, Suecia) en Pepper's Club.",
+      "region": "San José"
+    },
+    {
+      "banda": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
+      "bar": "Jazz Café Escazú",
+      "fecha": "2027-01-20",
+      "hora": "20:00",
+      "cover": "₡6.000",
+      "flyer": "flyers/el-rito-soda-stereo-20-años-de-gira-me-verás-volver-tributo-a-soda-stereo-2027-01-20.png",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "region": "San José",
+      "fuente": "https://www.gamcultural.com/cr/events/1897700/soda-stereo-20-anos-de-gira-me-veras-volver",
+      "nota": "Reservaciones WA 8404-2923"
+    },
+    {
+      "banda": "Evergreen Terrace",
+      "bar": "Amon Solar",
+      "cover": "Fase 2 ₡19.850",
+      "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+      "fecha": "2027-01-22",
+      "flyer": "flyers/evergreen-terrace-2027-01-22.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1832453/sofi-paez",
+      "hora": "20:00",
+      "nota": "Metalcore de Jacksonville, Florida; regresa a CR después de casi 22 años. Confirmado en Starticket (Fase 1 ₡17.050 agotada, Fase 2 ₡19.850), GAM agenda Amon Solar y Concert Archives. Entra en ventana de 60 días hoy 2026-11-23 (FIN 2027-01-22).",
+      "region": "San José"
+    },
+    {
+      "banda": "Overlord",
+      "bar": "Bar Starview",
+      "cover": "",
+      "direccion_display": "Bar Starview, La Línea, Barrio Otoya, San José",
+      "fecha": "2027-01-24",
+      "flyer": "flyers/overlord-2027-01-24.jpg",
+      "fuente": "https://www.instagram.com/reel/DfX3UV5PN0T/",
+      "hora": "16:00",
+      "region": "San José"
+    },
+    {
+      "banda": "Último Asalto",
+      "bar": "Club Oasis",
+      "cover": "Early bird ₡20.000; general ₡25.450",
+      "direccion_display": "Oasis La Calle, San Pedro, San José",
+      "fecha": "2027-01-24",
+      "flyer": "flyers/ultimo-asalto-2027-01-24.jpg",
+      "fuente": "https://starticket.cr/e/ultimo-asalto/10584?ref=startickethome",
+      "hora": "17:00",
+      "nota": "Oi!/street punk (Barcelona, 25+ años); abren The Agrios, Golpe de Estado y Disturbio Kallejero (flyer confirmado 14-dic); entradas en Starticket",
+      "region": "San José"
+    },
+    {
+      "banda": "Apocalyptica",
+      "bar": "Pepper's Club",
+      "fecha": "2027-01-24",
+      "hora": "19:30",
+      "cover": "",
+      "flyer": "flyers/apocalyptica-2027-01-24.jpg",
+      "direccion_display": "Pepper's Club, Zapote, San José",
+      "region": "San José",
+      "fuente": "https://www.bandsintown.com/es/a/2210-apocalyptica",
+      "nota": "Apocalyptica Plays Metallica Vol. 2 + hits; gira LatAm; entradas eleven.to / insomnio."
+    },
+    {
+      "banda": "Hellripper",
+      "bar": "Amón Solar",
+      "cover": "",
+      "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+      "fecha": "2027-01-26",
+      "flyer": "flyers/hellripper-2027-01-26.jpg",
+      "fuente": "https://starticket.cr/e/hellripper/9302?ref=startickethome",
+      "hora": "19:00",
+      "nota": "Black/speed metal (Escocia), gira Latinoamérica 2027; GAM Cultural indica 20:00 — hora por confirmar; cover por confirmar",
+      "region": "San José"
+    },
+    {
+      "banda": "Gorilla Fun (showcase acústico)",
+      "bar": "MundoLoco El Chante",
+      "cover": "",
+      "direccion_display": "MundoLoco El Chante, San Pedro",
+      "fecha": "2027-01-28",
+      "flyer": "flyers/gorilla-fun-2027-01-28.jpg",
+      "fuente": "https://www.instagram.com/p/DgRo6ult1gf/",
+      "hora": "20:00",
+      "nota": "Showcase acústico en vivo, según el póster oficial de la banda.",
+      "region": "San José"
+    },
+    {
+      "banda": "MTV Unplugged: Una noche para revivir los 90's",
+      "bar": "Jazz Café Escazú",
+      "cover": "₡10.000",
+      "direccion_display": "Jazz Café Escazú",
+      "entradas": "TiqueteBox",
+      "fecha": "2027-01-28",
+      "flyer": "flyers/mtv-unplugged-una-noche-para-revivir-los-90-s-2027-01-28.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1891353/mtv-unplugged-una-noche-para-revivir-los-90-s",
+      "hora": "20:00",
+      "nota": "Tributo en vivo a los 90: Nirvana, Alice in Chains, Pearl Jam, The Cranberries, Alanis Morissette, Stone Temple Pilots. Músicos: Jimena Bermúdez, Luis Bermúdez, Javier Chaves, Beto Durán, José Pérez, Juan Manuel Rodríguez Orozco y Ari Lotringer. Produce Bermúdez Entertainment.",
+      "region": "San José"
+    },
+    {
+      "banda": "Lebanon Hanover + SOFT VEIN",
+      "bar": "Amón Solar",
+      "cover": "₡25.000/₡30.000/₡40.000",
+      "direccion_display": "Amón Solar, Calle 3, Av 9-11, Barrio Amón, San José",
+      "fecha": "2027-02-03",
+      "flyer": "",
+      "fuente": "https://www.facebook.com/events/1011299834969216",
+      "hora": "19:00",
+      "nota": "Lebanon Hanover principal, SOFT VEIN invitado. Darkwave/post-punk en vivo. Corrección 2026-12-18 según evento de Facebook.",
+      "region": "San José"
+    },
+    {
+      "banda": "REFORMA PROTESTANTE — Punk Rock",
+      "bar": "Auditorio Vida Abundante",
+      "cover": "Gratis",
+      "direccion_display": "Auditorio Vida Abundante, La Uruca, San José",
+      "fecha": "2027-02-05",
+      "flyer": "flyers/reforma-protestante-punk-rock-2027-02-05.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1874721/reforma-protestante-punk-rock",
+      "hora": "19:00",
+      "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
+      "region": "San José"
+    },
+    {
+      "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
+      "bar": "Pepper's Club",
+      "fecha": "2027-02-09",
+      "hora": "20:00",
+      "cover": "₡31.000 general / ₡41.000 VIP",
+      "flyer": "",
+      "direccion_display": "Av. 34, Calle 61-63, Zapote, San José",
+      "region": "San José",
+      "fuente": "https://eleven-to.com/product/alcest-les-chants-de-laurore-latin-america-2027/",
+      "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log)."
+    },
+    {
+      "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
+      "bar": "Jazz Café Escazú",
+      "fecha": "2027-02-20",
+      "hora": "20:00",
+      "cover": "₡10.000",
+      "flyer": "flyers/all-about-rock-nuestro-10-aniversario-carters-2027-02-20.jpg",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "region": "San José",
+      "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
+      "nota": "10 aniversario de Carters; clásicos del rock en vivo (Beatles, Guns N' Roses, AC/DC, Queen, Led Zeppelin y más). Entró en ventana el 2026-12-22."
+    }
+  ],
+  "locales": [
+    {
+      "nombre": "Amon Solar",
+      "direccion": "Calle 3, Av 9-11, Barrio Amón, San José",
+      "estilo": "Bar / centro cultural, música en vivo",
+      "historial": [
+        "Rotten Souls",
+        "Belial Horde",
+        "Suppressor",
+        "Enfleshed"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Bar Alcatraz",
+      "direccion": "Av. 1 / Calle 5, Heredia",
+      "estilo": "Rock / alternativo, eventos de tatuajes",
+      "historial": [
+        "Iron Fist"
+      ],
+      "telefono": "83503333"
+    },
+    {
+      "nombre": "Bar Chamuco",
+      "direccion": "Cartago, frente al antiguo Hogares Crea",
+      "estilo": "Bar rock, classics rock show",
+      "historial": [
+        "Flashback"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Bar Legendario",
+      "direccion": "Calle 4, de Correos 100 m oeste y 125 m sur, Heredia (Yesterday Classic Rock Bar, mismo local)",
+      "estilo": "Rock y metal, tributos",
+      "historial": [
+        "Wrathchilds (tributo Iron Maiden)",
+        "Vacíos Cuerpos (México, darkwave/post-punk — 29 may 2026)"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Casa Jimmy",
+      "direccion": "Santa Ana",
+      "estilo": "Bar, tributos de rock",
+      "historial": [
+        "Bad Moon (tributo Creedence)"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "El Muro ArtPub & Comedy Club",
+      "direccion": "50 m norte del Parque Morazán, Barrio Amón, San José",
+      "estilo": "Art pub, tributos de rock",
+      "historial": [
+        "MarAdentro (tributo Héroes del Silencio)"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Pepper's Club",
+      "direccion": "Av. 34, Calle 61-63, Zapote, San José",
+      "estilo": "Live music venue: conciertos nacionales e internacionales",
+      "historial": [
+        "Servile Conceptions (USA)",
+        "Colemesis",
+        "Arsenal",
+        "Golgota"
+      ],
+      "telefono": "63299999"
+    },
+    {
+      "nombre": "Yellow Submarine Bar",
+      "direccion": "C.C. Plaza Los Colegios, Av 65, Moravia",
+      "estilo": "Bar rock, tributos en vivo",
+      "historial": [
+        "Las Tortugas (tributos Pink Floyd, The Doors, Creedence)"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Mercadito La California",
+      "direccion": "Calle 21, Av 0-1, Barrio La California, San José",
+      "estilo": "Mercado urbano, conciertos de rock",
+      "historial": [
+        "Gandhi",
+        "Magpie Jay",
+        "A Flock of Seagulls"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "MundoLoco El Chante",
+      "direccion": "San Pedro",
+      "estilo": "Rock en vivo",
+      "historial": [
+        "Tiempos del Lucero",
+        "Perrozompopo",
+        "Corpse Garden",
+        "Seka"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Jazz Café",
+      "direccion": "Paralela a la Autopista Próspero Fernández, Escazú",
+      "estilo": "Café-concierto, tributos de rock y pop",
+      "historial": [
+        "Diesel",
+        "D'Classics"
+      ],
+      "telefono": "22538933"
+    },
+    {
+      "nombre": "Mangisfera",
+      "direccion": "Grecia",
+      "estilo": "Bar, tributos de rock",
+      "historial": [
+        "Bad Moon (tributo Creedence)"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Anfiteatro Imperial (Parque Viva)",
+      "direccion": "Parque Viva, La Guácima, Alajuela",
+      "estilo": "Anfiteatro, conciertos internacionales",
+      "historial": [
+        "Def Leppard",
+        "Extreme"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Bar Reflexiones",
+      "direccion": "San Rafael de Heredia",
+      "estilo": "Rock clásico, tributos y música original",
+      "historial": [
+        "Black Cat Project (tributo Red Hot Chili Peppers)",
+        "Cannibals Band (rock clásico: Led Zeppelin, Heart, Blondie)",
+        "Rades Band (tributo Iron Maiden)",
+        "Nancy Garita (Fleetwood Mac, ABBA)",
+        "Perfect Strangers",
+        "Homel L.",
+        "Supersticion",
+        "The Regent Noir",
+        "MAMUT (rock clásico: Jethro Tull, Def Leppard, AC/DC, Pink Floyd — 2 mar 2019)",
+        "Easy Rider (ene 2020)"
+      ],
+      "telefono": "88141791"
+    },
+    {
+      "nombre": "Campo Verde",
+      "direccion": "Atenas",
+      "estilo": "Bar, tributos de rock",
+      "historial": [
+        "Bad Moon (tributo Creedence)"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Al Son del Fuego",
+      "direccion": "Detrás de la iglesia del parque central, Heredia",
+      "estilo": "Restaurante/bar, música en vivo: rock español/inglés, trova, reggae",
+      "historial": [
+        "Milton Abarca"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Bar Retro",
+      "direccion": "Av. 2, 50 m este de la entrada al Barrio Chino, frente a parada de Tres Ríos, San José",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Casa Azul",
+      "direccion": "Dirección sin confirmar",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Cheers Cantina",
+      "direccion": "Plaza Real Cariari, Local #1, Heredia",
+      "estilo": "Cantina, música en vivo los viernes",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Mini Taberna",
+      "direccion": "Dirección sin confirmar",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Auditorio Vida Abundante",
+      "direccion": "La Uruca, San José",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Music Factory",
+      "direccion": "Los Yoses",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Centro de Eventos Pedregal",
+      "direccion": "Dirección sin confirmar",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Oasis",
+      "direccion": "San Pedro",
+      "estilo": "",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Butts Bar",
+      "direccion": "",
+      "estilo": "Bar metal, música en vivo",
+      "historial": [],
+      "telefono": ""
+    },
+    {
+      "nombre": "Casey's Bar & Restaurante",
+      "direccion": "San Pedro de Poás, Alajuela",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Art Fest Urbano",
+      "direccion": "Curridabat, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Stein Room",
+      "direccion": "El Carmen, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Fulcro Gastro Bar",
+      "direccion": "Quebradilla, Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Estadio Nacional",
+      "direccion": "Estadio Nacional, La Sabana, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Campo Ferial Hogar de Ancianos",
+      "direccion": "Calle 5 20501, Atenas, Alajuela (Hogar de Ancianos Hortensia Rodríguez Sandoval de Bolaños)",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "London Room",
+      "direccion": "London Room, Paseo Colón, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "El Sótano",
+      "direccion": "San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Central Pub London Room",
+      "direccion": "Av 2, Calle 38-40, Paseo Colón, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "CIC ANDE (Anfiteatro)",
+      "direccion": "CIC ANDE, San Antonio de Belén, Heredia",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Xcape Bar La Calle",
+      "direccion": "Xcape Bar La Calle, San Pedro, Montes de Oca",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Palacio de los Deportes",
+      "direccion": "Palacio de los Deportes, Heredia",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Fonda Mi Viejo",
+      "direccion": "Barva, Heredia",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Teatro Espressivo",
+      "direccion": "Momentum Pinares, Curridabat, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Club de Bello",
+      "direccion": "Club de Bello, Escazú",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Stereo Caníbal",
+      "direccion": "Stereo Caníbal, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Antologías",
+      "direccion": "Antologías, Desamparados",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Montaña Viva",
+      "direccion": "Montaña Viva, Fraijanes",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "El Corsa",
+      "direccion": "El Corsa, Calle de la Amargura, San Pedro, Montes de Oca",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "La Esquina Rock Bar",
+      "direccion": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Mundoloco El Chante",
+      "direccion": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Retro Videos Clasicos Chepe 50's, 60's, 70's Y 80's",
+      "direccion": "75 este del arco del, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Cartago Ruins",
+      "direccion": "Cartago Ruins (Parque de Las Ruinas), Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Bar Starview",
+      "direccion": "La Línea, Barrio Otoya, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Pepper Club",
+      "direccion": "Pepper Club, Zapote, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Clande Arte Rock",
+      "direccion": "Clande Arte Rock, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Teatro Eugene O'Neill",
+      "direccion": "San Pedro, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Club Oasis",
+      "direccion": "Club Oasis, Calle de la Amargura, San Pedro",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Anfiteatro de Cartago",
+      "direccion": "Anfiteatro de Cartago, Cartago",
+      "estilo": "Anfiteatro, música en vivo",
+      "historial": [
+        "Elektra Stroke"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Plaza Mayor de Cartago",
+      "direccion": "Plaza Mayor, Cartago centro",
+      "estilo": "Plaza pública, conciertos municipales gratuitos",
+      "historial": [
+        "Gaviota",
+        "Pimienta Negra",
+        "Contraforma"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Fever Sport Bar",
+      "direccion": "300 m oeste de Casa Presidencial, Zapote, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Pisos Rústicos San Antonio",
+      "direccion": "Pisos Rústicos San Antonio, Quebradilla, Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Bar Restaurante LA SODA del Guarco",
+      "direccion": "25 sur del parque, El Tejar, El Guarco, Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "15NA Pub",
+      "direccion": "Av. 33, Guadalupe, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "La Linea Restaurant and Bar",
+      "direccion": "Dirección sin confirmar",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Amón Solar",
+      "direccion": "Amón Solar, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Las Arcadas",
+      "direccion": "Las Arcadas, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "El Muro",
+      "direccion": "Calle 7, Avenida 5 y 7, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Bar Klandestino",
+      "direccion": "Bar Klandestino, San Pedro, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Kiosko del Parque, Tejar",
+      "direccion": "Kiosko del Parque, Tejar de El Guarco, Cartago",
+      "estilo": "Kiosko / anfiteatro al aire libre, música en vivo",
+      "historial": [
+        "Flashback Rock Show"
+      ],
+      "telefono": ""
+    },
+    {
+      "nombre": "Laika Rock Bar y Café",
+      "direccion": "100 m oeste y 25 m sur de la esquina NO del Parque de la Basílica, Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Parque Central de Grecia",
+      "direccion": "Bulevar del Parque Central, Grecia, Alajuela",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Jazz Café Escazú",
+      "direccion": "Ruta 27, Lateral, San Rafael, Escazú",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Hooligan's City Mall",
+      "direccion": "City Mall, Alajuela",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Restaurante Trova y Más",
+      "direccion": "San Rafael de Heredia",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Bar Relatos",
+      "direccion": "75 norte de Banco Davivienda, Grecia",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Cervecería Eremita",
+      "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
+      "estilo": "Cervecería artesanal / LDR Metalhood House, metal en vivo",
+      "telefono": "",
+      "historial": [
+        "Laberinto de Reyes",
+        "Inkharma",
+        "mantis",
+        "Morfinx"
+      ]
+    },
+    {
+      "nombre": "Trapiche Familia Brenes",
+      "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
+      "estilo": "Trapiche / espacio rural, música en vivo",
+      "telefono": "",
+      "historial": [
+        "Punto de Quiebre",
+        "Impaciencia",
+        "Voltaje",
+        "Advertencia",
+        "Los Buitres",
+        "The Ketos"
+      ]
+    },
+    {
+      "nombre": "Utopía Club",
+      "direccion": "Utopía Club, San Pedro",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Cosmos Restaurante",
+      "direccion": "Cosmos Restaurante, Ruta Nacional Secundaria 211, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "La Pista Classics",
+      "direccion": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Mechas Rock Bar",
+      "direccion": "Mechas Rock Bar, Orosi, Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Tempo Restaurante",
+      "direccion": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Casa Felix",
+      "direccion": "Casa Felix, La California, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Mini Taberna Rock",
+      "direccion": "Mini Taberna Rock, Gravilias, Desamparados",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Bar Barbudos",
+      "direccion": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    },
+    {
+      "nombre": "Twistin' Bones",
+      "direccion": "Edificio Las Arcadas, San José",
+      "estilo": "",
+      "telefono": "",
+      "historial": []
+    }
+  ]
 }
