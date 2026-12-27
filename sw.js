@@ -1,42 +1,67 @@
-/* Cazador de Chivos SW v3: red-primero para paginas y datos (nunca version vieja),
-   cache-primero para assets (flyers, iconos). Offline con ultima copia vista. */
-const CACHE = "chivos-v3";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+// Drinkers · service worker PWA.
+// - App shell: cache-first (la web abre sin conexión).
+// - app.json en vivo: network-first (cartelera fresca; copia en caché si no hay red).
+// - Afiches: stale-while-revalidate.
+const VERSION = "drinkers-v2"; // subir en cada subida web
+const SHELL = [
+  "./", "./index.html", "./manifest.webmanifest",
+  "./css/base.css", "./css/layout.css", "./css/components.css",
+  "./js/app.js", "./js/config.js", "./js/utils.js", "./js/state.js",
+  "./js/api.js", "./js/actions.js", "./js/filters.js", "./js/components.js", "./js/views.js",
+  "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png",
+  "./data/app.json",
+];
 
-self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+self.addEventListener("install", (event) => {
+  event.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
-self.addEventListener("activate", (e) => {
-  e.waitUntil(
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
     caches.keys()
-      .then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
 
-self.addEventListener("fetch", (e) => {
-  const u = new URL(e.request.url);
-  if (e.request.method !== "GET" || u.origin !== self.location.origin) return;
-  const isPage = e.request.mode === "navigate" || /(^|\/)index\.html$/.test(u.pathname);
-  const isData = /\/data\//.test(u.pathname);
-  if (isPage || isData) {
-    e.respondWith(
-      fetch(e.request).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(e.request, copy));
-        return res;
-      }).catch(() => caches.match(e.request))
+self.addEventListener("fetch", (event) => {
+  const url = new URL(event.request.url);
+  if (event.request.method !== "GET") return;
+
+  // Datos en vivo: red primero, caché como respaldo.
+  if (url.pathname.endsWith("/data/app.json")) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(VERSION).then((c) => c.put(event.request, copy));
+          return res;
+        })
+        .catch(() => caches.match(event.request).then((r) => r || caches.match("./data/app.json")))
     );
     return;
   }
-  e.respondWith(
-    caches.match(e.request).then(
-      (hit) => hit || fetch(e.request).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(e.request, copy));
-        return res;
+
+  // Afiches e imágenes: servir de caché y refrescar detrás.
+  if (event.request.destination === "image") {
+    event.respondWith(
+      caches.match(event.request).then((cached) => {
+        const network = fetch(event.request).then((res) => {
+          if (res.ok) caches.open(VERSION).then((c) => c.put(event.request, res.clone()));
+          return res;
+        }).catch(() => cached);
+        return cached || network;
       })
+    );
+    return;
+  }
+
+  // Resto (shell): caché primero, red de respaldo y navegación al index.
+  event.respondWith(
+    caches.match(event.request, { ignoreSearch: true }).then((cached) =>
+      cached || fetch(event.request).catch(() =>
+        event.request.mode === "navigate" ? caches.match("./index.html") : Response.error()
+      )
     )
   );
 });

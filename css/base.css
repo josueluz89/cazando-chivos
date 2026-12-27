@@ -1,0 +1,50 @@
+/* Drinkers · base: carbón + ámbar, móvil primero, accesible */
+:root {
+  --bg: #14100c;
+  --bg-2: #1c1712;
+  --surface: #241d16;
+  --surface-2: #2e251b;
+  --line: #453627;
+  --text: #f5ead9;
+  --muted: #c9b69a;
+  --amber: #f2a81d;
+  --amber-2: #ffc44d;
+  --amber-ink: #241703;
+  --danger: #ff8a7a;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .45);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 500px at 50% -10%, #33240f 0, var(--bg) 55%) var(--bg);
+  color: var(--text);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-bottom: 76px; /* espacio para la barra inferior móvil */
+}
+a { color: var(--amber-2); text-underline-offset: 3px; }
+a:hover { color: var(--amber); }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; border-radius: 6px; }
+img { max-width: 100%; display: block; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); line-height: 1.12; margin: .3em 0; }
+h2 { font-size: clamp(1.3rem, 3.5vw, 1.8rem); margin: 0 0 .2em; }
+h3 { margin: 0 0 .4em; }
+.muted { color: var(--muted); }
+.small { font-size: .875rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: var(--amber); margin: 0; }
+.skip-link {
+  position: absolute; left: -999px; top: 0; background: var(--amber); color: var(--amber-ink);
+  padding: .6rem 1rem; font-weight: 700; z-index: 50;
+}
+.skip-link:focus { left: 0; }
+.alert {
+  background: #3d1a12; border: 1px solid var(--danger); color: #ffd9d2;
+  padding: .8rem 1rem; border-radius: var(--radius);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+@media (min-width: 860px) { body { padding-bottom: 0; } }
