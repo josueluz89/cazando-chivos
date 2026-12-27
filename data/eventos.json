@@ -1,19 +1,5 @@
 [
   {
-    "banda": "Soda Stereo 2026",
-    "bar": "Anfiteatro Imperial (Parque Viva)",
-    "cover": "",
-    "direccion_display": "Parque Viva, La Guácima, Alajuela",
-    "entradas": "eticket",
-    "fecha": "2026-11-11",
-    "flyer": "flyers/soda-stereo-2026-2026-11-11.jpg",
-    "fuente": "https://eticket.cr/eventos.aspx?idartista=1339",
-    "hora": "19:00",
-    "region": "Alajuela",
-    "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
-  },
-  {
     "banda": "Firepit — Estreno del disco “The Truth” (rock en inglés)",
     "bar": "Central Pub London Room",
     "fecha": "2026-11-12",
@@ -1901,6 +1887,18 @@
     "nota": "Reservaciones WA 8404-2923",
     "categoria": "Rock y Metal",
     "provincia": "San José"
+  },
+  {
+    "banda": "Las Tortugas — Rock Clásico",
+    "bar": "Jazz Café Escazú",
+    "cover": "₡8.500",
+    "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+    "fecha": "2027-01-21",
+    "flyer": "flyers/las-tortugas-rock-clasico-2027-01-21.jpg",
+    "fuente": "https://www.gamcultural.com/cr/events/1903765/tortugas-rock-clasico-21-de-enero",
+    "hora": "20:00",
+    "nota": "Rock clásico en vivo; GAM Cultural 2026-12-27, entradas en tiquetebox.app. Banda y bar ya guardados.",
+    "region": "San José"
   },
   {
     "banda": "Evergreen Terrace",

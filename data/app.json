@@ -1,27 +1,8 @@
 {
-  "nombre": "Drinkers",
-  "actualizado": "2026-12-27T15:07:18-06:00",
+  "actualizado": "2026-12-27T15:11:05-06:00",
   "ventana_dias": 60,
-  "categorias": [
-    "Rock y Metal",
-    "Pop",
-    "Reguetón y Urbano",
-    "Salsa y Tropical",
-    "Regional y Ranchera",
-    "Electrónica",
-    "Jazz y Blues",
-    "Reggae",
-    "Baladas y Romántica",
-    "Todos"
-  ],
-  "provincias": [
-    "San José",
-    "Alajuela",
-    "Cartago",
-    "Heredia",
-    "Guanacaste",
-    "Puntarenas",
-    "Limón"
+  "zonas": [
+    "San José"
   ],
   "eventos": [
     {
@@ -138,6 +119,18 @@
       "nota": "Reservaciones WA 8404-2923",
       "categoria": "Rock y Metal",
       "provincia": "San José"
+    },
+    {
+      "banda": "Las Tortugas — Rock Clásico",
+      "bar": "Jazz Café Escazú",
+      "cover": "₡8.500",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "fecha": "2027-01-21",
+      "flyer": "flyers/las-tortugas-rock-clasico-2027-01-21.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1903765/tortugas-rock-clasico-21-de-enero",
+      "hora": "20:00",
+      "nota": "Rock clásico en vivo; GAM Cultural 2026-12-27, entradas en tiquetebox.app. Banda y bar ya guardados.",
+      "region": "San José"
     },
     {
       "banda": "Evergreen Terrace",
