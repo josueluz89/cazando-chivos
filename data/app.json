@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:29:19-06:00",
+  "actualizado": "2026-12-27T15:31:51-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -100,6 +100,21 @@
       "provincia": "San José"
     },
     {
+      "banda": "Ariacne Trujillo & Panagiotis Andreou",
+      "bar": "Jazz Café Escazú",
+      "categoria": "Jazz y Blues",
+      "cover": "",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "fecha": "2027-01-08",
+      "flyer": "categorias/jazz-y-blues.svg",
+      "fuente": "https://www.gamcultural.com/cr",
+      "hora": "20:00",
+      "imagen": "categorias/jazz-y-blues.svg",
+      "nota": "Fecha y hora verificadas en agenda GAM Cultural; precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José"
+    },
+    {
       "banda": "Joseph Capriati",
       "bar": "The WareHouse",
       "fecha": "2027-01-08",
@@ -186,6 +201,21 @@
       "fuente": "https://www.gamcultural.com/cr/events/1900324",
       "nota": "",
       "entradas": ""
+    },
+    {
+      "banda": "Santos Rock 2027",
+      "bar": "El Guayabal",
+      "categoria": "Rock y Metal",
+      "cover": "₡13.500 hasta el 15 de enero / ₡16.000 día del festival",
+      "direccion_display": "El Guayabal, Santa María de Dota",
+      "fecha": "2027-01-16",
+      "flyer": "categorias/rock-y-metal.svg",
+      "fuente": "https://www.teletica.com/entretenimiento/santos-rock-celebrara-su-undecima-edicion-en-santa-maria-de-dota_423216",
+      "hora": "13:00",
+      "imagen": "categorias/rock-y-metal.svg",
+      "nota": "Undécima edición, 15 propuestas costarricenses, 13:00 a medianoche. Entradas en latiqueteracr.com. Tercera tanda Mike 2026-12-27.",
+      "provincia": "San José",
+      "region": "San José"
     },
     {
       "banda": "Gerardo y Los Hicsos",
@@ -306,6 +336,36 @@
       "provincia": "San José"
     },
     {
+      "banda": "María Daniela y su Sonido Lasser",
+      "bar": "Utopía Central House",
+      "categoria": "Pop",
+      "cover": "₡23.000 / ₡30.000 día del evento",
+      "direccion_display": "Utopía, San José",
+      "fecha": "2027-01-21",
+      "flyer": "categorias/pop.svg",
+      "fuente": "https://www.nacion.com/viva/maria-daniela-y-su-sonido-lasser-dara-un-concierto/4Z5VI2O24JD4ZMS42R7MLIHZZA/story/",
+      "hora": "20:00",
+      "imagen": "categorias/pop.svg",
+      "nota": "Electropop, mayores de edad, entradas en Eventik. Verificado en La Nación.",
+      "provincia": "San José",
+      "region": "San José"
+    },
+    {
+      "banda": "Dreamsea Sonica 2027",
+      "bar": "Dreamsea Surf Camp",
+      "categoria": "Electrónica",
+      "cover": "General 1 día US$73,1 / 2 días US$99,5",
+      "direccion_display": "Dreamsea Surf Camp, Tamarindo, Guanacaste",
+      "fecha": "2027-01-22",
+      "flyer": "",
+      "fuente": "https://starticket.cr/e/evento/9194",
+      "hora": "14:00",
+      "imagen": "categorias/electronica.svg",
+      "nota": "Día 1 de 2 (22 y 23 de enero). Roger Sanchez, Neliah Kandisha, Camilo Franco y más. Verificado en Starticket.",
+      "provincia": "Guanacaste",
+      "region": "Guanacaste"
+    },
+    {
       "banda": "Evergreen Terrace",
       "bar": "Amon Solar",
       "cover": "Fase 2 ₡19.850",
@@ -318,6 +378,36 @@
       "region": "San José",
       "categoria": "Rock y Metal",
       "provincia": "San José"
+    },
+    {
+      "banda": "Dreamsea Sonica 2027",
+      "bar": "Dreamsea Surf Camp",
+      "categoria": "Electrónica",
+      "cover": "General 1 día US$73,1 / 2 días US$99,5",
+      "direccion_display": "Dreamsea Surf Camp, Tamarindo, Guanacaste",
+      "fecha": "2027-01-23",
+      "flyer": "",
+      "fuente": "https://starticket.cr/e/evento/9194",
+      "hora": "14:00",
+      "imagen": "categorias/electronica.svg",
+      "nota": "Día 2 de 2 (22 y 23 de enero). Verificado en Starticket.",
+      "provincia": "Guanacaste",
+      "region": "Guanacaste"
+    },
+    {
+      "banda": "Jecsinior Jara & Hermanos Vallejo",
+      "bar": "Fulcro Gastro Bar",
+      "categoria": "Regional y Ranchera",
+      "cover": "",
+      "direccion_display": "2km al Oeste de DEKRA, Quebradilla, Barrio Tejar, El Guarco",
+      "fecha": "2027-01-23",
+      "flyer": "categorias/regional-y-ranchera.svg",
+      "fuente": "https://www.gamcultural.com/cr/events/1899735/the-last-dance-2026-edicion-80s-con-d-classics",
+      "hora": "20:00",
+      "imagen": "categorias/regional-y-ranchera.svg",
+      "nota": "Celebrando mi cumpleaños. Fecha, hora y lugar verificados en GAM Cultural; precio por confirmar.",
+      "provincia": "Cartago",
+      "region": "Cartago"
     },
     {
       "banda": "Grecia Extreme Noise",
@@ -479,6 +569,21 @@
       "entradas": ""
     },
     {
+      "banda": "Abomination Fest",
+      "bar": "Utopía Central House",
+      "categoria": "Rock y Metal",
+      "cover": "",
+      "direccion_display": "Utopía Central House, Los Yoses, San José",
+      "fecha": "2027-01-30",
+      "flyer": "categorias/rock-y-metal.svg",
+      "fuente": "",
+      "hora": "Por confirmar",
+      "imagen": "categorias/rock-y-metal.svg",
+      "nota": "Confirmado por Mike, tercera tanda 2026-12-27; hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José"
+    },
+    {
       "banda": "Concierto de Verano: Los Ajenos + Mariana + Armando + DJ Luyah",
       "bar": "Hotel del Sur",
       "fecha": "2027-01-30",
@@ -597,6 +702,21 @@
       "provincia": "San José"
     },
     {
+      "banda": "Ska Day Festival 2027",
+      "bar": "Oasis, La Calle",
+      "categoria": "Reggae",
+      "cover": "₡6.000",
+      "direccion_display": "Calle 61, San Pedro, Montes de Oca",
+      "fecha": "2027-02-07",
+      "flyer": "flyers/ska-day-festival-2027-2027-02-07.jpg",
+      "fuente": "https://www.gamcultural.com/cr/events/1875688/ska-day-festival-2027",
+      "hora": "12:00",
+      "imagen": "categorias/reggae.svg",
+      "nota": "4ta edición de Ska Day Festival. Verificado en GAM Cultural.",
+      "provincia": "San José",
+      "region": "San José"
+    },
+    {
       "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
       "bar": "Pepper's Club",
       "fecha": "2027-02-09",
@@ -687,6 +807,21 @@
       "provincia": "San José"
     },
     {
+      "banda": "Alika + Ojo de Buey",
+      "bar": "Utopía Central House",
+      "categoria": "Reggae",
+      "cover": "",
+      "direccion_display": "Utopía Central House, Los Yoses, San José",
+      "fecha": "2027-02-19",
+      "flyer": "categorias/reggae.svg",
+      "fuente": "https://www.gamcultural.com/cr/events/1780104/dame-area-en-costa-rica",
+      "hora": "20:00",
+      "imagen": "categorias/reggae.svg",
+      "nota": "ALIKA por primera vez en Costa Rica 2027-02-19 20:00 según GAM Cultural, con Ojo de Buey según Mike; precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José"
+    },
+    {
       "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
       "bar": "Jazz Café Escazú",
       "fecha": "2027-02-20",
@@ -699,6 +834,21 @@
       "nota": "10 aniversario de Carters; clásicos del rock en vivo (Beatles, Guns N' Roses, AC/DC, Queen, Led Zeppelin y más). Entró en ventana el 2026-12-22.",
       "categoria": "Rock y Metal",
       "provincia": "San José"
+    },
+    {
+      "banda": "Boy With Apple + Tomates En Verano",
+      "bar": "Amón Solar",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+      "fecha": "2027-02-21",
+      "flyer": "categorias/pop.svg",
+      "fuente": "https://paltoque.com/boy-with-apple-gira-latinoamerica-2027/",
+      "hora": "17:00",
+      "imagen": "categorias/pop.svg",
+      "nota": "Dream pop/shoegaze, gira latinoamericana; hora según GAM Cultural, precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José"
     }
   ],
   "locales": [
