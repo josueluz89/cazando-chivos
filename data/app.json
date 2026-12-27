@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:30:39-06:00",
+  "actualizado": "2026-12-27T16:36:39-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -102,6 +102,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Grupo Uranio",
+      "bar": "Salón Nuevo Manolo's",
+      "categoria": "Salsa y Tropical",
+      "cover": "₡4.000",
+      "direccion_display": "Cruce La Garita-Atenas",
+      "entradas": "",
+      "fecha": "2026-12-27",
+      "flyer": "flyers/grupo-uranio-2026-12-27.jpg",
+      "fuente": "https://facebook.com/groups/754295472694243/permalink/1503348327788950/",
+      "hora": "16:00",
+      "nota": "Baile. General ₡4.000 / adulto mayor ₡3.000 / cumpleañeros gratis.",
+      "provincia": "Alajuela",
+      "region": "La Garita-Atenas",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Los Ajenos + DJ Luyah",
       "bar": "Playa Sámara",
       "fecha": "2026-12-27",
@@ -188,6 +205,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "DJ Frank (Platinum Crew)",
+      "bar": "Campo Ferial de Bajos de Jorco",
+      "fecha": "2026-12-27",
+      "hora": "18:00",
+      "cover": "Entrada gratis",
+      "flyer": "flyers/dj-frank-platinum-crew-2026-12-27.jpg",
+      "direccion_display": "Campo Ferial de Bajos de Jorco, Acosta",
+      "region": "Acosta",
+      "categoria": "Electrónica",
+      "provincia": "San José",
+      "fuente": "https://www.facebook.com/reel/2168792893771077/",
+      "nota": "Fiestas Taurinas Bajos de Jorco 2026-2027. Organizador constatado: ADI Bajos de Jorco - Acosta. Sin imagen directa.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "John O'Neal",
       "bar": "Laggus, El Establo",
       "fecha": "2026-12-27",
@@ -251,6 +285,23 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/groups/1960824824377073/permalink/2712367182556163/",
       "nota": "Show de Jorge Jiménez; precio por confirmar; grafía Jirara/Tirara por confirmar",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Kogura",
+      "bar": "El Gato Negro",
+      "fecha": "2026-12-27",
+      "hora": "20:00",
+      "cover": "Entrada gratuita",
+      "flyer": "flyers/kogura-2026-12-27.jpg",
+      "direccion_display": "El Gato Negro, El Bosque, Calle Madrigal, Jacó Sur",
+      "region": "Jacó",
+      "categoria": "Rock y Metal",
+      "provincia": "Puntarenas",
+      "fuente": "https://www.facebook.com/groups/whatsonjaco/permalink/2428580401012972/",
+      "nota": "Rock instrumental en el video.",
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
@@ -444,6 +495,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "HAVANA NIGHT (LA FIESTA) — latin dance night",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Salsa y Tropical",
+      "cover": "Gratis",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2026-12-29",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Baile latino; artista/DJ nominal por confirmar. General Admission FREE US$0; 21:00–01:00.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Selecta Tali & DJ Chimi",
       "bar": "Blue Zone Brewery",
       "fecha": "2026-12-29",
@@ -492,6 +560,23 @@
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Orquesta La Solución — Simulacro de Fin de Año",
+      "bar": "Salón Nuevo Manolo's",
+      "categoria": "Salsa y Tropical",
+      "cover": "₡18.000 pp",
+      "direccion_display": "Cruce La Garita-Atenas",
+      "entradas": "",
+      "fecha": "2026-12-30",
+      "flyer": "flyers/orquesta-la-solucion-simulacro-de-fin-de-ano-2026-12-30.jpg",
+      "fuente": "https://facebook.com/groups/754295472694243/permalink/1503348327788950/",
+      "hora": "19:30",
+      "nota": "₡18.000 pp con cena buffet, brindis, DJ y comparsa; solo con reservación.",
+      "provincia": "Alajuela",
+      "region": "La Garita-Atenas",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -650,6 +735,40 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "DJ Mako — Año Nuevo",
+      "bar": "Rancho Los Delfines",
+      "categoria": "Todos",
+      "cover": "",
+      "direccion_display": "Tambor",
+      "entradas": "",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/dj-mako-ano-nuevo-2026-12-31.jpg",
+      "fuente": "https://www.instagram.com/reel/DhdreAWNZiC/",
+      "hora": "19:00",
+      "nota": "DJ bailable, desde las 19:00. Cover por confirmar; bufé ₡11.000/$25 por plato, sin constar que sea obligatorio. Caption menciona Los Delfines Golf and Country Club.",
+      "provincia": "Puntarenas",
+      "region": "Tambor",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "GAVIOTA + DJ El Espía + Comparsa Allis — Cena Bailable Moulin Rouge",
+      "bar": "Barceló San José, Salón El Greco",
+      "categoria": "Salsa y Tropical",
+      "cover": "US$160 adulto",
+      "direccion_display": "Barceló San José, Salón El Greco, San José",
+      "entradas": "",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/gaviota-dj-el-espia-comparsa-allis-cena-bailable-moulin-rouge-2026-12-31.jpg",
+      "fuente": "https://www.instagram.com/p/DhbUlsBve4W/",
+      "hora": "19:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Cena bailable; género fino por confirmar. «GAVIOTA» no confundir con Grupo Gaviotas.",
+      "provincia": "San José",
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Grupo RQT + DJ Chris",
       "bar": "Hotel en Belén, Heredia",
       "fecha": "2026-12-31",
@@ -702,6 +821,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Orquesta Son Mayor + Rick de Costa + DJ Richard 506 — Tropicalísimo",
+      "bar": "Crowne Plaza San José La Sabana, Salón Chirripó",
+      "categoria": "Salsa y Tropical",
+      "cover": "₡79.000 pp",
+      "direccion_display": "Crowne Plaza San José La Sabana, Salón Chirripó, San José",
+      "entradas": "",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/orquesta-son-mayor-rick-de-costa-dj-richard-506-tropicalisimo-2026-12-31.jpg",
+      "fuente": "https://www.facebook.com/ZFM951/posts/pfbid02ZfaDJ1cUTCZH5uoJQmViMhrVUERTaTYEZ5vk6SAopQjx4P6PPFQ9F6Qfsk8CDoMl",
+      "hora": "19:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. ₡79.000 pp con cena gala.",
+      "provincia": "San José",
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Tropicalísimo + Orquesta Son Mayor + Rich de Costa",
       "bar": "Hotel en La Sabana, San José",
       "fecha": "2026-12-31",
@@ -715,6 +851,23 @@
       "fuente": "https://www.ihg.com/crowneplaza/hotels/es/es/san-jose/sjocp/hoteldetail",
       "nota": "Fiesta de Fin de Año, cena de gala; evento en hotel, no local de catálogo; precio por confirmar",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Los Hicsos — The Last Dance Adiós 2026",
+      "bar": "Hotel del Sur",
+      "categoria": "Salsa y Tropical",
+      "cover": "₡15.000 pp",
+      "direccion_display": "Hotel del Sur, Pérez Zeledón",
+      "entradas": "",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/los-hicsos-the-last-dance-adios-2026-2026-12-31.jpg",
+      "fuente": "https://www.facebook.com/88stereo/posts/pfbid0CQcdD8r4URwDbzYSc6yUtoYQiQ9wKFFXUz3JG2Y7jhiHHYyiSBAMCSxhMryRMLNwl",
+      "hora": "20:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. ₡15.000 pp etapa 3; etapas 1-2 agotadas.",
+      "provincia": "San José",
+      "region": "Pérez Zeledón",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -787,6 +940,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Tabú Beach Club NYE Beachfront Party (DJs house)",
+      "bar": "Tabú Beach Club",
+      "categoria": "Electrónica",
+      "cover": "",
+      "direccion_display": "Playa Tamarindo, Tamarindo",
+      "entradas": "",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/tabu-beach-club-nye-beachfront-party-djs-house-2026-12-31.jpg",
+      "fuente": "https://costarica.soakthesun.com/e/tabu-beach-club-nye-beachfront-party-tamarindo-2026-12-31?hl=es",
+      "hora": "20:00",
+      "nota": "Noche de club con DJs house; artistas/DJs nominales por confirmar. 20:00–03:00. Precio US$25–50 según agregador, precio exacto por confirmar en Starticket; la ficha remite a Starticket pero no consta la URL exacta del evento.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Deeikel, Dario, Jeremyz y Jona",
       "bar": "Bar Amigos",
       "fecha": "2026-12-31",
@@ -800,6 +970,23 @@
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "La última del año; local ya en biblioteca, no contado como nuevo; categoría/precio por confirmar",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "DJ Chava — Baile de Fin de Año",
+      "bar": "Bar Cabo Music",
+      "categoria": "Todos",
+      "cover": "",
+      "direccion_display": "Cabo Blanco de Lepanto",
+      "entradas": "",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/dj-chava-baile-de-fin-de-ano-2026-12-31.jpg",
+      "fuente": "https://facebook.com/groups/1287844184638379/permalink/29527560990239987/",
+      "hora": "21:00",
+      "nota": "DJ bailable; categoría fina y precio por confirmar.",
+      "provincia": "Puntarenas",
+      "region": "Lepanto",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -854,6 +1041,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Dorian Ampie — NYE Tamarindo en concierto",
+      "bar": "Sharky's The Alley / Sharky's Sports Bar",
+      "categoria": "Reguetón y Urbano",
+      "cover": "₡4.800",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://www.omticket.com/events/nye-tamarindo-dorian-ampie-en-concierto",
+      "fecha": "2026-12-31",
+      "flyer": "flyers/dorian-ampie-nye-tamarindo-en-concierto-2026-12-31.jpg",
+      "fuente": "https://www.omticket.com/events/nye-tamarindo-dorian-ampie-en-concierto",
+      "hora": "23:00",
+      "nota": "23:00–03:00. Categoría del artista; género de la noche por confirmar.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "¡YO NO OLVIDO EL AÑO VIEJO! — Gabo Parranda, Jexes Swirl, Jeyrot, Jossimar Sánchez, Ketto Groove, María Rodríguez, Newball, Randy Bustamante y Riga",
       "bar": "Palio Sabana Club",
       "fecha": "2026-12-31",
@@ -885,6 +1089,23 @@
       "provincia": "Heredia",
       "fuente": "https://facebook.com/groups/1982442562221877/permalink/2631366917329435/",
       "nota": "Fiesta de Fin de Año. Hora del flyer por confirmar y precio por confirmar.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "DJ Bandui + Peewee + Javi",
+      "bar": "Sol Mar",
+      "fecha": "2027-01-01",
+      "hora": "00:30",
+      "cover": "",
+      "flyer": "flyers/dj-bandui-peewee-javi-2027-01-01.jpg",
+      "direccion_display": "Sol Mar, Zona Americana, Limón",
+      "region": "Limón",
+      "categoria": "Electrónica",
+      "provincia": "Limón",
+      "fuente": "https://www.instagram.com/p/Dhdl9bPhyHW/",
+      "nota": "«2027 Año Nuevo, fiesta hasta el amanecer». Precio por confirmar. Categoría Electrónica/Urbano por confirmar.",
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
@@ -1046,6 +1267,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Electrónica",
+      "cover": "Early Bird US$9,30 / General US$11,50 / General II US$22,50 / Priority+Stage US$28",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2027-01-01",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Noche de club; DJs por confirmar. 21:00–02:30.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Fusión Latina",
       "bar": "Salón Latinos / Latinos Bar Restaurante",
       "fecha": "2027-01-01",
@@ -1148,6 +1386,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "THIS IS IT Showcase Party",
+      "bar": "Crazy Monkey",
+      "fecha": "2027-01-02",
+      "hora": "21:00",
+      "cover": "General Admission FREE; mesas US$18,84–46,34",
+      "flyer": "",
+      "direccion_display": "Crazy Monkey, Tamarindo",
+      "region": "Tamarindo",
+      "categoria": "Pop",
+      "provincia": "Guanacaste",
+      "fuente": "https://starticket.cr/e/this-is-it-showcase-party/10965",
+      "nota": "Temática 90s/2000s, pop/hip-hop/R&B/rap/latino + show de baile Michael Jackson; no consta banda en vivo, es noche de club con show. Categoría Pop / Reguetón y Urbano.",
+      "entradas": "https://starticket.cr/e/this-is-it-showcase-party/10965",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "ZonAzul",
       "bar": "Bar La Media Vuelta",
       "fecha": "2027-01-02",
@@ -1161,6 +1416,40 @@
       "fuente": "https://www.facebook.com/ProduccionesSinLimiteCostaRica/posts/pfbid02qLLKMfhD8o4skSi61RkVnTStttr5PGNBjULVeLKyKyKh8bxucDroA9n6RmfrJ33Tl",
       "nota": "primer bailongo del año",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Tortugas Rock (Las Tortugas) — primer concierto del año, rock clásico",
+      "bar": "Yellow Submarine Bar",
+      "categoria": "Rock y Metal",
+      "cover": "₡5.000",
+      "direccion_display": "Moravia-Tibás",
+      "entradas": "",
+      "fecha": "2027-01-02",
+      "flyer": "flyers/tortugas-rock-las-tortugas-primer-concierto-del-ano-rock-clasico-2027-01-02.jpg",
+      "fuente": "https://www.instagram.com/reel/Dhb8Pkzi786/",
+      "hora": "21:15",
+      "nota": "Rock clásico.",
+      "provincia": "San José",
+      "region": "Moravia-Tibás",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Restart — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-02",
+      "flyer": "flyers/restart-noche-tematica-club-teatro-2027-01-02.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada (Pop/Urbano club). Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -1179,6 +1468,23 @@
       "fuente": "https://www.facebook.com/fiestascivicascarrillo.cr/posts/pfbid0j4iFhKJJzX1qmoSqUwQhQGxaGDfkFvdWQDtZykVAAEYdCqayZRSbXUwjzLdmcz3l",
       "nota": "Fiestas Cívicas Carrillo/Filadelfia, baile gratis. Hora por confirmar.",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Dango + Don Vinicio",
+      "bar": "Banana Beach",
+      "fecha": "2027-01-03",
+      "hora": "13:00",
+      "cover": "Pool Pass US$28",
+      "flyer": "",
+      "direccion_display": "Banana Beach, Santa Teresa",
+      "region": "Santa Teresa",
+      "categoria": "Electrónica",
+      "provincia": "Puntarenas",
+      "fuente": "https://starticket.cr/e/banana-beach-pool-day-sunday-3-january/10979",
+      "nota": "Banana Beach Pool Day, 13:00–18:00. DJs locales según fuente.",
+      "entradas": "https://starticket.cr/e/banana-beach-pool-day-sunday-3-january/10979",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -1419,6 +1725,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Electrónica",
+      "cover": "Early Bird US$9,30 / General US$11,50 / General II US$22,50 / Priority+Stage US$28",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2027-01-08",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Noche de club; DJs por confirmar. 21:00–02:30.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Joseph Capriati",
       "bar": "The WareHouse",
       "fecha": "2027-01-08",
@@ -1500,6 +1823,23 @@
       "fuente": "https://eventik.io/events/6add4c181a21080561c3d240",
       "nota": "",
       "entradas": "https://eventik.io/events/6add4c181a21080561c3d240",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Especial Rihanna — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-09",
+      "flyer": "flyers/especial-rihanna-noche-tematica-club-teatro-2027-01-09.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -1620,6 +1960,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Electrónica",
+      "cover": "Early Bird US$9,30 / General US$11,50 / General II US$22,50 / Priority+Stage US$28",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2027-01-15",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Noche de club; DJs por confirmar. 21:00–02:30.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Kevin Barboza + Deeikel — Barra Imperial",
       "bar": "Barra Imperial Palmares",
       "fecha": "2027-01-15",
@@ -1632,6 +1989,23 @@
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
       "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Perreo Bonito — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Reguetón y Urbano",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-15",
+      "flyer": "flyers/perreo-bonito-noche-tematica-club-teatro-2027-01-15.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -1769,6 +2143,40 @@
       "categoria": "Rock y Metal",
       "provincia": "San José",
       "imagen": "categorias/rock-y-metal.svg",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Pop Princesses — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-16",
+      "flyer": "flyers/pop-princesses-noche-tematica-club-teatro-2027-01-16.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Simba Internacional + Los Alegrísimos",
+      "bar": "Campo Ferial La Escuadra de Conte",
+      "categoria": "Salsa y Tropical",
+      "cover": "Primeras 100 entradas ₡3.000",
+      "direccion_display": "Pavones",
+      "entradas": "",
+      "fecha": "2027-01-16",
+      "flyer": "flyers/simba-internacional-los-alegrisimos-2027-01-16.jpg",
+      "fuente": "https://www.facebook.com/redondellaescuadra.pavones/posts/pfbid02cWB5BkNVs8m4T1CMs9v5nzaifftHyXgkDSc3t5uf5FTSuZQ8MLuqJS844Lue35SRl",
+      "hora": "Por confirmar",
+      "nota": "Hora por confirmar. Pavones de Golfito por confirmar en fuente. Flyer dice «Simba Internacional de Laura Pérez»; registro previo dice Lauro Pérez, nombre por confirmar.",
+      "provincia": "Puntarenas",
+      "region": "Pavones",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -2003,6 +2411,40 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Electrónica",
+      "cover": "Early Bird US$9,30 / General US$11,50 / General II US$22,50 / Priority+Stage US$28",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2027-01-22",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Noche de club; DJs por confirmar. 21:00–02:30.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Miami Vice — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-22",
+      "flyer": "flyers/miami-vice-noche-tematica-club-teatro-2027-01-22.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada; 80s por confirmar. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Dreamsea Sonica 2027",
       "bar": "Dreamsea Surf Camp",
       "categoria": "Electrónica",
@@ -2100,6 +2542,23 @@
       "fuente": "",
       "nota": "Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Mónica Naranjo: Santa o Pecadora — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-23",
+      "flyer": "flyers/monica-naranjo-santa-o-pecadora-noche-tematica-club-teatro-2027-01-23.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -2349,6 +2808,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Alternativa Disco Móvil + Grupo Bahía",
+      "bar": "Fiestas Tradicionales Jimba/Yímba 2027",
+      "fecha": "2027-01-28",
+      "hora": "Por confirmar",
+      "cover": "",
+      "flyer": "flyers/alternativa-disco-movil-grupo-bahia-2027-01-28.jpg",
+      "direccion_display": "Rey Curré",
+      "region": "Rey Curré",
+      "categoria": "Salsa y Tropical",
+      "provincia": "Puntarenas",
+      "fuente": "https://www.threads.com/@alejandro_alternativa/post/DhADUEpHGvU",
+      "nota": "Fiestas Tradicionales Jimba/Yímba 2027, Rey Curré. Hora/precio por confirmar. Categoría Salsa y Tropical / Regional y Ranchera por confirmar grupo por grupo.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Simón Avilés",
       "bar": "El Sótano, Amón Solar",
       "fecha": "2027-01-29",
@@ -2365,6 +2841,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Electrónica",
+      "cover": "Early Bird US$9,30 / General US$11,50 / General II US$22,50 / Priority+Stage US$28",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2027-01-29",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Noche de club; DJs por confirmar. 21:00–02:30.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Ale Fernández",
       "bar": "Auditorio Casa Oasis",
       "fecha": "2027-01-29",
@@ -2377,6 +2870,74 @@
       "provincia": "Heredia",
       "fuente": "https://siguememagazine.com/nota/level-up-2027-heredia-dejar-la-pasividad",
       "nota": "Level Up 2027; hora y precio por confirmar.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "La Letra Pequeña Show",
+      "bar": "Bar El Observatorio",
+      "categoria": "Todos",
+      "cover": "Desde ₡21.000",
+      "direccion_display": "San José",
+      "entradas": "https://kuikpei.com/",
+      "fecha": "2027-01-29",
+      "flyer": "flyers/la-letra-pequena-show-2027-01-29.png",
+      "fuente": "https://kuikpei.com/",
+      "hora": "Por confirmar",
+      "nota": "Temática de comedia aprobada. Hora por confirmar; fuente es el listado de Kuikpei.",
+      "provincia": "San José",
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Lobas: Shakira Weekend — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-29",
+      "flyer": "flyers/lobas-shakira-weekend-noche-tematica-club-teatro-2027-01-29.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Pekín + La Nueva Séptima",
+      "bar": "Fiestas Tradicionales Jimba/Yímba 2027",
+      "fecha": "2027-01-29",
+      "hora": "Por confirmar",
+      "cover": "",
+      "flyer": "flyers/pekin-la-nueva-septima-2027-01-29.jpg",
+      "direccion_display": "Rey Curré",
+      "region": "Rey Curré",
+      "categoria": "Salsa y Tropical",
+      "provincia": "Puntarenas",
+      "fuente": "https://www.threads.com/@alejandro_alternativa/post/DhADUEpHGvU",
+      "nota": "Fiestas Tradicionales Jimba/Yímba 2027, Rey Curré. Hora/precio por confirmar. Categoría Salsa y Tropical / Regional y Ranchera por confirmar grupo por grupo.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "The DeLorean's + ZARES",
+      "bar": "Mechas Rock Bar",
+      "fecha": "2027-01-30",
+      "hora": "19:00",
+      "cover": "Free cover",
+      "flyer": "flyers/the-delorean-s-zares-2027-01-30.jpg",
+      "direccion_display": "Mechas Rock Bar, Orosi",
+      "region": "Orosi",
+      "categoria": "Rock y Metal",
+      "provincia": "Cartago",
+      "fuente": "https://www.facebook.com/reel/1160190489749213/",
+      "nota": "«Back to the Past», temática 80s, premio al mejor outfit 80s.",
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
@@ -2446,6 +3007,40 @@
       "fuente": "",
       "nota": "Pop/tropical. Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
       "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Grupo Nácar + Ali Teles",
+      "bar": "Fiestas Tradicionales Jimba/Yímba 2027",
+      "fecha": "2027-01-30",
+      "hora": "Por confirmar",
+      "cover": "",
+      "flyer": "flyers/grupo-nacar-ali-teles-2027-01-30.jpg",
+      "direccion_display": "Rey Curré",
+      "region": "Rey Curré",
+      "categoria": "Salsa y Tropical",
+      "provincia": "Puntarenas",
+      "fuente": "https://www.threads.com/@alejandro_alternativa/post/DhADUEpHGvU",
+      "nota": "Fiestas Tradicionales Jimba/Yímba 2027, Rey Curré. Ali Teles (México, según fuente). Hora/precio por confirmar. Categoría Salsa y Tropical / Regional y Ranchera por confirmar grupo por grupo.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Lobas: Shakira Weekend — noche temática Club Teatro",
+      "bar": "Club Teatro",
+      "categoria": "Pop",
+      "cover": "",
+      "direccion_display": "San José",
+      "entradas": "",
+      "fecha": "2027-01-30",
+      "flyer": "flyers/lobas-shakira-weekend-noche-tematica-club-teatro-2027-01-30.jpg",
+      "fuente": "https://www.instagram.com/p/DhN_lH_xgwt/",
+      "hora": "Por confirmar",
+      "nota": "Temática de club aprobada. Hora y precio por confirmar.",
+      "provincia": "San José",
+      "region": "San José",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -2536,6 +3131,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Los Navegantes + Alternativa, DJ Ale y DJ Richard",
+      "bar": "Fiestas Tradicionales Jimba/Yímba 2027",
+      "fecha": "2027-01-31",
+      "hora": "Por confirmar",
+      "cover": "",
+      "flyer": "flyers/los-navegantes-alternativa-dj-ale-y-dj-richard-2027-01-31.jpg",
+      "direccion_display": "Rey Curré",
+      "region": "Rey Curré",
+      "categoria": "Salsa y Tropical",
+      "provincia": "Puntarenas",
+      "fuente": "https://www.threads.com/@alejandro_alternativa/post/DhADUEpHGvU",
+      "nota": "Fiestas Tradicionales Jimba/Yímba 2027, Rey Curré. Hora/precio por confirmar. Categoría Salsa y Tropical / Regional y Ranchera por confirmar grupo por grupo.",
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
       "banda": "Shakira",
       "bar": "Estadio Nacional",
       "fecha": "2027-01-31",
@@ -2582,6 +3194,23 @@
       "region": "San José",
       "categoria": "Rock y Metal",
       "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
+      "categoria": "Electrónica",
+      "cover": "Early Bird US$9,30 / General US$11,50 / General II US$17 / Priority+Stage US$28",
+      "direccion_display": "Tamarindo",
+      "entradas": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "fecha": "2027-02-05",
+      "flyer": "",
+      "fuente": "https://starticket.cr/o/2866/crazy-monkey-tamarindo",
+      "hora": "21:00",
+      "nota": "Evento en hotel: publicar como evento, no como lugar de catálogo. Noche de club; DJs por confirmar. 21:00–02:30. General II de esta fecha US$17 según la fuente.",
+      "provincia": "Guanacaste",
+      "region": "Tamarindo",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -7778,6 +8407,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Alternativa Disco Móvil + Grupo Bahía",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Amal Nemer & Alli Guez Bday Party — GROOVERSE",
       "categoria": "Electrónica",
       "logo": "",
@@ -7982,6 +8617,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Dango + Don Vinicio",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Daniel Ugalde",
       "categoria": "Comedia",
       "logo": "",
@@ -8042,6 +8683,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "DJ Bandui + Peewee + Javi",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "DJ Bot1ja",
       "categoria": "Electrónica",
       "logo": "",
@@ -8054,14 +8701,38 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "DJ Chava — Baile de Fin de Año",
+      "categoria": "Todos",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Frank (Platinum Crew)",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "DJ Ivan CR",
       "categoria": "Electrónica",
       "logo": "",
       "logo_fuente": ""
     },
     {
+      "nombre": "DJ Mako — Año Nuevo",
+      "categoria": "Todos",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "DJ Párraga",
       "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dorian Ampie — NYE Tamarindo en concierto",
+      "categoria": "Reguetón y Urbano",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8122,6 +8793,12 @@
     {
       "nombre": "Erick Sánchez y su Orquesta",
       "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Especial Rihanna — noche temática Club Teatro",
+      "categoria": "Pop",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8194,6 +8871,12 @@
     {
       "nombre": "Gaviota",
       "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "GAVIOTA + DJ El Espía + Comparsa Allis — Cena Bailable Moulin Rouge",
+      "categoria": "Salsa y Tropical",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8276,6 +8959,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Grupo Nácar + Ali Teles",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Grupo RQT + DJ Chris",
       "categoria": "Pop",
       "logo": "",
@@ -8283,6 +8972,12 @@
     },
     {
       "nombre": "Grupo Simba Internacional",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Uranio",
       "categoria": "Salsa y Tropical",
       "logo": "",
       "logo_fuente": ""
@@ -8296,6 +8991,12 @@
     {
       "nombre": "Ha*Ash",
       "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "HAVANA NIGHT (LA FIESTA) — latin dance night",
+      "categoria": "Salsa y Tropical",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8432,6 +9133,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Kogura",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "La Inversión",
       "categoria": "Salsa y Tropical",
       "logo": "",
@@ -8440,6 +9147,12 @@
     {
       "nombre": "La Kuarta + Jecsinior Jara",
       "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Letra Pequeña Show",
+      "categoria": "Todos",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8498,6 +9211,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Lobas: Shakira Weekend — noche temática Club Teatro",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Los Ajenos + DJ Luyah",
       "categoria": "Pop",
       "logo": "",
@@ -8534,7 +9253,19 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Los Hicsos — The Last Dance Adiós 2026",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Los Navegantes",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Navegantes + Alternativa, DJ Ale y DJ Richard",
       "categoria": "Salsa y Tropical",
       "logo": "",
       "logo_fuente": ""
@@ -8588,8 +9319,20 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Miami Vice — noche temática Club Teatro",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Milton Abarca",
       "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Monkey Fridays — Promoted by Tasty Tamarindo",
+      "categoria": "Electrónica",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8608,6 +9351,12 @@
     {
       "nombre": "MTV Unplugged: Una noche para revivir los 90's",
       "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Mónica Naranjo: Santa o Pecadora — noche temática Club Teatro",
+      "categoria": "Pop",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8631,6 +9380,18 @@
     },
     {
       "nombre": "Olsen del Toro",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Orquesta La Solución — Simulacro de Fin de Año",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Orquesta Son Mayor + Rick de Costa + DJ Richard 506 — Tropicalísimo",
       "categoria": "Salsa y Tropical",
       "logo": "",
       "logo_fuente": ""
@@ -8660,6 +9421,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Pekín + La Nueva Séptima",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Pelo E' Gato + DJ invitado",
       "categoria": "Pop",
       "logo": "",
@@ -8668,6 +9435,12 @@
     {
       "nombre": "Perfect Strangers",
       "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Perreo Bonito — noche temática Club Teatro",
+      "categoria": "Reguetón y Urbano",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8696,6 +9469,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Pop Princesses — noche temática Club Teatro",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Punto de Quiebre",
       "categoria": "",
       "logo": "",
@@ -8716,6 +9495,12 @@
     {
       "nombre": "Renzo Rímolo — Enfermo de Amor",
       "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Restart — noche temática Club Teatro",
+      "categoria": "Pop",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8786,6 +9571,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Simba Internacional + Los Alegrísimos",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Simón Avilés",
       "categoria": "Pop",
       "logo": "",
@@ -8852,6 +9643,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "Tabú Beach Club NYE Beachfront Party (DJs house)",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Temperatura Discomovil / DJ Jairo",
       "categoria": "Electrónica",
       "logo": "",
@@ -8860,6 +9657,12 @@
     {
       "nombre": "The Blues Dilemma",
       "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The DeLorean's + ZARES",
+      "categoria": "Rock y Metal",
       "logo": "",
       "logo_fuente": ""
     },
@@ -8888,6 +9691,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "THIS IS IT Showcase Party",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Tiempos del Lucero",
       "categoria": "",
       "logo": "",
@@ -8896,6 +9705,12 @@
     {
       "nombre": "Toledo",
       "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Tortugas Rock (Las Tortugas) — primer concierto del año, rock clásico",
+      "categoria": "Rock y Metal",
       "logo": "",
       "logo_fuente": ""
     },
