@@ -23,7 +23,8 @@ export function viewHome(data, state) {
   const name = state.user?.name ? `, ${state.user.name.split(" ")[0]}` : "";
   return `
   <section class="hero">
-    <p class="eyebrow">Música en vivo · Costa Rica</p>
+    <p class="logo-cervezas" aria-hidden="true">🍻</p>
+    <p class="eyebrow">Drinkers · Música en vivo · Costa Rica</p>
     <h1>Hola${esc(name)}. ¿Qué suena hoy?</h1>
     <p class="hero-sub">${data.events.length} conciertos y ${data.bars.length} locales en cartelera,
       en ${data.provincias.length} provincias. Datos actualizados ${esc(fmtDate((data.updatedAt || "").slice(0, 10)))}.</p>
@@ -241,6 +242,7 @@ export function viewContact() {
 
 export function viewAccess(error = "") {
   return `<section class="access" aria-labelledby="access-title">
+    <p class="logo-cervezas" aria-hidden="true">🍻</p>
     <p class="eyebrow">Música en vivo · Costa Rica</p>
     <h1 id="access-title">Bienvenido a ${APP_NAME}</h1>
     <p class="hero-sub">Conciertos, bares y favoritos en un solo lugar. Entrá con tu correo o como invitado.</p>
@@ -260,7 +262,8 @@ export function viewAccess(error = "") {
 
 export function viewOnboarding(data, state) {
   return `<section class="access" aria-labelledby="onb-title">
-    <p class="eyebrow">Un paso más</p>
+    <p class="logo-cervezas" aria-hidden="true">🍻</p>
+    <p class="eyebrow">Drinkers · primero tus géneros</p>
     <h1 id="onb-title">¿Qué géneros te gustan?</h1>
     <p class="hero-sub">Elegí varios. Tu inicio se arma con estos géneros y podés cambiarlos cuando querás en Configuración.</p>
     <div class="panel">

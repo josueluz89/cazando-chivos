@@ -31,8 +31,9 @@ function parseRoute() {
 function render() {
   const state = getState();
   if (!data) { main.innerHTML = `<p class="empty" role="status">Cargando cartelera…</p>`; return; }
-  if (!state.user) { main.innerHTML = V.viewAccess(accessError); markNav(""); return; }
+  // Primero los géneros que desea el cliente, antes que la cuenta.
   if (!state.onboarded) { main.innerHTML = V.viewOnboarding(data, state); markNav(""); return; }
+  if (!state.user) { main.innerHTML = V.viewAccess(accessError); markNav(""); return; }
 
   const { section, id } = parseRoute();
   markNav(section);
@@ -71,6 +72,11 @@ function markNav(section) {
     a.classList.toggle("nav-on", active);
     if (active) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
+  // La barra inferior se desliza: el activo se centra con movimiento.
+  const activo = document.querySelector(".bottomnav a.nav-on");
+  if (activo && activo.offsetParent !== null) {
+    activo.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  }
 }
 
 function bindFilters(section) {
