@@ -153,7 +153,7 @@ $("chip-ev-x").onclick=()=>ir("inicio");
 $("chip-bar-x").onclick=()=>ir("inicio");
 ["prov-ev","prov-bar"].forEach(id=>$(id).onchange=render);
 ["q-ev","q-bar"].forEach(id=>$(id).oninput=render);
-fetch("data/app.json?v="+Date.now()).then(r=>r.json()).then(d=>{D=d;
+fetch("data/app.json?v="+Date.now()).then(r=>r.json()).then(d=>{d.categorias=(d.categorias&&d.categorias.length)?d.categorias:Object.keys(EM);d.provincias=(d.provincias&&d.provincias.length)?d.provincias:["San José","Alajuela","Cartago","Heredia","Guanacaste","Puntarenas","Limón"];d.eventos=d.eventos||[];d.locales=d.locales||[];D=d;
  const opts='<option value="">Toda Costa Rica</option>'+d.provincias.map(p=>`<option>${esc(p)}</option>`).join("");
  $("prov-ev").innerHTML=opts;$("prov-bar").innerHTML=opts;
  $("act").textContent="Actualizado "+new Date(d.actualizado).toLocaleString("es-CR");

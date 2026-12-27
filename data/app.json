@@ -1,8 +1,29 @@
 {
-  "actualizado": "2026-12-27T15:13:52-06:00",
+  "actualizado": "2026-12-27T15:14:52-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
+  ],
+  "categorias": [
+    "Rock y Metal",
+    "Pop",
+    "Reguetón y Urbano",
+    "Salsa y Tropical",
+    "Regional y Ranchera",
+    "Electrónica",
+    "Jazz y Blues",
+    "Reggae",
+    "Baladas y Romántica",
+    "Todos"
+  ],
+  "provincias": [
+    "San José",
+    "Alajuela",
+    "Cartago",
+    "Heredia",
+    "Guanacaste",
+    "Puntarenas",
+    "Limón"
   ],
   "eventos": [
     {
