@@ -1,651 +1,897 @@
 [
- {
-  "nombre": "Amon Solar",
-  "direccion": "Calle 3, Av 9-11, Barrio Amón, San José",
-  "estilo": "Bar / centro cultural, música en vivo",
-  "historial": [
-   "Rotten Souls",
-   "Belial Horde",
-   "Suppressor",
-   "Enfleshed"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Bar Alcatraz",
-  "direccion": "Av. 1 / Calle 5, Heredia",
-  "estilo": "Rock / alternativo, eventos de tatuajes",
-  "historial": [
-   "Iron Fist"
-  ],
-  "telefono": "83503333"
- },
- {
-  "nombre": "Bar Chamuco",
-  "direccion": "Cartago, frente al antiguo Hogares Crea",
-  "estilo": "Bar rock, classics rock show",
-  "historial": [
-   "Flashback"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Bar Legendario",
-  "direccion": "Calle 4, de Correos 100 m oeste y 125 m sur, Heredia (Yesterday Classic Rock Bar, mismo local)",
-  "estilo": "Rock y metal, tributos",
-  "historial": [
-   "Wrathchilds (tributo Iron Maiden)",
-   "Vacíos Cuerpos (México, darkwave/post-punk — 29 may 2026)"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Casa Jimmy",
-  "direccion": "Santa Ana",
-  "estilo": "Bar, tributos de rock",
-  "historial": [
-   "Bad Moon (tributo Creedence)"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "El Muro ArtPub & Comedy Club",
-  "direccion": "50 m norte del Parque Morazán, Barrio Amón, San José",
-  "estilo": "Art pub, tributos de rock",
-  "historial": [
-   "MarAdentro (tributo Héroes del Silencio)"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Pepper's Club",
-  "direccion": "Av. 34, Calle 61-63, Zapote, San José",
-  "estilo": "Live music venue: conciertos nacionales e internacionales",
-  "historial": [
-   "Servile Conceptions (USA)",
-   "Colemesis",
-   "Arsenal",
-   "Golgota"
-  ],
-  "telefono": "63299999"
- },
- {
-  "nombre": "Yellow Submarine Bar",
-  "direccion": "C.C. Plaza Los Colegios, Av 65, Moravia",
-  "estilo": "Bar rock, tributos en vivo",
-  "historial": [
-   "Las Tortugas (tributos Pink Floyd, The Doors, Creedence)"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Mercadito La California",
-  "direccion": "Calle 21, Av 0-1, Barrio La California, San José",
-  "estilo": "Mercado urbano, conciertos de rock",
-  "historial": [
-   "Gandhi",
-   "Magpie Jay",
-   "A Flock of Seagulls"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "MundoLoco El Chante",
-  "direccion": "San Pedro",
-  "estilo": "Rock en vivo",
-  "historial": [
-   "Tiempos del Lucero",
-   "Perrozompopo",
-   "Corpse Garden",
-   "Seka"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Jazz Café",
-  "direccion": "Paralela a la Autopista Próspero Fernández, Escazú",
-  "estilo": "Café-concierto, tributos de rock y pop",
-  "historial": [
-   "Diesel",
-   "D'Classics"
-  ],
-  "telefono": "22538933"
- },
- {
-  "nombre": "Mangisfera",
-  "direccion": "Grecia",
-  "estilo": "Bar, tributos de rock",
-  "historial": [
-   "Bad Moon (tributo Creedence)"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Anfiteatro Imperial (Parque Viva)",
-  "direccion": "Parque Viva, La Guácima, Alajuela",
-  "estilo": "Anfiteatro, conciertos internacionales",
-  "historial": [
-   "Def Leppard",
-   "Extreme"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Bar Reflexiones",
-  "direccion": "San Rafael de Heredia",
-  "estilo": "Rock clásico, tributos y música original",
-  "historial": [
-   "Black Cat Project (tributo Red Hot Chili Peppers)",
-   "Cannibals Band (rock clásico: Led Zeppelin, Heart, Blondie)",
-   "Rades Band (tributo Iron Maiden)",
-   "Nancy Garita (Fleetwood Mac, ABBA)",
-   "Perfect Strangers",
-   "Homel L.",
-   "Supersticion",
-   "The Regent Noir",
-   "MAMUT (rock clásico: Jethro Tull, Def Leppard, AC/DC, Pink Floyd — 2 mar 2019)",
-   "Easy Rider (ene 2020)"
-  ],
-  "telefono": "88141791"
- },
- {
-  "nombre": "Campo Verde",
-  "direccion": "Atenas",
-  "estilo": "Bar, tributos de rock",
-  "historial": [
-   "Bad Moon (tributo Creedence)"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Al Son del Fuego",
-  "direccion": "Detrás de la iglesia del parque central, Heredia",
-  "estilo": "Restaurante/bar, música en vivo: rock español/inglés, trova, reggae",
-  "historial": [
-   "Milton Abarca"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Bar Retro",
-  "direccion": "Av. 2, 50 m este de la entrada al Barrio Chino, frente a parada de Tres Ríos, San José",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Casa Azul",
-  "direccion": "Dirección sin confirmar",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Cheers Cantina",
-  "direccion": "Plaza Real Cariari, Local #1, Heredia",
-  "estilo": "Cantina, música en vivo los viernes",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Mini Taberna",
-  "direccion": "Dirección sin confirmar",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Auditorio Vida Abundante",
-  "direccion": "La Uruca, San José",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Music Factory",
-  "direccion": "Los Yoses",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Centro de Eventos Pedregal",
-  "direccion": "Dirección sin confirmar",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Oasis",
-  "direccion": "San Pedro",
-  "estilo": "",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Butts Bar",
-  "direccion": "",
-  "estilo": "Bar metal, música en vivo",
-  "historial": [],
-  "telefono": ""
- },
- {
-  "nombre": "Casey's Bar & Restaurante",
-  "direccion": "San Pedro de Poás, Alajuela",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Art Fest Urbano",
-  "direccion": "Curridabat, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Stein Room",
-  "direccion": "El Carmen, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Fulcro Gastro Bar",
-  "direccion": "Quebradilla, Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Estadio Nacional",
-  "direccion": "Estadio Nacional, La Sabana, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Campo Ferial Hogar de Ancianos",
-  "direccion": "Calle 5 20501, Atenas, Alajuela (Hogar de Ancianos Hortensia Rodríguez Sandoval de Bolaños)",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "London Room",
-  "direccion": "London Room, Paseo Colón, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "El Sótano",
-  "direccion": "San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Central Pub London Room",
-  "direccion": "Av 2, Calle 38-40, Paseo Colón, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "CIC ANDE (Anfiteatro)",
-  "direccion": "CIC ANDE, San Antonio de Belén, Heredia",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Xcape Bar La Calle",
-  "direccion": "Xcape Bar La Calle, San Pedro, Montes de Oca",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Palacio de los Deportes",
-  "direccion": "Palacio de los Deportes, Heredia",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Fonda Mi Viejo",
-  "direccion": "Barva, Heredia",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Teatro Espressivo",
-  "direccion": "Momentum Pinares, Curridabat, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Club de Bello",
-  "direccion": "Club de Bello, Escazú",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Stereo Caníbal",
-  "direccion": "Stereo Caníbal, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Antologías",
-  "direccion": "Antologías, Desamparados",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Montaña Viva",
-  "direccion": "Montaña Viva, Fraijanes",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "El Corsa",
-  "direccion": "El Corsa, Calle de la Amargura, San Pedro, Montes de Oca",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "La Esquina Rock Bar",
-  "direccion": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Mundoloco El Chante",
-  "direccion": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Retro Videos Clasicos Chepe 50's, 60's, 70's Y 80's",
-  "direccion": "75 este del arco del, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Cartago Ruins",
-  "direccion": "Cartago Ruins (Parque de Las Ruinas), Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Bar Starview",
-  "direccion": "La Línea, Barrio Otoya, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Pepper Club",
-  "direccion": "Pepper Club, Zapote, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Clande Arte Rock",
-  "direccion": "Clande Arte Rock, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Teatro Eugene O'Neill",
-  "direccion": "San Pedro, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Club Oasis",
-  "direccion": "Club Oasis, Calle de la Amargura, San Pedro",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Anfiteatro de Cartago",
-  "direccion": "Anfiteatro de Cartago, Cartago",
-  "estilo": "Anfiteatro, música en vivo",
-  "historial": [
-   "Elektra Stroke"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Plaza Mayor de Cartago",
-  "direccion": "Plaza Mayor, Cartago centro",
-  "estilo": "Plaza pública, conciertos municipales gratuitos",
-  "historial": [
-   "Gaviota",
-   "Pimienta Negra",
-   "Contraforma"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Fever Sport Bar",
-  "direccion": "300 m oeste de Casa Presidencial, Zapote, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Pisos Rústicos San Antonio",
-  "direccion": "Pisos Rústicos San Antonio, Quebradilla, Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Bar Restaurante LA SODA del Guarco",
-  "direccion": "25 sur del parque, El Tejar, El Guarco, Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "15NA Pub",
-  "direccion": "Av. 33, Guadalupe, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "La Linea Restaurant and Bar",
-  "direccion": "Dirección sin confirmar",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Amón Solar",
-  "direccion": "Amón Solar, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Las Arcadas",
-  "direccion": "Las Arcadas, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "El Muro",
-  "direccion": "Calle 7, Avenida 5 y 7, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Bar Klandestino",
-  "direccion": "Bar Klandestino, San Pedro, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Kiosko del Parque, Tejar",
-  "direccion": "Kiosko del Parque, Tejar de El Guarco, Cartago",
-  "estilo": "Kiosko / anfiteatro al aire libre, música en vivo",
-  "historial": [
-   "Flashback Rock Show"
-  ],
-  "telefono": ""
- },
- {
-  "nombre": "Laika Rock Bar y Café",
-  "direccion": "100 m oeste y 25 m sur de la esquina NO del Parque de la Basílica, Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Parque Central de Grecia",
-  "direccion": "Bulevar del Parque Central, Grecia, Alajuela",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Jazz Café Escazú",
-  "direccion": "Ruta 27, Lateral, San Rafael, Escazú",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Hooligan's City Mall",
-  "direccion": "City Mall, Alajuela",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Restaurante Trova y Más",
-  "direccion": "San Rafael de Heredia",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Bar Relatos",
-  "direccion": "75 norte de Banco Davivienda, Grecia",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Cervecería Eremita",
-  "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
-  "estilo": "Cervecería artesanal / LDR Metalhood House, metal en vivo",
-  "telefono": "",
-  "historial": [
-   "Laberinto de Reyes",
-   "Inkharma",
-   "mantis",
-   "Morfinx"
-  ]
- },
- {
-  "nombre": "Trapiche Familia Brenes",
-  "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
-  "estilo": "Trapiche / espacio rural, música en vivo",
-  "telefono": "",
-  "historial": [
-   "Punto de Quiebre",
-   "Impaciencia",
-   "Voltaje",
-   "Advertencia",
-   "Los Buitres",
-   "The Ketos"
-  ]
- },
- {
-  "nombre": "Utopía Club",
-  "direccion": "Utopía Club, San Pedro",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Cosmos Restaurante",
-  "direccion": "Cosmos Restaurante, Ruta Nacional Secundaria 211, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "La Pista Classics",
-  "direccion": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Mechas Rock Bar",
-  "direccion": "Mechas Rock Bar, Orosi, Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Tempo Restaurante",
-  "direccion": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Casa Felix",
-  "direccion": "Casa Felix, La California, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Mini Taberna Rock",
-  "direccion": "Mini Taberna Rock, Gravilias, Desamparados",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Bar Barbudos",
-  "direccion": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- },
- {
-  "nombre": "Twistin' Bones",
-  "direccion": "Edificio Las Arcadas, San José",
-  "estilo": "",
-  "telefono": "",
-  "historial": []
- }
+  {
+    "nombre": "Amon Solar",
+    "direccion": "Calle 3, Av 9-11, Barrio Amón, San José",
+    "estilo": "Bar / centro cultural, música en vivo",
+    "historial": [
+      "Rotten Souls",
+      "Belial Horde",
+      "Suppressor",
+      "Enfleshed"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Alcatraz",
+    "direccion": "Av. 1 / Calle 5, Heredia",
+    "estilo": "Rock / alternativo, eventos de tatuajes",
+    "historial": [
+      "Iron Fist"
+    ],
+    "telefono": "83503333",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Chamuco",
+    "direccion": "Cartago, frente al antiguo Hogares Crea",
+    "estilo": "Bar rock, classics rock show",
+    "historial": [
+      "Flashback"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Legendario",
+    "direccion": "Calle 4, de Correos 100 m oeste y 125 m sur, Heredia (Yesterday Classic Rock Bar, mismo local)",
+    "estilo": "Rock y metal, tributos",
+    "historial": [
+      "Wrathchilds (tributo Iron Maiden)",
+      "Vacíos Cuerpos (México, darkwave/post-punk — 29 may 2026)"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Casa Jimmy",
+    "direccion": "Santa Ana",
+    "estilo": "Bar, tributos de rock",
+    "historial": [
+      "Bad Moon (tributo Creedence)"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Muro ArtPub & Comedy Club",
+    "direccion": "50 m norte del Parque Morazán, Barrio Amón, San José",
+    "estilo": "Art pub, tributos de rock",
+    "historial": [
+      "MarAdentro (tributo Héroes del Silencio)"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Pepper's Club",
+    "direccion": "Av. 34, Calle 61-63, Zapote, San José",
+    "estilo": "Live music venue: conciertos nacionales e internacionales",
+    "historial": [
+      "Servile Conceptions (USA)",
+      "Colemesis",
+      "Arsenal",
+      "Golgota"
+    ],
+    "telefono": "63299999",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Yellow Submarine Bar",
+    "direccion": "C.C. Plaza Los Colegios, Av 65, Moravia",
+    "estilo": "Bar rock, tributos en vivo",
+    "historial": [
+      "Las Tortugas (tributos Pink Floyd, The Doors, Creedence)"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Mercadito La California",
+    "direccion": "Calle 21, Av 0-1, Barrio La California, San José",
+    "estilo": "Mercado urbano, conciertos de rock",
+    "historial": [
+      "Gandhi",
+      "Magpie Jay",
+      "A Flock of Seagulls"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "MundoLoco El Chante",
+    "direccion": "San Pedro",
+    "estilo": "Rock en vivo",
+    "historial": [
+      "Tiempos del Lucero",
+      "Perrozompopo",
+      "Corpse Garden",
+      "Seka"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Jazz Café",
+    "direccion": "Paralela a la Autopista Próspero Fernández, Escazú",
+    "estilo": "Café-concierto, tributos de rock y pop",
+    "historial": [
+      "Diesel",
+      "D'Classics"
+    ],
+    "telefono": "22538933",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Mangisfera",
+    "direccion": "Grecia",
+    "estilo": "Bar, tributos de rock",
+    "historial": [
+      "Bad Moon (tributo Creedence)"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Anfiteatro Imperial (Parque Viva)",
+    "direccion": "Parque Viva, La Guácima, Alajuela",
+    "estilo": "Anfiteatro, conciertos internacionales",
+    "historial": [
+      "Def Leppard",
+      "Extreme"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Reflexiones",
+    "direccion": "San Rafael de Heredia",
+    "estilo": "Rock clásico, tributos y música original",
+    "historial": [
+      "Black Cat Project (tributo Red Hot Chili Peppers)",
+      "Cannibals Band (rock clásico: Led Zeppelin, Heart, Blondie)",
+      "Rades Band (tributo Iron Maiden)",
+      "Nancy Garita (Fleetwood Mac, ABBA)",
+      "Perfect Strangers",
+      "Homel L.",
+      "Supersticion",
+      "The Regent Noir",
+      "MAMUT (rock clásico: Jethro Tull, Def Leppard, AC/DC, Pink Floyd — 2 mar 2019)",
+      "Easy Rider (ene 2020)"
+    ],
+    "telefono": "88141791",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Campo Verde",
+    "direccion": "Atenas",
+    "estilo": "Bar, tributos de rock",
+    "historial": [
+      "Bad Moon (tributo Creedence)"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Al Son del Fuego",
+    "direccion": "Detrás de la iglesia del parque central, Heredia",
+    "estilo": "Restaurante/bar, música en vivo: rock español/inglés, trova, reggae",
+    "historial": [
+      "Milton Abarca"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Retro",
+    "direccion": "Av. 2, 50 m este de la entrada al Barrio Chino, frente a parada de Tres Ríos, San José",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Casa Azul",
+    "direccion": "Dirección sin confirmar",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Cheers Cantina",
+    "direccion": "Plaza Real Cariari, Local #1, Heredia",
+    "estilo": "Cantina, música en vivo los viernes",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Mini Taberna",
+    "direccion": "Dirección sin confirmar",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Auditorio Vida Abundante",
+    "direccion": "La Uruca, San José",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Music Factory",
+    "direccion": "Los Yoses",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Centro de Eventos Pedregal",
+    "direccion": "Dirección sin confirmar",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Oasis",
+    "direccion": "San Pedro",
+    "estilo": "",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Butts Bar",
+    "direccion": "",
+    "estilo": "Bar metal, música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Casey's Bar & Restaurante",
+    "direccion": "San Pedro de Poás, Alajuela",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Art Fest Urbano",
+    "direccion": "Curridabat, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Stein Room",
+    "direccion": "El Carmen, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Fulcro Gastro Bar",
+    "direccion": "Quebradilla, Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Estadio Nacional",
+    "direccion": "Estadio Nacional, La Sabana, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Campo Ferial Hogar de Ancianos",
+    "direccion": "Calle 5 20501, Atenas, Alajuela (Hogar de Ancianos Hortensia Rodríguez Sandoval de Bolaños)",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "London Room",
+    "direccion": "London Room, Paseo Colón, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Sótano",
+    "direccion": "San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Central Pub London Room",
+    "direccion": "Av 2, Calle 38-40, Paseo Colón, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "CIC ANDE (Anfiteatro)",
+    "direccion": "CIC ANDE, San Antonio de Belén, Heredia",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Xcape Bar La Calle",
+    "direccion": "Xcape Bar La Calle, San Pedro, Montes de Oca",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Palacio de los Deportes",
+    "direccion": "Palacio de los Deportes, Heredia",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Fonda Mi Viejo",
+    "direccion": "Barva, Heredia",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro Espressivo",
+    "direccion": "Momentum Pinares, Curridabat, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Club de Bello",
+    "direccion": "Club de Bello, Escazú",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Stereo Caníbal",
+    "direccion": "Stereo Caníbal, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Antologías",
+    "direccion": "Antologías, Desamparados",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Montaña Viva",
+    "direccion": "Montaña Viva, Fraijanes",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Corsa",
+    "direccion": "El Corsa, Calle de la Amargura, San Pedro, Montes de Oca",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Esquina Rock Bar",
+    "direccion": "La Esquina Rock Bar, 100 m norte de la UNA, Heredia",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Mundoloco El Chante",
+    "direccion": "Mundoloco live San Pedro (diagonal al Banco Popular, Montes de Oca)",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Retro Videos Clasicos Chepe 50's, 60's, 70's Y 80's",
+    "direccion": "75 este del arco del, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Cartago Ruins",
+    "direccion": "Cartago Ruins (Parque de Las Ruinas), Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Starview",
+    "direccion": "La Línea, Barrio Otoya, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Pepper Club",
+    "direccion": "Pepper Club, Zapote, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Clande Arte Rock",
+    "direccion": "Clande Arte Rock, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro Eugene O'Neill",
+    "direccion": "San Pedro, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Club Oasis",
+    "direccion": "Club Oasis, Calle de la Amargura, San Pedro",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Anfiteatro de Cartago",
+    "direccion": "Anfiteatro de Cartago, Cartago",
+    "estilo": "Anfiteatro, música en vivo",
+    "historial": [
+      "Elektra Stroke"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Plaza Mayor de Cartago",
+    "direccion": "Plaza Mayor, Cartago centro",
+    "estilo": "Plaza pública, conciertos municipales gratuitos",
+    "historial": [
+      "Gaviota",
+      "Pimienta Negra",
+      "Contraforma"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Fever Sport Bar",
+    "direccion": "300 m oeste de Casa Presidencial, Zapote, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Pisos Rústicos San Antonio",
+    "direccion": "Pisos Rústicos San Antonio, Quebradilla, Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante LA SODA del Guarco",
+    "direccion": "25 sur del parque, El Tejar, El Guarco, Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "15NA Pub",
+    "direccion": "Av. 33, Guadalupe, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Linea Restaurant and Bar",
+    "direccion": "Dirección sin confirmar",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Amón Solar",
+    "direccion": "Amón Solar, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Las Arcadas",
+    "direccion": "Las Arcadas, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Muro",
+    "direccion": "Calle 7, Avenida 5 y 7, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Klandestino",
+    "direccion": "Bar Klandestino, San Pedro, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Kiosko del Parque, Tejar",
+    "direccion": "Kiosko del Parque, Tejar de El Guarco, Cartago",
+    "estilo": "Kiosko / anfiteatro al aire libre, música en vivo",
+    "historial": [
+      "Flashback Rock Show"
+    ],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Laika Rock Bar y Café",
+    "direccion": "100 m oeste y 25 m sur de la esquina NO del Parque de la Basílica, Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Parque Central de Grecia",
+    "direccion": "Bulevar del Parque Central, Grecia, Alajuela",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Jazz Café Escazú",
+    "direccion": "Ruta 27, Lateral, San Rafael, Escazú",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Hooligan's City Mall",
+    "direccion": "City Mall, Alajuela",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante Trova y Más",
+    "direccion": "San Rafael de Heredia",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Relatos",
+    "direccion": "75 norte de Banco Davivienda, Grecia",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Cervecería Eremita",
+    "direccion": "Cervecería Eremita (LDR Metalhood House), Escazú, San José",
+    "estilo": "Cervecería artesanal / LDR Metalhood House, metal en vivo",
+    "telefono": "",
+    "historial": [
+      "Laberinto de Reyes",
+      "Inkharma",
+      "mantis",
+      "Morfinx"
+    ],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Trapiche Familia Brenes",
+    "direccion": "Trapiche Familia Brenes, Corralillo de Cartago (frente a Pista Los Alpinos)",
+    "estilo": "Trapiche / espacio rural, música en vivo",
+    "telefono": "",
+    "historial": [
+      "Punto de Quiebre",
+      "Impaciencia",
+      "Voltaje",
+      "Advertencia",
+      "Los Buitres",
+      "The Ketos"
+    ],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Utopía Club",
+    "direccion": "Utopía Club, San Pedro",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Cosmos Restaurante",
+    "direccion": "Cosmos Restaurante, Ruta Nacional Secundaria 211, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Pista Classics",
+    "direccion": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Mechas Rock Bar",
+    "direccion": "Mechas Rock Bar, Orosi, Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Tempo Restaurante",
+    "direccion": "Tempo Restaurante, 500 m del Estadio, Alfaro, San Ramón, Alajuela",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Casa Felix",
+    "direccion": "Casa Felix, La California, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Mini Taberna Rock",
+    "direccion": "Mini Taberna Rock, Gravilias, Desamparados",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Barbudos",
+    "direccion": "Bar Barbudos, Oficentro Plaza Boulevard, El Molino, Cartago",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Twistin' Bones",
+    "direccion": "Edificio Las Arcadas, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  }
 ]
