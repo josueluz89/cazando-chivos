@@ -7,22 +7,26 @@
 <meta name="description" content="Drinkers: conciertos de todos los géneros en todo Costa Rica. Elegí tu categoría, tu provincia y encontrá tu próximo chivo.">
 <style>
 :root{--bg:#0b0f19;--card:#151c2e;--card2:#1b2440;--txt:#f3f6ff;--mut:#9fb0d0;--acc:#f59e0b;--acc2:#22d3ee;--line:#263355;--rad:18px}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#1e2a52,transparent),var(--bg);color:var(--txt)}
-header{padding:28px 18px 10px;max-width:1100px;margin:auto}
-.logo{font-size:44px;font-weight:900;letter-spacing:.5px}.logo span{color:var(--acc)}
-.sub{color:var(--mut);margin-top:4px}
-main{max-width:1100px;margin:auto;padding:14px 18px 60px}
-h2{margin:26px 0 12px;font-size:22px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#1e2a52,transparent),var(--bg);color:var(--txt);padding-bottom:86px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,15,25,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1100px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:12px}
+.logo{font-size:26px;font-weight:900;letter-spacing:.5px}.logo span{color:var(--acc)}
+.sub{color:var(--mut);font-size:13px}
+main{max-width:1100px;margin:auto;padding:22px 18px 40px}
+section[hidden]{display:none}
+h1{font-size:30px;margin:6px 0 6px;line-height:1.15}
+h2{margin:0 0 6px;font-size:26px}
+.lead{color:var(--mut);margin:0 0 20px;line-height:1.5}
 .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.cat{border:1px solid var(--line);background:var(--card);border-radius:var(--rad);padding:16px 12px;text-align:center;cursor:pointer;color:var(--txt);font-size:15px;font-weight:700}
-.cat .em{font-size:34px;display:block;margin-bottom:8px}
+.cat{border:1px solid var(--line);background:var(--card);border-radius:var(--rad);padding:22px 12px;text-align:center;cursor:pointer;color:var(--txt);font-size:15px;font-weight:700;min-height:118px}
+.cat .em{font-size:36px;display:block;margin-bottom:10px}
 .cat.sel{border-color:var(--acc);background:var(--card2);box-shadow:0 0 0 2px var(--acc) inset}
-.bar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
-select,input[type=search]{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-size:15px}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 20px}
+select,input[type=search]{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:15px}
 input[type=search]{flex:1;min-width:180px}
-.tabs{display:flex;gap:8px;margin:8px 0 4px}
-.tab{border:1px solid var(--line);background:transparent;color:var(--mut);padding:10px 18px;border-radius:999px;font-weight:800;cursor:pointer}
-.tab.sel{background:var(--acc);color:#111;border-color:var(--acc)}
+.chipcat{display:inline-flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--acc);color:var(--txt);border-radius:999px;padding:7px 14px;font-weight:800;font-size:14px}
+.chipcat button{background:none;border:0;color:var(--acc);font-weight:900;cursor:pointer;font-size:15px;padding:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden}
 .card img{width:100%;height:180px;object-fit:cover;display:block;background:#000}
@@ -35,54 +39,91 @@ a{color:var(--acc2)}
 .vacio{color:var(--mut);border:1px dashed var(--line);border-radius:var(--rad);padding:26px;text-align:center}
 .menu{margin-top:10px;border-top:1px solid var(--line);padding-top:10px;font-size:14px}
 .menu b{color:var(--acc)}
-footer{color:var(--mut);text-align:center;padding:24px;font-size:13px}
+footer{color:var(--mut);text-align:center;padding:10px 24px 24px;font-size:13px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(13,18,32,.97);border-top:1px solid var(--line)}
+.navwrap{max-width:640px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr}
+.navbtn{background:none;border:0;color:var(--mut);padding:10px 4px 12px;font-size:12px;font-weight:800;cursor:pointer}
+.navbtn .em{display:block;font-size:22px;margin-bottom:3px}
+.navbtn.sel{color:var(--acc)}
+@media(max-width:560px){.cats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}h1{font-size:26px}}
 </style>
 </head>
 <body>
-<header>
+<header><div class="hwrap">
 <div class="logo">🍻 Drink<span>ers</span></div>
-<div class="sub">Conciertos de todos los géneros, en todo Costa Rica.</div>
-</header>
+<div class="sub">Conciertos en todo Costa Rica</div>
+</div></header>
 <main>
-<h2>¿Qué música querés ver?</h2>
+
+<section id="sec-inicio">
+<h1>¿Qué música querés ver?</h1>
+<p class="lead">Elegí una categoría y te mostramos solo esos conciertos.</p>
 <div class="cats" id="cats"></div>
-<div class="bar">
-<select id="prov"><option value="">Toda Costa Rica</option></select>
-<input type="search" id="q" placeholder="Buscar banda o bar…">
+</section>
+
+<section id="sec-conciertos" hidden>
+<h2>🎶 Conciertos</h2>
+<p class="lead"><span class="chipcat"><span id="chip-ev"></span><button id="chip-ev-x" aria-label="Cambiar categoría">✕</button></span></p>
+<div class="filtros">
+<select id="prov-ev"><option value="">Toda Costa Rica</option></select>
+<input type="search" id="q-ev" placeholder="Buscar banda o bar…">
 </div>
-<div class="tabs">
-<button class="tab sel" id="tab-ev">🎶 Conciertos</button>
-<button class="tab" id="tab-bar">🍺 Bares y menús</button>
+<div class="grid" id="grid-ev"></div>
+<div class="vacio" id="vacio-ev" hidden>Todavía no hay conciertos en esta categoría y provincia. Probá con «Todos» o «Toda Costa Rica».</div>
+</section>
+
+<section id="sec-bares" hidden>
+<h2>🍺 Bares y menús</h2>
+<p class="lead"><span class="chipcat"><span id="chip-bar"></span><button id="chip-bar-x" aria-label="Cambiar categoría">✕</button></span></p>
+<div class="filtros">
+<select id="prov-bar"><option value="">Toda Costa Rica</option></select>
+<input type="search" id="q-bar" placeholder="Buscar bar…">
 </div>
-<h2 id="titulo">Conciertos</h2>
-<div class="grid" id="grid"></div>
-<div class="vacio" id="vacio" hidden>Todavía no hay conciertos en esta categoría y provincia. Probá con «Todos» o «Toda Costa Rica».</div>
+<div class="grid" id="grid-bar"></div>
+<div class="vacio" id="vacio-bar" hidden>Todavía no hay bares en esta categoría y provincia.</div>
+</section>
+
 </main>
 <footer>Drinkers · Hecho en Costa Rica · <span id="act"></span></footer>
+<nav><div class="navwrap">
+<button class="navbtn sel" id="nav-inicio"><span class="em">🏠</span>Inicio</button>
+<button class="navbtn" id="nav-conciertos"><span class="em">🎶</span>Conciertos</button>
+<button class="navbtn" id="nav-bares"><span class="em">🍺</span>Bares y menús</button>
+</div></nav>
 <script>
 const EM={"Rock y Metal":"🎸","Pop":"🎤","Reguetón y Urbano":"🎧","Salsa y Tropical":"💃","Regional y Ranchera":"🤠","Electrónica":"🎛️","Jazz y Blues":"🎷","Reggae":"🌴","Baladas y Romántica":"❤️","Todos":"🎶"};
-let D=null,cat=null,tab="ev";
+let D=null,cat="Todos",sec="inicio";
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const slug=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 function fecha(f){const d=new Date(f+"T12:00:00");return d.toLocaleDateString("es-CR",{weekday:"short",day:"numeric",month:"short",year:"numeric"})}
 function hoyCR(){return new Date().toLocaleDateString("en-CA",{timeZone:"America/Costa_Rica"})}
+function ir(s){sec=s;
+ ["inicio","conciertos","bares"].forEach(x=>{
+  $("sec-"+x).hidden=x!==s;
+  $("nav-"+x).classList.toggle("sel",x===s);
+ });
+ window.scrollTo({top:0});
+ render();
+}
 function renderCats(){
  $("cats").innerHTML=D.categorias.map(c=>`<button class="cat ${c===cat?"sel":""}" data-c="${esc(c)}"><span class="em">${EM[c]||"🎶"}</span>${esc(c)}</button>`).join("");
- document.querySelectorAll(".cat").forEach(b=>b.onclick=()=>{cat=b.dataset.c;render()});
+ document.querySelectorAll(".cat").forEach(b=>b.onclick=()=>{cat=b.dataset.c;ir("conciertos")});
 }
-function pasa(x){const p=$("prov").value,q=$("q").value.toLowerCase();
- if(cat&&cat!=="Todos"&&x.categoria!==cat)return false;
- if(p&&x.provincia!==p)return false;
+function pasa(x,prov,q){
+ if(cat!=="Todos"&&x.categoria!==cat)return false;
+ if(prov&&x.provincia!==prov)return false;
  if(q&&!JSON.stringify(x).toLowerCase().includes(q))return false;
- return true}
+ return true;
+}
 function render(){
+ if(!D)return;
  renderCats();
- $("tab-ev").classList.toggle("sel",tab==="ev");$("tab-bar").classList.toggle("sel",tab==="bar");
- if(tab==="ev"){
-  $("titulo").textContent="Conciertos"+(cat?" · "+cat:"");
-  const evs=D.eventos.filter(pasa);
-  $("grid").innerHTML=evs.map(e=>`<article class="card">
+ $("chip-ev").textContent=(EM[cat]||"🎶")+" "+cat;
+ $("chip-bar").textContent=(EM[cat]||"🎶")+" "+cat;
+ if(sec==="conciertos"){
+  const evs=D.eventos.filter(e=>pasa(e,$("prov-ev").value,$("q-ev").value.toLowerCase()));
+  $("grid-ev").innerHTML=evs.map(e=>`<article class="card">
    <img loading="lazy" src="${esc(e.flyer||e.imagen||("categorias/"+slug(e.categoria||"Todos")+".svg"))}" alt="${esc(e.banda)}">
    <div class="body"><div class="banda">${esc(e.banda)}</div>
    <div class="meta">📅 ${fecha(e.fecha)} · 🕗 ${esc(e.hora||"Por confirmar")}<br>📍 ${esc(e.direccion_display||e.bar)} · ${esc(e.provincia||"")}</div>
@@ -91,28 +132,33 @@ function render(){
    ${e.entradas?`<div class="meta">${esc(e.entradas)}</div>`:""}
    ${e.fuente?`<div class="meta"><a href="${esc(e.fuente)}" target="_blank" rel="noopener">Ver fuente</a></div>`:""}
    </div></article>`).join("");
-  $("vacio").hidden=evs.length>0;
- }else{
-  $("titulo").textContent="Bares y menús"+(cat?" · "+cat:"");
-  const bs=D.locales.filter(pasa);
-  $("grid").innerHTML=bs.map(b=>`<article class="card"><div class="body">
+  $("vacio-ev").hidden=evs.length>0;
+ }
+ if(sec==="bares"){
+  const bs=D.locales.filter(b=>pasa(b,$("prov-bar").value,$("q-bar").value.toLowerCase()));
+  $("grid-bar").innerHTML=bs.map(b=>`<article class="card"><div class="body">
    <div class="banda">🍺 ${esc(b.nombre)}</div>
    <div class="meta">📍 ${esc(b.direccion||"Dirección por confirmar")} · ${esc(b.provincia||"")}<br>${esc(b.estilo||"")}${b.telefono?`<br>📞 ${esc(b.telefono)}`:""}</div>
    <span class="pill">${esc(b.categoria||"")}</span>
    <div class="menu"><b>Menú</b><br>${(b.menu&&b.menu.length)?b.menu.map(m=>`${esc(m.nombre)}${m.precio?" — "+esc(m.precio):""}`).join("<br>"):"Menú por agregar"}</div>
    ${(b.historial&&b.historial.length)?`<div class="meta">Han tocado aquí: ${esc(b.historial.slice(0,6).join(", "))}</div>`:""}
    </div></article>`).join("");
-  $("vacio").hidden=bs.length>0;
-  $("vacio").textContent="Todavía no hay bares en esta categoría y provincia.";
+  $("vacio-bar").hidden=bs.length>0;
  }
 }
-$("prov").onchange=render;$("q").oninput=render;
-$("tab-ev").onclick=()=>{tab="ev";render()};$("tab-bar").onclick=()=>{tab="bar";render()};
+$("nav-inicio").onclick=()=>ir("inicio");
+$("nav-conciertos").onclick=()=>ir("conciertos");
+$("nav-bares").onclick=()=>ir("bares");
+$("chip-ev-x").onclick=()=>ir("inicio");
+$("chip-bar-x").onclick=()=>ir("inicio");
+["prov-ev","prov-bar"].forEach(id=>$(id).onchange=render);
+["q-ev","q-bar"].forEach(id=>$(id).oninput=render);
 fetch("data/app.json?v="+Date.now()).then(r=>r.json()).then(d=>{D=d;
- $("prov").innerHTML='<option value="">Toda Costa Rica</option>'+d.provincias.map(p=>`<option>${esc(p)}</option>`).join("");
+ const opts='<option value="">Toda Costa Rica</option>'+d.provincias.map(p=>`<option>${esc(p)}</option>`).join("");
+ $("prov-ev").innerHTML=opts;$("prov-bar").innerHTML=opts;
  $("act").textContent="Actualizado "+new Date(d.actualizado).toLocaleString("es-CR");
  render();
-}).catch(()=>{$("vacio").hidden=false;$("vacio").textContent="No se pudo cargar la cartelera. Recargá la página."});
+}).catch(()=>{$("sec-inicio").innerHTML='<div class="vacio">No se pudo cargar la cartelera. Recargá la página.</div>'});
 </script>
 </body>
 </html>
