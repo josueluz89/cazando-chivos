@@ -406,6 +406,16 @@ $("v-cerrar").onclick=cerrarVentana;
 $("fondo").addEventListener("click",e=>{if(e.target===$("fondo"))cerrarVentana()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")cerrarVentana()});
 function mapsUrl(q){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q+", Costa Rica")}
+function wazeUrl(q){return "https://waze.com/ul?q="+encodeURIComponent(q+", Costa Rica")+"&navigate=yes"}
+function telCR(t){let d=String(t||"").replace(/[^0-9]/g,"");if(d.length===8)d="506"+d;return d.length>=11?d:""}
+function waUrl(tel,texto){const d=telCR(tel);const t=encodeURIComponent(texto||"");return d?"https://wa.me/"+d+(t?"?text="+t:""):"https://api.whatsapp.com/send?text="+t}
+function telDeTexto(txt){const m=String(txt||"").match(/(?:whatsapp|wa|reservas?|reservaciones?|tel[eé]fono|contacto)[^0-9+]{0,25}(\+?506[\s-]?)?([2-9]\d{3}[\s-]?\d{4})/i);return m?m[2]:""}
+function telDeEvento(e){
+ const directo=e.telefono||e.whatsapp||e.contacto||telDeTexto(e.entradas)||telDeTexto(e.nota);
+ if(directo)return directo;
+ const b=(D?D.locales:[]).find(x=>sinAcentos(x.nombre)===sinAcentos(barDe(e)));
+ return b?b.telefono||"":"";
+}
 async function compartir(titulo,texto,url){
  const datos={title:titulo,text:texto,url:url||location.href};
  try{
@@ -450,6 +460,8 @@ function abrirEvento(e,refrescar){
  <div class="acciones">
   <button class="btn" id="v-fav">${esFavEv(e)?"❤️ En favoritos":"🤍 Guardar favorito"}</button>
   <button class="btn btn2" id="v-compartir">📤 Compartir</button>
+  <a class="btn btn2" target="_blank" rel="noopener" href="${waUrl(telDeEvento(e),"Hola, quiero información de "+bandaDe(e)+" el "+fechaCorta(e.fecha)+" en "+barDe(e)+" (Drinkers)")}">💬 WhatsApp</a>
+  <a class="btn btn2" target="_blank" rel="noopener" href="${wazeUrl(barDe(e)+", "+dirDe(e))}">🚗 Waze</a>
   <a class="btn btn2" target="_blank" rel="noopener" href="${mapsUrl(dirDe(e))}">🧭 Cómo llegar</a>
   <button class="btn btn2" id="v-calendario">📅 Recordatorio</button>
   ${entradasUrl?`<a class="btn ancho" target="_blank" rel="noopener" href="${esc(entradasUrl)}">🎟️ Comprar entradas</a>`:""}
@@ -483,6 +495,8 @@ function abrirBar(b,refrescar){
  <div class="acciones">
   <button class="btn" id="v-fav">${esFavBar(b)?"❤️ En favoritos":"🤍 Guardar favorito"}</button>
   <button class="btn btn2" id="v-compartir">📤 Compartir</button>
+  <a class="btn btn2" target="_blank" rel="noopener" href="${waUrl(b.telefono,"Hola "+b.nombre+", quiero información (Drinkers)")}">💬 WhatsApp</a>
+  <a class="btn btn2" target="_blank" rel="noopener" href="${wazeUrl(b.nombre+", "+(b.direccion||""))}">🚗 Waze</a>
   <a class="btn btn2 ancho" target="_blank" rel="noopener" href="${mapsUrl((b.nombre)+", "+(b.direccion||""))}">🧭 Cómo llegar</a>
  </div>
  </div>`);
