@@ -1789,6 +1789,20 @@
     "provincia": "San José"
   },
   {
+    "banda": "Grupo Kalúa + Calle 8",
+    "bar": "Campo Ferial de Zapote",
+    "fecha": "2026-12-28",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "Campo Ferial de Zapote, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Fiestas de Zapote. Precio por confirmar. Búsqueda Mike 2026-12-27."
+  },
+  {
     "banda": "D'Classics — The Last Dance 2026, Edición 80s",
     "bar": "Fulcro Gastro Bar",
     "fecha": "2026-12-30",
@@ -1802,6 +1816,76 @@
     "fuente": "https://www.gamcultural.com/cr/events/1899735/the-last-dance-2026-edicion-80s-con-d-classics",
     "nota": "Música en vivo 80s.",
     "entradas": ""
+  },
+  {
+    "banda": "Kavvo + Gonín + El Klam",
+    "bar": "Campo Ferial Adifort",
+    "fecha": "2026-12-31",
+    "hora": "17:00",
+    "cover": "",
+    "flyer": "flyers/kavvo-gonin-el-klam-2026-12-31.jpg",
+    "direccion_display": "Campo Ferial Adifort, La Fortuna, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Reguetón y Urbano",
+    "fuente": "https://www.facebook.com/reel/2258248458427870/",
+    "nota": "Precio del cartel por confirmar."
+  },
+  {
+    "banda": "Stefany Rivera + Héctor Grande",
+    "bar": "Campo Ferial de Zapote",
+    "fecha": "2026-12-31",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "Campo Ferial de Zapote, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Fiestas de Zapote. Precio por confirmar."
+  },
+  {
+    "banda": "Johnny Man",
+    "bar": "Campo Ferial de Zapote",
+    "fecha": "2027-01-02",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "Campo Ferial de Zapote, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Fiestas de Zapote. Precio por confirmar."
+  },
+  {
+    "banda": "Rina Vega + Gregory Cabrera",
+    "bar": "Campo Ferial de Zapote",
+    "fecha": "2027-01-03",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "Campo Ferial de Zapote, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Fiestas de Zapote. Precio por confirmar."
+  },
+  {
+    "banda": "Bejuco del Amor — baile",
+    "bar": "Fiestas de Hojancha",
+    "fecha": "2027-01-03",
+    "hora": "",
+    "cover": "",
+    "flyer": "flyers/bejuco-del-amor-baile-2027-01-03.webp",
+    "direccion_display": "Hojancha, Guanacaste",
+    "region": "Guanacaste",
+    "provincia": "Guanacaste",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
+    "nota": "Festejos Hojancha. Hora/precio por confirmar."
   },
   {
     "banda": "Dirty Jack",
@@ -1906,6 +1990,34 @@
     "entradas": ""
   },
   {
+    "banda": "Stefany Herrera",
+    "bar": "San Ramón Sur",
+    "fecha": "2027-01-09",
+    "hora": "",
+    "cover": "Gratis",
+    "flyer": "",
+    "direccion_display": "San Ramón Sur, Pérez Zeledón, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Regional y Ranchera",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Hora por confirmar."
+  },
+  {
+    "banda": "Banda Caballos Bailadores",
+    "bar": "Fiestas de Palmares",
+    "fecha": "2027-01-14",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Regional y Ranchera",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Precio por confirmar."
+  },
+  {
     "banda": "Cocofunka",
     "bar": "Jazz Café Escazú",
     "fecha": "2027-01-14",
@@ -1948,6 +2060,20 @@
     "fuente": "https://www.gamcultural.com/cr/events/1900324",
     "nota": "",
     "entradas": ""
+  },
+  {
+    "banda": "Kevin Barboza + Deeikel — Barra Imperial",
+    "bar": "Barra Imperial Palmares",
+    "fecha": "2027-01-15",
+    "hora": "",
+    "cover": "Gratis +18",
+    "flyer": "flyers/kevin-barboza-deeikel-barra-imperial-2027-01-15.jpg",
+    "direccion_display": "Barra Imperial, Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Reguetón y Urbano",
+    "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
+    "nota": "Hora por confirmar."
   },
   {
     "banda": "Santos Rock 2027",
@@ -2010,6 +2136,20 @@
     "entradas": ""
   },
   {
+    "banda": "Kavvo + Bombocat — Barra Imperial",
+    "bar": "Barra Imperial Palmares",
+    "fecha": "2027-01-16",
+    "hora": "",
+    "cover": "Gratis +18",
+    "flyer": "",
+    "direccion_display": "Barra Imperial, Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Reguetón y Urbano",
+    "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
+    "nota": "Hora por confirmar."
+  },
+  {
     "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
     "bar": "Oasis",
     "cover": "",
@@ -2023,6 +2163,34 @@
     "categoria": "Rock y Metal",
     "provincia": "San José",
     "imagen": "categorias/rock-y-metal.svg"
+  },
+  {
+    "banda": "Stefany Herrera",
+    "bar": "Río Grande de Paquera",
+    "fecha": "2027-01-16",
+    "hora": "",
+    "cover": "Gratis",
+    "flyer": "",
+    "direccion_display": "Río Grande de Paquera, Puntarenas",
+    "region": "Puntarenas",
+    "provincia": "Puntarenas",
+    "categoria": "Regional y Ranchera",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Hora por confirmar."
+  },
+  {
+    "banda": "Fyah Red — Barra Imperial",
+    "bar": "Barra Imperial Palmares",
+    "fecha": "2027-01-17",
+    "hora": "",
+    "cover": "Gratis +18",
+    "flyer": "flyers/fyah-red-barra-imperial-2027-01-17.jpg",
+    "direccion_display": "Barra Imperial, Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Reggae",
+    "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
+    "nota": "Dancehall. Hora por confirmar."
   },
   {
     "banda": "Diego Urcola — Latido Sessions #2",
@@ -2069,6 +2237,20 @@
     "provincia": "San José"
   },
   {
+    "banda": "Urubamba — Fiestas Patronales León Cortés",
+    "bar": "León Cortés",
+    "fecha": "2027-01-21",
+    "hora": "19:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "León Cortés, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Precio por confirmar."
+  },
+  {
     "banda": "Las Tortugas — Rock Clásico",
     "bar": "Jazz Café Escazú",
     "cover": "₡8.500",
@@ -2096,6 +2278,20 @@
     "nota": "Electropop, mayores de edad, entradas en Eventik. Verificado en La Nación.",
     "provincia": "San José",
     "region": "San José"
+  },
+  {
+    "banda": "Karina Severino y Plancha y Más — Barra Imperial",
+    "bar": "Barra Imperial Palmares",
+    "fecha": "2027-01-21",
+    "hora": "",
+    "cover": "Gratis +18",
+    "flyer": "flyers/karina-severino-y-plancha-y-mas-barra-imperial-2027-01-21.jpg",
+    "direccion_display": "Barra Imperial, Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Baladas y Romántica",
+    "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
+    "nota": "Hora por confirmar."
   },
   {
     "banda": "Dreamsea Sonica 2027",
@@ -2127,6 +2323,20 @@
     "provincia": "San José"
   },
   {
+    "banda": "Son Stylos — Fiestas Patronales León Cortés",
+    "bar": "León Cortés",
+    "fecha": "2027-01-22",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "León Cortés, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Precio por confirmar."
+  },
+  {
     "banda": "Dreamsea Sonica 2027",
     "bar": "Dreamsea Surf Camp",
     "categoria": "Electrónica",
@@ -2155,6 +2365,20 @@
     "nota": "Celebrando mi cumpleaños. Fecha, hora y lugar verificados en GAM Cultural; precio por confirmar.",
     "provincia": "Cartago",
     "region": "Cartago"
+  },
+  {
+    "banda": "Buena Calle — Barra Imperial",
+    "bar": "Barra Imperial Palmares",
+    "fecha": "2027-01-23",
+    "hora": "",
+    "cover": "Gratis +18",
+    "flyer": "flyers/buena-calle-barra-imperial-2027-01-23.jpg",
+    "direccion_display": "Barra Imperial, Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Pop",
+    "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
+    "nota": "Hora por confirmar."
   },
   {
     "banda": "Grecia Extreme Noise",
@@ -2229,6 +2453,20 @@
     "provincia": "San José"
   },
   {
+    "banda": "Hermanos Flores — Fiestas Patronales León Cortés",
+    "bar": "León Cortés",
+    "fecha": "2027-01-24",
+    "hora": "19:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "León Cortés, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Precio por confirmar."
+  },
+  {
     "banda": "Apocalyptica",
     "bar": "Pepper's Club",
     "fecha": "2027-01-24",
@@ -2243,6 +2481,34 @@
     "provincia": "San José"
   },
   {
+    "banda": "Gimario — Barra Imperial",
+    "bar": "Barra Imperial Palmares",
+    "fecha": "2027-01-24",
+    "hora": "",
+    "cover": "Gratis +18",
+    "flyer": "flyers/gimario-barra-imperial-2027-01-24.jpg",
+    "direccion_display": "Barra Imperial, Palmares, Alajuela",
+    "region": "Alajuela",
+    "provincia": "Alajuela",
+    "categoria": "Reguetón y Urbano",
+    "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
+    "nota": "Hora por confirmar."
+  },
+  {
+    "banda": "Corazón Plata — Fiestas Patronales León Cortés",
+    "bar": "León Cortés",
+    "fecha": "2027-01-25",
+    "hora": "19:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "León Cortés, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Precio por confirmar."
+  },
+  {
     "banda": "Hellripper",
     "bar": "Amón Solar",
     "cover": "",
@@ -2255,6 +2521,20 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José"
+  },
+  {
+    "banda": "Los Alegrísimos — Fiestas Patronales León Cortés",
+    "bar": "León Cortés",
+    "fecha": "2027-01-26",
+    "hora": "20:00",
+    "cover": "",
+    "flyer": "",
+    "direccion_display": "León Cortés, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Salsa y Tropical",
+    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
+    "nota": "Precio por confirmar."
   },
   {
     "banda": "DeepSoul",
@@ -2299,6 +2579,20 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José"
+  },
+  {
+    "banda": "Simón Avilés",
+    "bar": "El Sótano, Amón Solar",
+    "fecha": "2027-01-29",
+    "hora": "20:00",
+    "cover": "₡6.000 preventa / ₡7.000 puerta",
+    "flyer": "flyers/simon-aviles-2027-01-29.jpg",
+    "direccion_display": "El Sótano, Amón Solar, San José",
+    "region": "San José",
+    "provincia": "San José",
+    "categoria": "Pop",
+    "fuente": "https://www.instagram.com/p/Dha3YZUEdxH/",
+    "nota": "Puertas 19:00. Género por confirmar."
   },
   {
     "banda": "Plancha Live",
