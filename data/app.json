@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:28:03-06:00",
+  "actualizado": "2026-12-27T16:30:39-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -80,7 +80,9 @@
       "provincia": "San José",
       "fuente": "https://starticket.cr/e/la-sangre-nueva-tarde-juvenil-zapote-2026/10755",
       "nota": "Tarde Juvenil Zapote 2026, host El Broki, +12 años.",
-      "entradas": "https://starticket.cr/e/la-sangre-nueva-tarde-juvenil-zapote-2026/10755"
+      "entradas": "https://starticket.cr/e/la-sangre-nueva-tarde-juvenil-zapote-2026/10755",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
@@ -147,7 +149,9 @@
       "provincia": "San José",
       "fuente": "https://www.teletica.com/entretenimiento/tope-carnaval-y-conciertos-gratis-la-agenda-que-tomara-san-jose_423719",
       "nota": "Costa Rica de Fiesta / Carnaval de las 7 Provincias: Los Golobios 17:00, Letty Lioness 18:30, Erick León 20:30.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Los Alpes Sonideros",
@@ -265,7 +269,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/fiestasdezapoteSJO/posts/pfbid07zjhbzRQpc4SdnJW6FX5EdX6msoyA5dVhYfaqyYQ6YNiPAM1HcCazebat2g77hiel",
       "nota": "Fiestas de Zapote, cartel oficial municipal.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo Musical Frontera CR",
@@ -381,7 +387,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid02NS9tG19t41MXCEWq13Tymp3A9WdBYyEV8HNurnfY2EZTG87s9tTkSU7eKpyLbtbgl&id=100064954092778",
       "nota": "Precio y lugar exacto dentro de las fiestas por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "La Kuarta + Jecsinior Jara",
@@ -397,7 +405,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/munidesanjose/posts/pfbid0zshg4aCJmvJnH8Wkib4CRZPVUchyGQm9FU3Pzqhnt5ViCcsu7H2FtYsGH7VBUZ21l",
       "nota": "Fiestas de Zapote. Precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Mortal Kumbia Trío",
@@ -464,7 +474,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/fiestascivicascarrillo.cr/posts/pfbid0j4iFhKJJzX1qmoSqUwQhQGxaGDfkFvdWQDtZykVAAEYdCqayZRSbXUwjzLdmcz3l",
       "nota": "Fiestas Cívicas Carrillo/Filadelfia, baile gratis. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -531,7 +543,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/munidesanjose/posts/pfbid0zshg4aCJmvJnH8Wkib4CRZPVUchyGQm9FU3Pzqhnt5ViCcsu7H2FtYsGH7VBUZ21l",
       "nota": "Fiestas de Zapote. Hora en conflicto 19:00 vs 20:00 y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "La Inversión",
@@ -547,7 +561,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/fiestascivicascarrillo.cr/posts/pfbid0j4iFhKJJzX1qmoSqUwQhQGxaGDfkFvdWQDtZykVAAEYdCqayZRSbXUwjzLdmcz3l",
       "nota": "Fiestas Cívicas Carrillo/Filadelfia, baile gratis. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Bot1ja + JP",
@@ -613,7 +629,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.facebook.com/Liquid.Lounge.Manuel.Antonio/posts/pfbid0uzdQxneGmLLAj9dnG4qtuy79QQo2ZTi1PjBs7vCL3NywSZGJqmD4cZH1A1nDhnqMl",
       "nota": "Nombre exacto del local por confirmar: Liquid Disco Lounge vs Drunken Monkey Club.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Chelsea",
@@ -662,7 +680,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.facebook.com/MunicipalidaddeQuepos/posts/pfbid02DcqDy7V5RZYhKrgYV2RSfYJPiDMehAKApKQUisWESEw2AmbVuY4AHj7ecsTHbaUVl",
       "nota": "Gran Fiesta de Año Nuevo municipal 19:00-03:00: Mariel Salazar 21:00, Nación Rumbera 22:00 y tras medianoche, DJ Felo 01:00. Precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Martinson",
@@ -746,7 +766,9 @@
       "provincia": "Limón",
       "fuente": "https://www.facebook.com/Cariarinforma/posts/pfbid02pPjCX6go7MWf5mNm2ZY94gYRpwmDkZnCwYkHAi57i1EFLaFyTRH48q7rev6gPm3Sl",
       "nota": "Gran Fiesta Bailable Fin de Año. Evento en hotel; el hotel no entra al catálogo de bares.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Stefany Rivera + Héctor Grande",
@@ -845,7 +867,9 @@
       "provincia": "San José",
       "fuente": "https://eventik.io/events/yo-no-olvido-el-ano-viejo-at-palio-sabana-club-6b2a2107bec19efce1669b22",
       "nota": "Puertas 23:00. Precio por confirmar.",
-      "entradas": "https://eventik.io/events/yo-no-olvido-el-ano-viejo-at-palio-sabana-club-6b2a2107bec19efce1669b22"
+      "entradas": "https://eventik.io/events/yo-no-olvido-el-ano-viejo-at-palio-sabana-club-6b2a2107bec19efce1669b22",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo Kalamar",
@@ -861,7 +885,9 @@
       "provincia": "Heredia",
       "fuente": "https://facebook.com/groups/1982442562221877/permalink/2631366917329435/",
       "nota": "Fiesta de Fin de Año. Hora del flyer por confirmar y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo Azabache",
@@ -877,7 +903,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.instagram.com/p/Dga6heXOoce/",
       "nota": "Baile de inicio de año municipal. Lugar exacto y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Cimarrona Los Cachorros de Hojancha",
@@ -943,7 +971,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid0YjyRp3JxR4iBPd2a8tSG5LqEcJKYsFk9oYNPWXEiGokPxeGEaWj4GQfxie3iK9Frl&id=61555791157770",
       "nota": "Entrada de cortesía/gratis según afiche.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -976,7 +1006,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/groups/743350869173716/permalink/3624312854410822/",
       "nota": "Fiestas Altos de Peralta.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Mortal Kumbia Trío",
@@ -1009,7 +1041,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/munidesanjose/posts/pfbid0zshg4aCJmvJnH8Wkib4CRZPVUchyGQm9FU3Pzqhnt5ViCcsu7H2FtYsGH7VBUZ21l",
       "nota": "Fiestas de Zapote. Precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Fusión Latina",
@@ -1075,7 +1109,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/conexionturrubares/posts/pfbid0243cCMWmmkgfFqZKKtTHDDEhcyuPi49oPBCzuLRzb6RazAHaq4G68YrRAMaAFrqPfl",
       "nota": "Baile de Inicio de Año.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Temperatura Discomovil / DJ Jairo",
@@ -1142,7 +1178,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/fiestascivicascarrillo.cr/posts/pfbid0j4iFhKJJzX1qmoSqUwQhQGxaGDfkFvdWQDtZykVAAEYdCqayZRSbXUwjzLdmcz3l",
       "nota": "Fiestas Cívicas Carrillo/Filadelfia, baile gratis. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "DJ Cedeño",
@@ -1207,7 +1245,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/reel/1235009079494583/",
       "nota": "Tope de las Fiestas Paraíso. Hora, lugar exacto y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Payasos Pata E' Buey, Cimarrona Los Independientes, Alma Jicaraleña, Las Guacaleñas, Alegría de Nuestro Pueblo y Atzel Ledezma",
@@ -1240,7 +1280,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid05WaJWt8o8qQFmyEBdi7kvkMqNyuNAXrurhgopFxq365pBUT3DGADgtSnojfCA3H3l&id=100064954092778",
       "nota": "Cierre de Fiestas Altos de Peralta. Precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "The Fabulous Equinox Orchestra",
@@ -1457,7 +1499,9 @@
       "provincia": "San José",
       "fuente": "https://eventik.io/events/6add4c181a21080561c3d240",
       "nota": "",
-      "entradas": "https://eventik.io/events/6add4c181a21080561c3d240"
+      "entradas": "https://eventik.io/events/6add4c181a21080561c3d240",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Stefany Herrera",
@@ -1605,7 +1649,9 @@
       "provincia": "Heredia",
       "fuente": "https://planeatuanis.com/",
       "nota": "Comedia. Hora y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Santos Rock 2027",
@@ -1638,7 +1684,9 @@
       "provincia": "San José",
       "fuente": "https://eventik.io/events/hood-vibes-vol2-6afa5de2de0c2716a2e406ec",
       "nota": "Hip-hop/cultura urbana, artistas y DJs locales.",
-      "entradas": "https://eventik.io/events/hood-vibes-vol2-6afa5de2de0c2716a2e406ec"
+      "entradas": "https://eventik.io/events/hood-vibes-vol2-6afa5de2de0c2716a2e406ec",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Gerardo y Los Hicsos",
@@ -2002,7 +2050,9 @@
       "provincia": "San José",
       "fuente": "https://www.instagram.com/reel/Dgz2vbAxY8b/",
       "nota": "Event Horizon Discmóvil. Lugar exacto por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Erick Sánchez y su Orquesta",
@@ -2447,7 +2497,9 @@
       "provincia": "San José",
       "fuente": "https://cr.myticketplus.com/",
       "nota": "Funciones 13:00, 16:00 y 19:00. Precio por confirmar.",
-      "entradas": "https://cr.myticketplus.com/"
+      "entradas": "https://cr.myticketplus.com/",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Weedny Wax",
@@ -2614,7 +2666,9 @@
       "provincia": "San José",
       "fuente": "https://www.gamcultural.com/",
       "nota": "Comedia. Lugar en conflicto entre Teatro Eugene O'Neill y El Observatorio; precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "BRAGOLIN + CARRELLEE",
@@ -2681,7 +2735,9 @@
       "provincia": "San José",
       "fuente": "https://www.eticket.cr/",
       "nota": "Comedia, agotado según eticket.",
-      "entradas": "https://www.eticket.cr/"
+      "entradas": "https://www.eticket.cr/",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Rosana",
@@ -2782,7 +2838,9 @@
       "provincia": "Heredia",
       "fuente": "https://www.gamcultural.com/cr/p/v-CICANDE",
       "nota": "Comedia. Precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
@@ -7160,7 +7218,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Parque Metropolitano La Sabana",
@@ -7170,7 +7230,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Fiestas Altos de Peralta",
@@ -7180,7 +7242,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Centro Recreativo El Romeral",
@@ -7190,7 +7254,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rancho de Jay",
@@ -7200,7 +7266,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Malecón de Quepos",
@@ -7210,7 +7278,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Establo de Chacón",
@@ -7220,7 +7290,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Zouk Club Lindora",
@@ -7230,7 +7302,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Palio Sabana Club",
@@ -7240,7 +7314,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Liquid Disco Lounge / Drunken Monkey Club",
@@ -7250,7 +7326,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Green Room Jacó",
@@ -7263,7 +7341,9 @@
       "menu": [
         "Menú oficial: https://greenroomjaco.com/wp-content/uploads/menu.pdf",
         "Menú desayuno: https://greenroomjaco.com/wp-content/uploads/menu-breakfast.pdf"
-      ]
+      ],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Refugio Tamarindo",
@@ -7275,7 +7355,9 @@
       "provincia": "Guanacaste",
       "menu": [
         "Menú oficial: https://refugio-cr.com/menu"
-      ]
+      ],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "GigiO",
@@ -7287,7 +7369,9 @@
       "provincia": "Limón",
       "menu": [
         "Menú oficial: https://www.wearegigi.com/menu"
-      ]
+      ],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante y Pizzería El Balcón de la Montaña",
@@ -7297,7 +7381,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurant Kamakiri Karaoke / Salón Kamakiri",
@@ -7307,7 +7393,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tito's Bar / Salón Tito's",
@@ -7317,7 +7405,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Kochis",
@@ -7327,7 +7417,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cancha del Parque de Alajuelita",
@@ -7337,7 +7429,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Turrubares Bar",
@@ -7347,7 +7441,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Wichas",
@@ -7357,7 +7453,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante La Hilda",
@@ -7367,7 +7465,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal Río Cuarto",
@@ -7377,7 +7477,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mandy's Bar y Restaurante",
@@ -7387,7 +7489,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal San Miguel de Cañas",
@@ -7397,7 +7501,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal Higuerón de Cañas",
@@ -7407,7 +7513,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón del Campo Ferial de Carmona",
@@ -7417,7 +7525,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de Santa Rita",
@@ -7427,7 +7537,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Guayacán Bar y Restaurante / Rancho Guayacán",
@@ -7437,7 +7549,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante y Discotec Bubalú",
@@ -7447,7 +7561,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Bombonera",
@@ -7457,7 +7573,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de San Vito",
@@ -7467,7 +7585,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante El Mirador de Greiner",
@@ -7477,7 +7597,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro de Ciudad Neily",
@@ -7487,7 +7609,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Rest. Interamericano",
@@ -7497,7 +7621,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante La Chicharronera Sandalo",
@@ -7507,7 +7633,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Guachipelín Gallardo",
@@ -7517,7 +7645,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante Estrella del Golfo",
@@ -7527,7 +7657,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sport Bar Marvitos",
@@ -7537,7 +7669,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Chao's Paradise",
@@ -7547,7 +7681,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Coco's Bar y Restaurante",
@@ -7557,7 +7693,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Éwa & Lounge Bar",
@@ -7567,7 +7705,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro de Montes de Oro",
@@ -7577,7 +7717,1241 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
+    }
+  ],
+  "bandas": [
+    {
+      "nombre": "7 Cueros",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "A Flock of Seagulls",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Abomination Fest",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Adrian Uribe",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Advertencia",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ale Fernández",
+      "categoria": "Cristiana y Gospel",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Alika + Ojo de Buey",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Amal Nemer & Alli Guez Bday Party — GROOVERSE",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Anastasia El Musical",
+      "categoria": "Infantil y Familiar",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Apocalyptica",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ariacne Trujillo & Panagiotis Andreou",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Arsenal",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Avatar",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "AWA Trío",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Aydená — España, Alma y Rumba",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bad Moon (tributo Creedence)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Banda Caballos Bailadores",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bejuco del Amor — baile",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Belial Horde",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Black Cat Project (tributo Red Hot Chili Peppers)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Blaze Bayley (Iron Maiden Anniversary)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bot1ja + JP",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Boy With Apple + Tomates En Verano",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "BRAGOLIN + CARRELLEE",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "BRAVO PARTY New Year's Eve — Infantte + DJ Lupo + Salas + Felo",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bryan Sanchez",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Buena Calle — Barra Imperial",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Cannibals Band (rock clásico: Led Zeppelin, Heart, Blondie)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Carlos Vives y Juanes",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Chelsea",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Chelsea & Jacob",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Cimarrona Los Cachorros de Hojancha",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Cocofunka",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Colemesis",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Comando Tiburón + Aldo Ranks — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Concierto de Verano: Los Ajenos + Mariana + Armando + DJ Luyah",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Contraforma",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Corazón Plata — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Corpse Garden",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "D'Classics",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "D'Classics — The Last Dance 2026, Edición 80s",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Daniel Ugalde",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Daniel Ugalde — Sereno",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Deeikel, Dario, Jeremyz y Jona",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DeepSoul",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Def Leppard",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Diego Urcola — Latido Sessions #2",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Diesel",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Diesel Rock",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dimensión Costeña",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dirty Jack",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Bot1ja",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Cedeño",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Ivan CR",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Párraga",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dreamsea Sonica 2027",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dúo Chévere",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Easy Rider (ene 2020)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "ECHOES THROUGH TIME — Homenaje a Pink Floyd",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ed Quesada",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Elektra Stroke",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "elrow — Hallucinarium",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Enfleshed",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Erick Sánchez y su Orquesta",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Evergreen Terrace",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Extreme",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fatiniza",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fire in the Room",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Flashback",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Flashback Rock Show",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Freddy Rodríguez y Uranio",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fresas Music",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fusión Latina",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fyah Red — Barra Imperial",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gandhi",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gaviota",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gerardo y Los Hicsos",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gimario — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Golgota",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gorilla Fun (showcase acústico)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grecia Extreme Noise",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo 5 Son + Pimienta Negra",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Azabache",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Azzukita",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Kalamar",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Kalúa + Calle 8",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo La Nueva Nota",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Marfil",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Musical Frontera CR",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo RQT + DJ Chris",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Simba Internacional",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gustavo Salazar",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ha*Ash",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Hellripper",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Hermanos Flores — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Homel L.",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "HOOD VIBES VOL. 2",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Impaciencia",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Inkharma",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Iron Fist",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jecsinior Jara",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jecsinior Jara & Hermanos Vallejo",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jeff Del Castillo",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "John O'Neal",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Johnny Man",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jorge Jiménez",
+      "categoria": "Karaoke",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Joseph Capriati",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Joshua Aaron & Yaron Cherniak",
+      "categoria": "Cristiana y Gospel",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Karina Severino y Plancha y Más — Barra Imperial",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Katseye Tribute",
+      "categoria": "Infantil y Familiar",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kavvo + Bombocat — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kavvo + Gonín + El Klam",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kevin Barboza + Deeikel — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kevin Dúo",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Koddy G",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Inversión",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Kuarta + Jecsinior Jara",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Máquina del Rock",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Resaca",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "LA SANGRE NUEVA — Cuilo, Macho Solano, Dorian Ampie, Frxndy y Verzah",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Laberinto de Reyes",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Las Tortugas (tributos Pink Floyd, The Doors, Creedence)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Las Tortugas — Rock Clásico",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Lebanon Hanover + SOFT VEIN",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Liberación Punk + Gorilla Fun",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Lo mejor de Toto & Journey",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Ajenos + DJ Luyah",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Alegrísimos — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Alpes Sonideros",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Buitres",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Cafres",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Golobios + Letty Lioness + Erick León",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Navegantes",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Lucho Aguilar y Alejandra Durán + DJ Shallow",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Magpie Jay",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "MAMUT (rock clásico: Jethro Tull, Def Leppard, AC/DC, Pink Floyd — 2 mar 2019)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "mantis",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "MarAdentro (tributo Héroes del Silencio)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Mariel Salazar + Nación Rumbera + DJ Felo",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Martinson",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "María Daniela y su Sonido Lasser",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Milton Abarca",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Morfinx",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Mortal Kumbia Trío",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "MTV Unplugged: Una noche para revivir los 90's",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Nablo",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Nancy Garita (Fleetwood Mac, ABBA)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Olsen del Toro",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Overlord",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pablo Prado",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pablo Sandí",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Payasos Pata E' Buey, Cimarrona Los Independientes, Alma Jicaraleña, Las Guacaleñas, Alegría de Nuestro Pueblo y Atzel Ledezma",
+      "categoria": "Folclor y Tradicional",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pelo E' Gato + DJ invitado",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Perfect Strangers",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Perrozompopo",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pimienta Negra",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Plancha Live",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Poly Díaz",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Punto de Quiebre",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rades Band (tributo Iron Maiden)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "REFORMA PROTESTANTE — Punk Rock",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Renzo Rímolo — Enfermo de Amor",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rina Vega + Gregory Cabrera",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rosana",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rotten Souls",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rumba Jam + Jimmy Bosch",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Santos Rock 2027",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Sean Paul, Blaiz Fayah, Toledo-DJP & Pure Vibez Band, Gimario, Bombocat, Keiz, Edo DJ, Ash, DJ Luyah, DJ Kalu",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Sech + Guaynaa — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Seka",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Selecta Tali & DJ Chimi",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Servile Conceptions (USA)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Shakira",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Simón Avilés",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ska Day Festival 2027",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Son de Tikizia",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Son de Tikizia: Los Papás de la Salsa",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Son Stylos — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Stefany Herrera",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Stefany Herrera + DJ Norchi",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Stefany Rivera + Héctor Grande",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Supersticion",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Suppressor",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Temperatura Discomovil / DJ Jairo",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Blues Dilemma",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Fabulous Equinox Orchestra",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Heist + Zaguate + The Followers",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Ketos",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Regent Noir",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Tiempos del Lucero",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Toledo",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Tropicalísimo + Orquesta Son Mayor + Rich de Costa",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Urubamba — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Vacíos Cuerpos (México, darkwave/post-punk — 29 may 2026)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Voltaje",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Weedny Wax",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Wrathchilds (tributo Iron Maiden)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "ZonAzul",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "¡YO NO OLVIDO EL AÑO VIEJO! — Gabo Parranda, Jexes Swirl, Jeyrot, Jossimar Sánchez, Ketto Groove, María Rodríguez, Newball, Randy Bustamante y Riga",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Último Asalto",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
     }
   ]
 }

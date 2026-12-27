@@ -4306,7 +4306,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Parque Metropolitano La Sabana",
@@ -4316,7 +4318,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Fiestas Altos de Peralta",
@@ -4326,7 +4330,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Centro Recreativo El Romeral",
@@ -4336,7 +4342,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rancho de Jay",
@@ -4346,7 +4354,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Malecón de Quepos",
@@ -4356,7 +4366,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Establo de Chacón",
@@ -4366,7 +4378,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Zouk Club Lindora",
@@ -4376,7 +4390,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Palio Sabana Club",
@@ -4386,7 +4402,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Liquid Disco Lounge / Drunken Monkey Club",
@@ -4396,7 +4414,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Green Room Jacó",
@@ -4409,7 +4429,9 @@
     "menu": [
       "Menú oficial: https://greenroomjaco.com/wp-content/uploads/menu.pdf",
       "Menú desayuno: https://greenroomjaco.com/wp-content/uploads/menu-breakfast.pdf"
-    ]
+    ],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Refugio Tamarindo",
@@ -4421,7 +4443,9 @@
     "provincia": "Guanacaste",
     "menu": [
       "Menú oficial: https://refugio-cr.com/menu"
-    ]
+    ],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "GigiO",
@@ -4433,7 +4457,9 @@
     "provincia": "Limón",
     "menu": [
       "Menú oficial: https://www.wearegigi.com/menu"
-    ]
+    ],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante y Pizzería El Balcón de la Montaña",
@@ -4443,7 +4469,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurant Kamakiri Karaoke / Salón Kamakiri",
@@ -4453,7 +4481,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tito's Bar / Salón Tito's",
@@ -4463,7 +4493,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Kochis",
@@ -4473,7 +4505,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cancha del Parque de Alajuelita",
@@ -4483,7 +4517,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Turrubares Bar",
@@ -4493,7 +4529,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Wichas",
@@ -4503,7 +4541,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante La Hilda",
@@ -4513,7 +4553,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal Río Cuarto",
@@ -4523,7 +4565,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mandy's Bar y Restaurante",
@@ -4533,7 +4577,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal San Miguel de Cañas",
@@ -4543,7 +4589,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal Higuerón de Cañas",
@@ -4553,7 +4601,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón del Campo Ferial de Carmona",
@@ -4563,7 +4613,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de Santa Rita",
@@ -4573,7 +4625,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Guayacán Bar y Restaurante / Rancho Guayacán",
@@ -4583,7 +4637,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante y Discotec Bubalú",
@@ -4593,7 +4649,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Bombonera",
@@ -4603,7 +4661,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de San Vito",
@@ -4613,7 +4673,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante El Mirador de Greiner",
@@ -4623,7 +4685,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro de Ciudad Neily",
@@ -4633,7 +4697,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Rest. Interamericano",
@@ -4643,7 +4709,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante La Chicharronera Sandalo",
@@ -4653,7 +4721,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Guachipelín Gallardo",
@@ -4663,7 +4733,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante Estrella del Golfo",
@@ -4673,7 +4745,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sport Bar Marvitos",
@@ -4683,7 +4757,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Chao's Paradise",
@@ -4693,7 +4769,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Coco's Bar y Restaurante",
@@ -4703,7 +4781,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Éwa & Lounge Bar",
@@ -4713,7 +4793,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro de Montes de Oro",
@@ -4723,6 +4805,8 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   }
 ]
