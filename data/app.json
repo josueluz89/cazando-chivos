@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:49:18-06:00",
+  "actualizado": "2026-12-27T15:50:09-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -40,6 +40,20 @@
       "entradas": "Reservas WhatsApp 6316 3139",
       "categoria": "Rock y Metal",
       "provincia": "San José"
+    },
+    {
+      "banda": "Bryan Sanchez",
+      "bar": "Refugio Tamarindo",
+      "fecha": "2026-12-28",
+      "hora": "19:30",
+      "cover": "",
+      "flyer": "flyers/bryan-sanchez-2026-12-28.jpg",
+      "direccion_display": "Refugio, Tamarindo, Guanacaste",
+      "region": "Guanacaste",
+      "provincia": "Guanacaste",
+      "categoria": "Pop",
+      "fuente": "https://refugio-cr.com/eventos",
+      "nota": "Precio por confirmar."
     },
     {
       "banda": "Grupo Kalúa + Calle 8",
@@ -85,6 +99,20 @@
       "nota": "Precio del cartel por confirmar."
     },
     {
+      "banda": "Chelsea",
+      "bar": "Refugio Tamarindo",
+      "fecha": "2026-12-31",
+      "hora": "19:00",
+      "cover": "",
+      "flyer": "flyers/chelsea-2026-12-31.jpg",
+      "direccion_display": "Refugio, Tamarindo, Guanacaste",
+      "region": "Guanacaste",
+      "provincia": "Guanacaste",
+      "categoria": "Pop",
+      "fuente": "https://refugio-cr.com/eventos",
+      "nota": "Precio por confirmar."
+    },
+    {
       "banda": "Stefany Rivera + Héctor Grande",
       "bar": "Campo Ferial de Zapote",
       "fecha": "2026-12-31",
@@ -97,6 +125,34 @@
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
       "nota": "Fiestas de Zapote. Precio por confirmar."
+    },
+    {
+      "banda": "Fresas Music",
+      "bar": "Salón de Hojancha",
+      "fecha": "2026-12-31",
+      "hora": "22:00",
+      "cover": "",
+      "flyer": "flyers/fresas-music-2026-12-31.webp",
+      "direccion_display": "Salón de Hojancha, Guanacaste",
+      "region": "Guanacaste",
+      "provincia": "Guanacaste",
+      "categoria": "Salsa y Tropical",
+      "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
+      "nota": "Baile fin de año."
+    },
+    {
+      "banda": "Cimarrona Los Cachorros de Hojancha",
+      "bar": "Hojancha",
+      "fecha": "2027-01-01",
+      "hora": "05:00",
+      "cover": "",
+      "flyer": "flyers/cimarrona-los-cachorros-de-hojancha-2027-01-01.webp",
+      "direccion_display": "Hojancha, Guanacaste",
+      "region": "Guanacaste",
+      "provincia": "Guanacaste",
+      "categoria": "Regional y Ranchera",
+      "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
+      "nota": "Diana de inicio de año."
     },
     {
       "banda": "Johnny Man",
@@ -618,6 +674,20 @@
       "nota": "Celebrando mi cumpleaños. Fecha, hora y lugar verificados en GAM Cultural; precio por confirmar.",
       "provincia": "Cartago",
       "region": "Cartago"
+    },
+    {
+      "banda": "Erick Sánchez y su Orquesta",
+      "bar": "León Cortés",
+      "fecha": "2027-01-23",
+      "hora": "21:00",
+      "cover": "",
+      "flyer": "flyers/erick-sanchez-y-su-orquesta-2027-01-23.jpg",
+      "direccion_display": "León Cortés, San José",
+      "region": "San José",
+      "provincia": "San José",
+      "categoria": "Salsa y Tropical",
+      "fuente": "https://www.facebook.com/fiestassanpablo/posts/pfbid0DECQAqABZ14PBDtT75iLpjNGsKmv6ni9tec8HR8Qx7AcJ6oZ1aPNebDmzRP8uQ8Bl",
+      "nota": "Noche bailable. Precio por confirmar."
     },
     {
       "banda": "Buena Calle — Barra Imperial",
