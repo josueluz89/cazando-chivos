@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:21:31-06:00",
+  "actualizado": "2026-12-27T16:26:39-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -45,7 +45,9 @@
       "provincia": "Heredia",
       "fuente": "https://www.facebook.com/groups/711473409563541/permalink/2107238003320401/",
       "nota": "Banda juvenil de rock; precio por confirmar (flyer en el post)",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo La Nueva Nota",
@@ -60,7 +62,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/groups/1106468634055132/permalink/1863930538308934/",
       "nota": "Gran Baile de fin de Año; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
@@ -75,7 +79,9 @@
       "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
       "entradas": "Reservas WhatsApp 6316 3139",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Los Ajenos + DJ Luyah",
@@ -90,7 +96,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://entrecantones.com/index.php/2026/12/14/concierto-en-playa-samara-bajara-el-telon-del-ano-2026/",
       "nota": "Coral Fest/cierre de año; DJ desde 13:00, Los Ajenos 16:00; lugar exacto y precio por confirmar; Salsa y Tropical también (a confirmar)",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "DJ Párraga",
@@ -105,7 +113,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Los Alpes Sonideros",
@@ -120,7 +130,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/groups/427110962255211/permalink/1732299471736347/",
       "nota": "",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Mortal Kumbia Trío",
@@ -135,7 +147,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
       "nota": "gira tropical; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -150,7 +164,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Pablo Prado",
@@ -165,7 +181,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/pablociroprado/posts/pfbid0296P5hCKbMa6LzUKh7txdQ4wUEqgp8bzCV2Q4tECpPfzQ7TXP1xhkj2QfJ25XALQl",
       "nota": "Especial argentino; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Ed Quesada",
@@ -180,7 +198,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/groups/564953533548940/permalink/30079575601660009/",
       "nota": "categoría y precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Jorge Jiménez",
@@ -195,7 +215,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/groups/1960824824377073/permalink/2712367182556163/",
       "nota": "Show de Jorge Jiménez; precio por confirmar; grafía Jirara/Tirara por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo Musical Frontera CR",
@@ -210,7 +232,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/reel/2184935938795441/",
       "nota": "Video del día; hora/precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Sean Paul, Blaiz Fayah, Toledo-DJP & Pure Vibez Band, Gimario, Bombocat, Keiz, Edo DJ, Ash, DJ Luyah, DJ Kalu",
@@ -225,7 +249,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://crhoy.com/entretenimiento/sean-paul-regresa-para-encabezar-cierre-de-ano-en-cocoland-2026/",
       "nota": "COCOLAND 2026, 15:00-02:00, +18; Reguetón y Urbano también",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -240,7 +266,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Bryan Sanchez",
@@ -254,7 +282,9 @@
       "provincia": "Guanacaste",
       "categoria": "Pop",
       "fuente": "https://refugio-cr.com/eventos",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Freddy Rodríguez y Uranio",
@@ -269,7 +299,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/groups/427110962255211/permalink/1732299471736347/",
       "nota": "Precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo Kalúa + Calle 8",
@@ -283,7 +315,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Fiestas de Zapote. Precio por confirmar. Búsqueda Mike 2026-12-27."
+      "nota": "Fiestas de Zapote. Precio por confirmar. Búsqueda Mike 2026-12-27.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Mortal Kumbia Trío",
@@ -298,7 +332,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
       "nota": "gira tropical; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo Marfil",
@@ -313,7 +349,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/JakamoMusic/posts/pfbid02pcway9jKmFQe297pG4s4kPXNrfUjJATe7Taz21KEiM1iKHYjotSeWgpABXrszDerl",
       "nota": "Evento en hotel, no local de catálogo; póster con grafía MAYFIL, confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Selecta Tali & DJ Chimi",
@@ -328,7 +366,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://nosaracalendar.com/event/noche-de-reggae-bluezone/",
       "nota": "Noche de Reggae 21:00-23:30; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -343,7 +383,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "D'Classics — The Last Dance 2026, Edición 80s",
@@ -358,7 +400,9 @@
       "categoria": "Baladas y Romántica",
       "fuente": "https://www.gamcultural.com/cr/events/1899735/the-last-dance-2026-edicion-80s-con-d-classics",
       "nota": "Música en vivo 80s.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "La Máquina del Rock",
@@ -373,7 +417,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/miguel.la.maquina.del.rock/posts/pfbid02LqL86ZJf1eBZVQ5vP7ZWw73BxxD2rPTwoS7dtENa5r2xDQ3xXJbDUjpRfVYykfnLl",
       "nota": "Evento rock de despedida; hora/precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Bot1ja + JP",
@@ -388,7 +434,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Kavvo + Gonín + El Klam",
@@ -402,7 +450,9 @@
       "provincia": "Alajuela",
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.facebook.com/reel/2258248458427870/",
-      "nota": "Precio del cartel por confirmar."
+      "nota": "Precio del cartel por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -417,7 +467,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Chelsea",
@@ -431,7 +483,9 @@
       "provincia": "Guanacaste",
       "categoria": "Pop",
       "fuente": "https://refugio-cr.com/eventos",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo RQT + DJ Chris",
@@ -446,7 +500,9 @@
       "provincia": "Heredia",
       "fuente": "https://event.marriott.com/sjocr-costa-rica-marriott-hotel-hacienda-belen/events/heredia/disco-glam-fiesta-de-ao-nuevo--hospedaje-31-de-diciembre",
       "nota": "Disco Glam Fiesta de Año Nuevo 19:00–03:00; evento en hotel, no local de catálogo",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Martinson",
@@ -461,7 +517,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.opentable.com.mx/r/gusto-beach-club-samara?corrid=47b5a878-d2fe-4e5e-ad9c-46700b401c6c&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
       "nota": "Black & White NYE desde 19:00; bebidas no incluidas según fuente; categoría a confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Tropicalísimo + Orquesta Son Mayor + Rich de Costa",
@@ -476,7 +534,9 @@
       "provincia": "San José",
       "fuente": "https://www.ihg.com/crowneplaza/hotels/es/es/san-jose/sjocp/hoteldetail",
       "nota": "Fiesta de Fin de Año, cena de gala; evento en hotel, no local de catálogo; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Lucho Aguilar y Alejandra Durán + DJ Shallow",
@@ -491,7 +551,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://beachhomecostarica.com/es/2026/12/17/christmas-2026-and-new-years-eve-in-jaco-costa-rica-where-to-eat-dance-and-celebrate/",
       "nota": "Jungle Bloom 20:00-01:00; evento en hotel/resort: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Mortal Kumbia Trío",
@@ -506,7 +568,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
       "nota": "gira tropical; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Stefany Rivera + Héctor Grande",
@@ -520,7 +584,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Fiestas de Zapote. Precio por confirmar."
+      "nota": "Fiestas de Zapote. Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Deeikel, Dario, Jeremyz y Jona",
@@ -535,7 +601,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "La última del año; local ya en biblioteca, no contado como nuevo; categoría/precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Gustavo Salazar",
@@ -550,7 +618,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/GustavoSalazar1977/posts/pfbid09XjzHTcRvXghyFZF4wvjJsb3EFMT2Y9p1dE3bvP1t2pBKM7LAmsDBjUFa3m6Ep3rl",
       "nota": "Especial bailable fin de año; restaurante de hotel, evento sí, local NO va al catálogo",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Pelo E' Gato + DJ invitado",
@@ -565,7 +635,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "fin de año; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Fresas Music",
@@ -579,7 +651,9 @@
       "provincia": "Guanacaste",
       "categoria": "Salsa y Tropical",
       "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
-      "nota": "Baile fin de año."
+      "nota": "Baile fin de año.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Cimarrona Los Cachorros de Hojancha",
@@ -593,7 +667,9 @@
       "provincia": "Guanacaste",
       "categoria": "Regional y Ranchera",
       "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
-      "nota": "Diana de inicio de año."
+      "nota": "Diana de inicio de año.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Pablo Sandí",
@@ -608,7 +684,9 @@
       "provincia": "Heredia",
       "fuente": "https://www.instagram.com/reel/Dggu3HKhrYM/",
       "nota": "Saxofón; programa diciembre-enero; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grupo 5 Son + Pimienta Negra",
@@ -623,7 +701,9 @@
       "provincia": "Alajuela",
       "fuente": "https://www.facebook.com/groups/762791963864454/permalink/4318583381618610/",
       "nota": "Precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "John O'Neal",
@@ -638,7 +718,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://monteverdeticket.com/es/eventos",
       "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Mortal Kumbia Trío",
@@ -653,7 +735,9 @@
       "provincia": "Puntarenas",
       "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
       "nota": "gira tropical; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Fusión Latina",
@@ -668,7 +752,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/FUSIONLAT/posts/pfbid02R4BPnB4UFkxEEzeKtDGQdhCSgkw5wFnNB4QhnuUrYEnu7rsXigCNBVNeu2k1bCcLl",
       "nota": "noche bailable año nuevo; local ya mencionado antes, no contado como local nuevo",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "DJ Ivan CR",
@@ -683,7 +769,9 @@
       "provincia": "Cartago",
       "fuente": "https://www.facebook.com/groups/4205038949785824/permalink/4667562403533474/",
       "nota": "Gran Baile de Año Nuevo 2027 (Kali Eventos); también Salsa y Tropical según ficha.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Johnny Man",
@@ -697,7 +785,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Fiestas de Zapote. Precio por confirmar."
+      "nota": "Fiestas de Zapote. Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Temperatura Discomovil / DJ Jairo",
@@ -712,7 +802,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/groups/1777253572427454/permalink/3812629305556527/",
       "nota": "baile de Año Nuevo; Salsa y Tropical también por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Dúo Chévere",
@@ -727,7 +819,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/groups/899694580999705/permalink/2024994788469673/",
       "nota": "Diego Galeano + Crow Gimôn, noche de complacencias; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "ZonAzul",
@@ -742,7 +836,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/ProduccionesSinLimiteCostaRica/posts/pfbid02qLLKMfhD8o4skSi61RkVnTStttr5PGNBjULVeLKyKyKh8bxucDroA9n6RmfrJ33Tl",
       "nota": "primer bailongo del año",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "DJ Cedeño",
@@ -757,7 +853,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Rina Vega + Gregory Cabrera",
@@ -771,7 +869,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Fiestas de Zapote. Precio por confirmar."
+      "nota": "Fiestas de Zapote. Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Bejuco del Amor — baile",
@@ -785,7 +885,9 @@
       "provincia": "Guanacaste",
       "categoria": "Salsa y Tropical",
       "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
-      "nota": "Festejos Hojancha. Hora/precio por confirmar."
+      "nota": "Festejos Hojancha. Hora/precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Payasos Pata E' Buey, Cimarrona Los Independientes, Alma Jicaraleña, Las Guacaleñas, Alegría de Nuestro Pueblo y Atzel Ledezma",
@@ -800,7 +902,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dhajo8gCpIm/",
       "nota": "Semana Cultural Santa Cruz 2027-01-04 a 2027-01-11; nombres nuevos del cartel, día exacto por grupo y precio por confirmar. Fecha = inicio del rango, no día confirmado de cada grupo.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "The Fabulous Equinox Orchestra",
@@ -815,7 +919,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.facebook.com/adig2016/posts/pfbid03Ujux5tn9GAX71nw4KfK2SRJq88dN4P15yMdKMLfZTj9Z6FRc33EuvqPLe1hK5wJl",
       "nota": "Orquesta/big band de EE. UU.; invitan BTK Costa Rica y ADI Guayabo, rol de Municipalidad de Bagaces por confirmar; palomitas/inflables para niños.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Dirty Jack",
@@ -829,7 +935,9 @@
       "nota": "12vo aniversario. Género confirmado 2026-12-25: rock-grunge (GAM Cultural, evento anterior de la banda) y rock en inglés/español (Rock & Grill 2025). Banda nueva para sources.json/personas al publicar.",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Chelsea & Jacob",
@@ -844,7 +952,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Daniel Ugalde",
@@ -859,7 +969,9 @@
       "provincia": "Alajuela",
       "fuente": "https://restaurantekenko.com/es/experiencias/",
       "nota": "Stand-up; precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "The Blues Dilemma",
@@ -874,7 +986,9 @@
       "categoria": "Jazz y Blues",
       "fuente": "https://www.gamcultural.com/cr/events/1904194",
       "nota": "",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Daniel Ugalde",
@@ -889,7 +1003,9 @@
       "provincia": "Alajuela",
       "fuente": "https://restaurantekenko.com/es/experiencias/",
       "nota": "Stand-up; precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "The Heist + Zaguate + The Followers",
@@ -903,7 +1019,9 @@
       "nota": "Chivo de rock alternativo en vivo. Puertas 19:00, cupo limitado, mayores de edad. Entradas en Starticket (https://starticket.cr/e/chivo-the-heist-zaguate-the-followers/10814).",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Ariacne Trujillo & Panagiotis Andreou",
@@ -918,7 +1036,9 @@
       "imagen": "categorias/jazz-y-blues.svg",
       "nota": "Fecha y hora verificadas en agenda GAM Cultural; precio por confirmar.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Joseph Capriati",
@@ -933,7 +1053,9 @@
       "categoria": "Electrónica",
       "fuente": "https://starticket.cr/e/10821/terms-and-conditions",
       "nota": "3AM presenta.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Liberación Punk + Gorilla Fun",
@@ -947,7 +1069,9 @@
       "fuente": "https://www.bandsintown.com/es/c/san-pedro-costa-rica/all-dates/genre/all-genres?free=true",
       "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco). Gorilla Fun se suma esa noche según su póster oficial (28-nov).",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Olsen del Toro",
@@ -962,7 +1086,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar; Noche Latina",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Aydená — España, Alma y Rumba",
@@ -977,7 +1103,9 @@
       "categoria": "Pop",
       "fuente": "https://www.gamcultural.com/cr/events/1901382/espana-alma-y-rumba",
       "nota": "Pop con rumba flamenca y ritmos latinos; invitado El Gatillazo.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Stefany Herrera",
@@ -991,7 +1119,9 @@
       "provincia": "San José",
       "categoria": "Regional y Ranchera",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "AWA Trío",
@@ -1006,7 +1136,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Nablo",
@@ -1021,7 +1153,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Banda Caballos Bailadores",
@@ -1035,7 +1169,9 @@
       "provincia": "Alajuela",
       "categoria": "Regional y Ranchera",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Cocofunka",
@@ -1050,7 +1186,9 @@
       "categoria": "Reggae",
       "fuente": "https://www.gamcultural.com/cr/events/1888111",
       "nota": "Varias localidades agotadas en Starticket; quedaban VIP 2do piso.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Blaze Bayley (Iron Maiden Anniversary)",
@@ -1064,7 +1202,9 @@
       "hora": "Por confirmar",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Son de Tikizia: Los Papás de la Salsa",
@@ -1079,7 +1219,9 @@
       "categoria": "Salsa y Tropical",
       "fuente": "https://www.gamcultural.com/cr/events/1900324",
       "nota": "",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Kevin Barboza + Deeikel — Barra Imperial",
@@ -1093,7 +1235,9 @@
       "provincia": "Alajuela",
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Santos Rock 2027",
@@ -1108,7 +1252,9 @@
       "imagen": "categorias/rock-y-metal.svg",
       "nota": "Undécima edición, 15 propuestas costarricenses, 13:00 a medianoche. Entradas en latiqueteracr.com. Tercera tanda Mike 2026-12-27.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Gerardo y Los Hicsos",
@@ -1123,7 +1269,9 @@
       "categoria": "Salsa y Tropical",
       "fuente": "https://www.gamcultural.com/cr/events/1899736",
       "nota": "",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Koddy G",
@@ -1138,7 +1286,9 @@
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.gamcultural.com/cr/events/1899724/koddy-g-en-costa-rica-18",
       "nota": "+18.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Comando Tiburón + Aldo Ranks — Barra Imperial",
@@ -1153,7 +1303,9 @@
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
       "nota": "Gratis, +18, por orden de llegada. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Kavvo + Bombocat — Barra Imperial",
@@ -1167,7 +1319,9 @@
       "provincia": "Alajuela",
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
@@ -1182,7 +1336,9 @@
       "region": "San José",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "imagen": "categorias/rock-y-metal.svg"
+      "imagen": "categorias/rock-y-metal.svg",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Stefany Herrera",
@@ -1196,7 +1352,9 @@
       "provincia": "Puntarenas",
       "categoria": "Regional y Ranchera",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Jeff Del Castillo",
@@ -1211,7 +1369,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Fyah Red — Barra Imperial",
@@ -1225,7 +1385,9 @@
       "provincia": "Alajuela",
       "categoria": "Reggae",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-      "nota": "Dancehall. Hora por confirmar."
+      "nota": "Dancehall. Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Diego Urcola — Latido Sessions #2",
@@ -1240,7 +1402,9 @@
       "categoria": "Jazz y Blues",
       "fuente": "https://www.gamcultural.com/cr/events/1902035",
       "nota": "",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Avatar",
@@ -1255,7 +1419,9 @@
       "nota": "Confirmado por Bandsintown: Avatar (metal, Suecia) en Pepper's Club.",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
@@ -1269,7 +1435,9 @@
       "fuente": "https://www.gamcultural.com/cr/events/1897700/soda-stereo-20-anos-de-gira-me-veras-volver",
       "nota": "Reservaciones WA 8404-2923",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Kevin Dúo",
@@ -1284,7 +1452,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Urubamba — Fiestas Patronales León Cortés",
@@ -1298,7 +1468,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Las Tortugas — Rock Clásico",
@@ -1312,7 +1484,9 @@
       "nota": "Rock clásico en vivo; GAM Cultural 2026-12-27, entradas en tiquetebox.app. Banda y bar ya guardados.",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "María Daniela y su Sonido Lasser",
@@ -1327,7 +1501,9 @@
       "imagen": "categorias/pop.svg",
       "nota": "Electropop, mayores de edad, entradas en Eventik. Verificado en La Nación.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Karina Severino y Plancha y Más — Barra Imperial",
@@ -1341,7 +1517,9 @@
       "provincia": "Alajuela",
       "categoria": "Baladas y Romántica",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Dreamsea Sonica 2027",
@@ -1356,7 +1534,9 @@
       "imagen": "categorias/electronica.svg",
       "nota": "Día 1 de 2 (22 y 23 de enero). Roger Sanchez, Neliah Kandisha, Camilo Franco y más. Verificado en Starticket.",
       "provincia": "Guanacaste",
-      "region": "Guanacaste"
+      "region": "Guanacaste",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Evergreen Terrace",
@@ -1370,7 +1550,9 @@
       "nota": "Metalcore de Jacksonville, Florida; regresa a CR después de casi 22 años. Confirmado en Starticket (Fase 1 ₡17.050 agotada, Fase 2 ₡19.850), GAM agenda Amon Solar y Concert Archives. Entra en ventana de 60 días hoy 2026-11-23 (FIN 2027-01-22).",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Son Stylos — Fiestas Patronales León Cortés",
@@ -1384,7 +1566,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Dreamsea Sonica 2027",
@@ -1399,7 +1583,9 @@
       "imagen": "categorias/electronica.svg",
       "nota": "Día 2 de 2 (22 y 23 de enero). Verificado en Starticket.",
       "provincia": "Guanacaste",
-      "region": "Guanacaste"
+      "region": "Guanacaste",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Jecsinior Jara & Hermanos Vallejo",
@@ -1414,7 +1600,9 @@
       "imagen": "categorias/regional-y-ranchera.svg",
       "nota": "Celebrando mi cumpleaños. Fecha, hora y lugar verificados en GAM Cultural; precio por confirmar.",
       "provincia": "Cartago",
-      "region": "Cartago"
+      "region": "Cartago",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Erick Sánchez y su Orquesta",
@@ -1428,7 +1616,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://www.facebook.com/fiestassanpablo/posts/pfbid0DECQAqABZ14PBDtT75iLpjNGsKmv6ni9tec8HR8Qx7AcJ6oZ1aPNebDmzRP8uQ8Bl",
-      "nota": "Noche bailable. Precio por confirmar."
+      "nota": "Noche bailable. Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Buena Calle — Barra Imperial",
@@ -1442,7 +1632,9 @@
       "provincia": "Alajuela",
       "categoria": "Pop",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Grecia Extreme Noise",
@@ -1457,7 +1649,9 @@
       "categoria": "Rock y Metal",
       "fuente": "",
       "nota": "Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Sech + Guaynaa — Barra Imperial",
@@ -1472,7 +1666,9 @@
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
       "nota": "Gratis, +18, por orden de llegada. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Los Cafres",
@@ -1487,7 +1683,9 @@
       "categoria": "Reggae",
       "fuente": "https://elsoldeoccidente.com/cantonales/palmares/los-cafres-ofreceran-concierto-gratuito-en-las-fiestas-de-palmares-2027/",
       "nota": "Actividad desde 14:00; hora de salida de la banda por definir.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Overlord",
@@ -1500,7 +1698,9 @@
       "hora": "16:00",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "DJ Bot1ja",
@@ -1515,7 +1715,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Último Asalto",
@@ -1529,7 +1731,9 @@
       "nota": "Oi!/street punk (Barcelona, 25+ años); abren The Agrios, Golpe de Estado y Disturbio Kallejero (flyer confirmado 14-dic); entradas en Starticket",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Hermanos Flores — Fiestas Patronales León Cortés",
@@ -1543,7 +1747,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Apocalyptica",
@@ -1557,7 +1763,9 @@
       "fuente": "https://www.bandsintown.com/es/a/2210-apocalyptica",
       "nota": "Apocalyptica Plays Metallica Vol. 2 + hits; gira LatAm; entradas eleven.to / insomnio.",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Gimario — Barra Imperial",
@@ -1571,7 +1779,9 @@
       "provincia": "Alajuela",
       "categoria": "Reguetón y Urbano",
       "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-      "nota": "Hora por confirmar."
+      "nota": "Hora por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Corazón Plata — Fiestas Patronales León Cortés",
@@ -1585,7 +1795,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Hellripper",
@@ -1599,7 +1811,9 @@
       "nota": "Black/speed metal (Escocia), gira Latinoamérica 2027; GAM Cultural indica 20:00 — hora por confirmar; cover por confirmar",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Los Alegrísimos — Fiestas Patronales León Cortés",
@@ -1613,7 +1827,9 @@
       "provincia": "San José",
       "categoria": "Salsa y Tropical",
       "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Precio por confirmar."
+      "nota": "Precio por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "DeepSoul",
@@ -1628,7 +1844,9 @@
       "categoria": "Jazz y Blues",
       "fuente": "https://www.gamcultural.com/cr/events/1883057/deepsoul",
       "nota": "Soul/R&B en vivo; categoría Jazz y Blues por cercanía.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Fatiniza",
@@ -1643,7 +1861,9 @@
       "provincia": "Guanacaste",
       "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
       "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Gorilla Fun (showcase acústico)",
@@ -1657,7 +1877,9 @@
       "nota": "Showcase acústico en vivo, según el póster oficial de la banda.",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "MTV Unplugged: Una noche para revivir los 90's",
@@ -1672,7 +1894,9 @@
       "nota": "Tributo en vivo a los 90: Nirvana, Alice in Chains, Pearl Jam, The Cranberries, Alanis Morissette, Stone Temple Pilots. Músicos: Jimena Bermúdez, Luis Bermúdez, Javier Chaves, Beto Durán, José Pérez, Juan Manuel Rodríguez Orozco y Ari Lotringer. Produce Bermúdez Entertainment.",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Simón Avilés",
@@ -1686,7 +1910,9 @@
       "provincia": "San José",
       "categoria": "Pop",
       "fuente": "https://www.instagram.com/p/Dha3YZUEdxH/",
-      "nota": "Puertas 19:00. Género por confirmar."
+      "nota": "Puertas 19:00. Género por confirmar.",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Ale Fernández",
@@ -1701,7 +1927,9 @@
       "provincia": "Heredia",
       "fuente": "https://siguememagazine.com/nota/level-up-2027-heredia-dejar-la-pasividad",
       "nota": "Level Up 2027; hora y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Plancha Live",
@@ -1716,7 +1944,9 @@
       "categoria": "Baladas y Romántica",
       "fuente": "https://www.gamcultural.com/cr/events/1901486",
       "nota": "",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Abomination Fest",
@@ -1731,7 +1961,9 @@
       "imagen": "categorias/rock-y-metal.svg",
       "nota": "Confirmado por Mike, tercera tanda 2026-12-27; hora y precio por confirmar.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Ale Fernández",
@@ -1746,7 +1978,9 @@
       "provincia": "Heredia",
       "fuente": "https://siguememagazine.com/nota/level-up-2027-heredia-dejar-la-pasividad",
       "nota": "Level Up 2027; hora y precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Concierto de Verano: Los Ajenos + Mariana + Armando + DJ Luyah",
@@ -1761,7 +1995,9 @@
       "categoria": "Salsa y Tropical",
       "fuente": "",
       "nota": "Pop/tropical. Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Rumba Jam + Jimmy Bosch",
@@ -1776,7 +2012,9 @@
       "categoria": "Salsa y Tropical",
       "fuente": "",
       "nota": "Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Shakira",
@@ -1791,7 +2029,9 @@
       "categoria": "Pop",
       "fuente": "https://www.gamcultural.com/cr/events/1904632",
       "nota": "Hora por confirmar (Publitickets 19:00, permiso 20:00).",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Weedny Wax",
@@ -1806,7 +2046,9 @@
       "provincia": "Alajuela",
       "fuente": "https://restaurantekenko.com/es/experiencias/",
       "nota": "Comedia y música en vivo; precio por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Joshua Aaron & Yaron Cherniak",
@@ -1821,7 +2063,9 @@
       "provincia": "San José",
       "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid02gph42Z6siZPMFLdMdkah6ysvRPPqu5evAidpyqVGicCMJ2WHFvPaqERvLwidVZDMl&id=61597089304464",
       "nota": "Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Shakira",
@@ -1836,7 +2080,9 @@
       "categoria": "Pop",
       "fuente": "https://www.gamcultural.com/cr/events/1904632",
       "nota": "Fecha agotada según prensa. Hora por confirmar.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Lebanon Hanover + SOFT VEIN",
@@ -1851,7 +2097,9 @@
       "region": "San José",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "imagen": "categorias/rock-y-metal.svg"
+      "imagen": "categorias/rock-y-metal.svg",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "REFORMA PROTESTANTE — Punk Rock",
@@ -1865,7 +2113,9 @@
       "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
       "region": "San José",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Ha*Ash",
@@ -1880,7 +2130,9 @@
       "categoria": "Pop",
       "fuente": "https://events.lat/blog/conciertos-costa-rica-2027-calendario-mes-a-mes",
       "nota": "Entradas en eticket.cr.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "ECHOES THROUGH TIME — Homenaje a Pink Floyd",
@@ -1894,7 +2146,9 @@
       "fuente": "https://www.gamcultural.com/cr/events/1903766/show-inmersivo-homenaje-a-pink-floyd-echoes-through-time",
       "nota": "Show inmersivo homenaje a Pink Floyd; verificado en GAM Cultural por Mike 2026-12-27.",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Ska Day Festival 2027",
@@ -1909,7 +2163,9 @@
       "imagen": "categorias/reggae.svg",
       "nota": "4ta edición de Ska Day Festival. Verificado en GAM Cultural.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
@@ -1924,7 +2180,9 @@
       "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log).",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "imagen": "categorias/rock-y-metal.svg"
+      "imagen": "categorias/rock-y-metal.svg",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "BRAGOLIN + CARRELLEE",
@@ -1939,7 +2197,9 @@
       "fuente": "https://www.gamcultural.com/cr/events/1878390/bragolin-carrellee",
       "nota": "Darkwave/post-punk. GAM Cultural: preventa ₡12.000 (texto hasta 30 de septiembre, verificar precio actual), 20:00; Bandsintown 19:00, hora por confirmar. Sin póster oficial; imagen de categoría.",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "elrow — Hallucinarium",
@@ -1954,7 +2214,9 @@
       "categoria": "Electrónica",
       "fuente": "https://events.lat/blog/conciertos-costa-rica-2027-calendario-mes-a-mes",
       "nota": "18:00 a 6:00, +18. Entradas en Publitickets.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Carlos Vives y Juanes",
@@ -1969,7 +2231,9 @@
       "categoria": "Pop",
       "fuente": "https://observador.cr/carlos-vives-y-juanes-juntos-en-costa-rica-ambos-cantaran-en-febrero-del-2027-con-entradas-desde-36-000/",
       "nota": "Hora por confirmar. Entradas en eticket.cr, +18.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Rosana",
@@ -1984,7 +2248,9 @@
       "categoria": "Baladas y Romántica",
       "fuente": "https://observador.cr/rosana-regresa-a-costa-rica-para-celebrar-30-anos-de-lunas-rotas-vea-precios-de-las-entradas/",
       "nota": "Entradas en eticket.cr.",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Lo mejor de Toto & Journey",
@@ -1999,7 +2265,9 @@
       "fuente": "https://www.gamcultural.com/cr/events/1900676/lo-mejor-de-toto-journey",
       "nota": "Verificado en GAM Cultural por Mike 2026-12-27; sin póster oficial.",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Anastasia El Musical",
@@ -2014,7 +2282,9 @@
       "provincia": "San José",
       "fuente": "https://www.instagram.com/p/DhbYBYPjBla/",
       "nota": "Precio por confirmar; conflicto de inicio entre pósters (19 vs 20 feb), verificar. Venta miboleteria.org según póster.",
-      "entradas": "miboleteria.org (según póster, verificar)"
+      "entradas": "miboleteria.org (según póster, verificar)",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Alika + Ojo de Buey",
@@ -2029,7 +2299,9 @@
       "imagen": "categorias/reggae.svg",
       "nota": "ALIKA por primera vez en Costa Rica 2027-02-19 20:00 según GAM Cultural, con Ojo de Buey según Mike; precio por confirmar.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Anastasia El Musical",
@@ -2044,7 +2316,9 @@
       "provincia": "San José",
       "fuente": "https://www.instagram.com/p/DhbYBYPjBla/",
       "nota": "Precio por confirmar. Venta miboleteria.org según póster.",
-      "entradas": "miboleteria.org (según póster, verificar)"
+      "entradas": "miboleteria.org (según póster, verificar)",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
@@ -2058,7 +2332,9 @@
       "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
       "nota": "10 aniversario de Carters; clásicos del rock en vivo (Beatles, Guns N' Roses, AC/DC, Queen, Led Zeppelin y más). Entró en ventana el 2026-12-22.",
       "categoria": "Rock y Metal",
-      "provincia": "San José"
+      "provincia": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Anastasia El Musical",
@@ -2073,7 +2349,9 @@
       "provincia": "San José",
       "fuente": "https://www.instagram.com/p/DhbYBYPjBla/",
       "nota": "Precio por confirmar; funciones 27/28 feb fuera de ventana. Venta miboleteria.org según póster.",
-      "entradas": "miboleteria.org (según póster, verificar)"
+      "entradas": "miboleteria.org (según póster, verificar)",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Boy With Apple + Tomates En Verano",
@@ -2088,7 +2366,9 @@
       "imagen": "categorias/pop.svg",
       "nota": "Dream pop/shoegaze, gira latinoamericana; hora según GAM Cultural, precio por confirmar.",
       "provincia": "San José",
-      "region": "San José"
+      "region": "San José",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     },
     {
       "banda": "Weedny Wax",
@@ -2103,7 +2383,9 @@
       "provincia": "Alajuela",
       "fuente": "https://restaurantekenko.com/es/kenko-ciudad-quesada/",
       "nota": "Comedia y música en vivo; precio por confirmar",
-      "entradas": ""
+      "entradas": "",
+      "logo_banda": "",
+      "logo_banda_fuente": ""
     }
   ],
   "locales": [
@@ -2120,7 +2402,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Alcatraz",
@@ -2132,7 +2416,9 @@
       "telefono": "83503333",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Chamuco",
@@ -2144,7 +2430,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Legendario",
@@ -2157,7 +2445,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa Jimmy",
@@ -2169,7 +2459,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Muro ArtPub & Comedy Club",
@@ -2181,7 +2473,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Pepper's Club",
@@ -2196,7 +2490,9 @@
       "telefono": "63299999",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Yellow Submarine Bar",
@@ -2208,7 +2504,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mercadito La California",
@@ -2222,7 +2520,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "MundoLoco El Chante",
@@ -2237,7 +2537,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Jazz Café",
@@ -2250,7 +2552,9 @@
       "telefono": "22538933",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mangisfera",
@@ -2262,7 +2566,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro Imperial (Parque Viva)",
@@ -2275,7 +2581,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Reflexiones",
@@ -2296,7 +2604,9 @@
       "telefono": "88141791",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo Verde",
@@ -2308,7 +2618,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Al Son del Fuego",
@@ -2320,7 +2632,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Retro",
@@ -2330,7 +2644,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa Azul",
@@ -2340,7 +2656,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Por confirmar",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cheers Cantina",
@@ -2350,7 +2668,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mini Taberna",
@@ -2360,7 +2680,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Por confirmar",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Auditorio Vida Abundante",
@@ -2370,7 +2692,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Music Factory",
@@ -2380,7 +2704,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Centro de Eventos Pedregal",
@@ -2390,7 +2716,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Oasis",
@@ -2400,7 +2728,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Butts Bar",
@@ -2410,7 +2740,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Por confirmar",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casey's Bar & Restaurante",
@@ -2420,7 +2752,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Art Fest Urbano",
@@ -2430,7 +2764,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Stein Room",
@@ -2440,7 +2776,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Fulcro Gastro Bar",
@@ -2450,7 +2788,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Estadio Nacional",
@@ -2460,7 +2800,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo Ferial Hogar de Ancianos",
@@ -2470,7 +2812,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "London Room",
@@ -2480,7 +2824,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Sótano",
@@ -2490,7 +2836,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Central Pub London Room",
@@ -2500,7 +2848,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "CIC ANDE (Anfiteatro)",
@@ -2510,7 +2860,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Xcape Bar La Calle",
@@ -2520,7 +2872,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Palacio de los Deportes",
@@ -2530,7 +2884,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Fonda Mi Viejo",
@@ -2540,7 +2896,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro Espressivo",
@@ -2550,7 +2908,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Club de Bello",
@@ -2560,7 +2920,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Stereo Caníbal",
@@ -2570,7 +2932,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Antologías",
@@ -2580,7 +2944,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Montaña Viva",
@@ -2590,7 +2956,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Corsa",
@@ -2600,7 +2968,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Esquina Rock Bar",
@@ -2610,7 +2980,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mundoloco El Chante",
@@ -2620,7 +2992,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Retro Videos Clasicos Chepe 50's, 60's, 70's Y 80's",
@@ -2630,7 +3004,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cartago Ruins",
@@ -2640,7 +3016,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Starview",
@@ -2650,7 +3028,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Pepper Club",
@@ -2660,7 +3040,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Clande Arte Rock",
@@ -2670,7 +3052,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro Eugene O'Neill",
@@ -2680,7 +3064,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Club Oasis",
@@ -2690,7 +3076,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro de Cartago",
@@ -2702,7 +3090,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Plaza Mayor de Cartago",
@@ -2716,7 +3106,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Fever Sport Bar",
@@ -2726,7 +3118,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Pisos Rústicos San Antonio",
@@ -2736,7 +3130,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante LA SODA del Guarco",
@@ -2746,7 +3142,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "15NA Pub",
@@ -2756,7 +3154,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Linea Restaurant and Bar",
@@ -2766,7 +3166,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Por confirmar",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Amón Solar",
@@ -2776,7 +3178,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Las Arcadas",
@@ -2786,7 +3190,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Muro",
@@ -2796,7 +3202,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Klandestino",
@@ -2806,7 +3214,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Kiosko del Parque, Tejar",
@@ -2818,7 +3228,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Laika Rock Bar y Café",
@@ -2828,7 +3240,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Parque Central de Grecia",
@@ -2838,7 +3252,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Jazz Café Escazú",
@@ -2848,7 +3264,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Hooligan's City Mall",
@@ -2858,7 +3276,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Trova y Más",
@@ -2868,7 +3288,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Relatos",
@@ -2878,7 +3300,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cervecería Eremita",
@@ -2893,7 +3317,9 @@
       ],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Trapiche Familia Brenes",
@@ -2910,7 +3336,9 @@
       ],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Utopía Club",
@@ -2920,7 +3348,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cosmos Restaurante",
@@ -2930,7 +3360,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Pista Classics",
@@ -2940,7 +3372,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mechas Rock Bar",
@@ -2950,7 +3384,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tempo Restaurante",
@@ -2960,7 +3396,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa Felix",
@@ -2970,7 +3408,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mini Taberna Rock",
@@ -2980,7 +3420,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Barbudos",
@@ -2990,7 +3432,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Twistin' Bones",
@@ -3000,7 +3444,9 @@
       "historial": [],
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar El Cañazo",
@@ -3010,7 +3456,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mood Lounge Club",
@@ -3020,7 +3468,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Barra Imperial, Fiestas de Palmares",
@@ -3030,7 +3480,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo Ferial de Palmares",
@@ -3040,7 +3492,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "The WareHouse",
@@ -3050,7 +3504,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Centro de Convenciones de Costa Rica",
@@ -3060,7 +3516,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "5ta Calle Mercado Gastronómico (Quinta Calle)",
@@ -3070,7 +3528,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Ninot",
@@ -3080,7 +3540,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Avalon La California",
@@ -3090,7 +3552,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Concha (complejo Mercado La California)",
@@ -3100,7 +3564,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro de la Aduana",
@@ -3110,7 +3576,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sala Garbo",
@@ -3120,7 +3588,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cine Magaly",
@@ -3130,7 +3600,9 @@
       "telefono": "",
       "categoria": "Comedia",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro Fidel Gamboa (CENAC)",
@@ -3140,7 +3612,9 @@
       "telefono": "",
       "categoria": "Jazz y Blues",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro 1887 (CENAC)",
@@ -3150,7 +3624,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro de la Danza (CENAC)",
@@ -3160,7 +3636,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro El Triciclo",
@@ -3170,7 +3648,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro Lucho Barahona",
@@ -3180,7 +3660,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Parque Metropolitano La Sabana — tarima detrás del Museo de Arte Costarricense",
@@ -3190,7 +3672,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante y Bar Danny (Bar Danny)",
@@ -3200,7 +3684,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Máscara Tica Bar & Restaurante",
@@ -3210,7 +3696,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Higuerón Ciros (Higuerón Bar)",
@@ -3220,7 +3708,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Einstein",
@@ -3230,7 +3720,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de Cedros",
@@ -3240,7 +3732,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Ara's Bar & Restaurante",
@@ -3250,7 +3744,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Rincón de Italia Trattoria",
@@ -3260,7 +3756,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Fonda Azteca (sede Momentum Pinares)",
@@ -3270,7 +3768,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Los Itabos (Bar Los Itabos)",
@@ -3280,7 +3780,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Playa by Donde Jairo (La Playa Santa Ana)",
@@ -3290,7 +3792,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Old West Restaurante & Bar",
@@ -3300,7 +3804,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante El Jardín",
@@ -3310,7 +3816,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Circo — Plaza Gastronómica",
@@ -3320,7 +3828,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cheers Lindora",
@@ -3330,7 +3840,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "FOMO by Cheers",
@@ -3340,7 +3852,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Don Moi / Uniespaña",
@@ -3350,7 +3864,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Nuevo Churris Bar (Bar Churris)",
@@ -3360,7 +3876,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro de la Villa",
@@ -3370,7 +3888,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Parque Centenario de Guadalupe",
@@ -3380,7 +3900,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Pizza Hub Pizzería + Bar (sede Tibás)",
@@ -3390,7 +3912,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Picasso Café Bar & Restaurante Coronado",
@@ -3400,7 +3924,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Villa Restaurante & Sport Bar Coronado",
@@ -3410,7 +3936,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Nuvola Restaurante",
@@ -3420,7 +3948,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mirador Rancho Samaná",
@@ -3430,7 +3960,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante El Pará",
@@ -3440,7 +3972,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Vino Mundo",
@@ -3450,7 +3984,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Los Pinos Sport Bar",
@@ -3460,7 +3996,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de San Rafael de Puriscal",
@@ -3470,7 +4008,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar & Restaurante El Sesteo",
@@ -3480,7 +4020,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Salón El Imperial",
@@ -3490,7 +4032,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Hacienda Cafetalera CoopeTarrazú (patios techados)",
@@ -3500,7 +4044,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo Ferial de CoopeDota",
@@ -3510,7 +4056,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Los Claveles",
@@ -3520,7 +4068,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante Leo's",
@@ -3530,7 +4080,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de Santa Cruz de León Cortés",
@@ -3540,7 +4092,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Boat House Restaurant & Bar",
@@ -3550,7 +4104,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Candombe Parrillada y Pizzería Uruguaya",
@@ -3560,7 +4116,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Music's Bar (Musics Bar)",
@@ -3570,7 +4128,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Cantina de Sabina Bar-Restaurante",
@@ -3580,7 +4140,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Rock Club House",
@@ -3590,7 +4152,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Kiosco del Parque Central de Heredia",
@@ -3600,7 +4164,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cheers Cariari",
@@ -3610,7 +4176,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Los Antojitos",
@@ -3620,7 +4188,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Italia",
@@ -3630,7 +4200,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Hacienda Barvak",
@@ -3640,7 +4212,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón El Montaño",
@@ -3650,7 +4224,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "DRINKO",
@@ -3660,7 +4236,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Típico Copey",
@@ -3670,7 +4248,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Vecino Soda Cantina",
@@ -3680,7 +4260,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Área 51 Restaurante",
@@ -3690,7 +4272,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Barracos Sport Bar",
@@ -3700,7 +4284,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa San Isidro Restaurante",
@@ -3710,7 +4296,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante La Floresta",
@@ -3720,7 +4308,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Selva Restaurante",
@@ -3730,7 +4320,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Il Contadino Pizzeria & Trattoria",
@@ -3740,7 +4332,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cheers Coyote",
@@ -3750,7 +4344,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Ohana Food & Drinks (Plaza Vizcaya)",
@@ -3760,7 +4356,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Paleta Amarilla",
@@ -3770,7 +4368,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sala de Fiestas La Finca",
@@ -3780,7 +4380,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sede SAN-JOA Jazz Fest",
@@ -3790,7 +4392,9 @@
       "telefono": "",
       "categoria": "Jazz y Blues",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Prana Bar & Restaurante",
@@ -3800,7 +4404,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mi Bar (MB MiBar)",
@@ -3810,7 +4416,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Beer House Bananas (Bar Bananas)",
@@ -3820,7 +4428,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Heredia",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Club Alianza (antiguo Club Llobet)",
@@ -3830,7 +4440,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Salón La Aldea",
@@ -3840,7 +4452,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro Municipal de Alajuela",
@@ -3850,7 +4464,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Plaza del Museo Juan Santamaría",
@@ -3860,7 +4476,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Quinta San Ángel",
@@ -3870,7 +4488,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Finca Jonh",
@@ -3880,7 +4500,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Vuelta al Mundo (Mangifera Hostel)",
@@ -3890,7 +4512,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sabor Argentino Café (Casa Roble)",
@@ -3900,7 +4524,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Azkaban Rock Lounge",
@@ -3910,7 +4536,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Viejillos Bar & Discoteque",
@@ -3920,7 +4548,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante Tucson Arizona",
@@ -3930,7 +4560,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tapa's Sport Bar y Restaurante",
@@ -3940,7 +4572,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Morado's",
@@ -3950,7 +4584,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Momentos",
@@ -3960,7 +4596,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Frenesí",
@@ -3970,7 +4608,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante El Paso del Guacho",
@@ -3980,7 +4620,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Los Congos Restaurante & Bar",
@@ -3990,7 +4632,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Kenko Ciudad Quesada",
@@ -4000,7 +4644,9 @@
       "telefono": "",
       "categoria": "Comedia",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Kenko Fortuna Pool Club",
@@ -4010,7 +4656,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante El Rancho",
@@ -4020,7 +4668,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Club House / La Cantina (antes Bar Chichas)",
@@ -4030,7 +4680,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal La Perla",
@@ -4040,7 +4692,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante El Aeropuerto",
@@ -4050,7 +4704,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Gran Salón de Canalete",
@@ -4060,7 +4716,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rancho Don Horacio Bar & Restaurante",
@@ -4070,7 +4728,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón de Baile La Chichera",
@@ -4080,7 +4740,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Komiz — La Casa del Rock en Cartago",
@@ -4090,7 +4752,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sport Bar La Libanesa",
@@ -4100,7 +4764,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Rest. Jirara",
@@ -4110,7 +4776,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Isla 1977 / La Isla de Lima",
@@ -4120,7 +4788,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Centro Cultural Victoria",
@@ -4130,7 +4800,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "RestoBar Los Pinares",
@@ -4140,7 +4812,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Terraza (antiguo Énfasis)",
@@ -4150,7 +4824,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Centro de las Artes TEC (Auditorio)",
@@ -4160,7 +4836,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Ciudad — Edificio Pirie (TEC)",
@@ -4170,7 +4848,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro Doble",
@@ -4180,7 +4860,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Centro de la Cultura Cartaginesa",
@@ -4190,7 +4872,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Katmandu CR (Katmandú Tiki Bar & Restaurante)",
@@ -4200,7 +4884,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Terra Nostra Café",
@@ -4210,7 +4896,9 @@
       "telefono": "",
       "categoria": "Jazz y Blues",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante El Cóndor",
@@ -4220,7 +4908,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura Guarqueña",
@@ -4230,7 +4920,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar/Salón La Cabaña",
@@ -4240,7 +4932,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Rincón",
@@ -4250,7 +4944,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Las Brisas Resto Bar (by Pipo's)",
@@ -4260,7 +4956,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Quinta Don Quinquín",
@@ -4270,7 +4968,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Veracruz",
@@ -4280,7 +4980,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura de Tres Ríos",
@@ -4290,7 +4992,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Rincón del Pueblo",
@@ -4300,7 +5004,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón La Puerta del Atlántico Bar y Restaurante",
@@ -4310,7 +5016,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Aquiares",
@@ -4320,7 +5028,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Teatro Municipal Omar Salazar Obando",
@@ -4330,7 +5040,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura Jorge Debravo",
@@ -4340,7 +5052,9 @@
       "telefono": "",
       "categoria": "Todos",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Esquivel",
@@ -4350,7 +5064,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Ranchito",
@@ -4360,7 +5076,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Las Terrazas",
@@ -4370,7 +5088,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro de la Banda de Conciertos de Guanacaste",
@@ -4380,7 +5100,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Museo del Sabanero / Casa de la Cultura de Liberia",
@@ -4390,7 +5112,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sal & Fuego Steak House",
@@ -4400,7 +5124,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Marea Gastronomy Park",
@@ -4410,7 +5136,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Lomas Bar Restaurante",
@@ -4420,7 +5148,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Iguana's Bar and Grill",
@@ -4430,7 +5160,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Plaza CocoMar / Restaurantes Cocomar",
@@ -4440,7 +5172,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Coconutz Brewhouse",
@@ -4450,7 +5184,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Baulas Sunset Community",
@@ -4460,7 +5196,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Manta Restaurante",
@@ -4470,7 +5208,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Hemingway's",
@@ -4480,7 +5220,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Potrero Brewing Company",
@@ -4490,7 +5232,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Las Brisas",
@@ -4500,7 +5244,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "The Shack",
@@ -4510,7 +5256,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rancho Santa Fe",
@@ -4520,7 +5268,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Azotea Rooftop Restaurant & Sport Bar D'Marios Pizza",
@@ -4530,7 +5280,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Coco Loco",
@@ -4540,7 +5292,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Pura Pesca Grand Slam, Marina Flamingo",
@@ -4550,7 +5304,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar La Media Vuelta",
@@ -4560,7 +5316,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Gusto Beach Club Sámara",
@@ -4570,7 +5328,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Arriba",
@@ -4580,7 +5340,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Ancla Beach Bar & Restaurant",
@@ -4590,7 +5352,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Hula Jungla",
@@ -4600,7 +5364,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Blue Zone Brewery",
@@ -4610,7 +5376,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Ruco",
@@ -4620,7 +5388,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Il Basilico",
@@ -4630,7 +5400,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Howlers Nosara",
@@ -4640,7 +5412,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Olgas Bar",
@@ -4650,7 +5424,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Brasa",
@@ -4660,7 +5436,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Chivo Republic",
@@ -4670,7 +5448,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Pulpo",
@@ -4680,7 +5460,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Negra Nosara",
@@ -4690,7 +5472,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "PachaMama Eco Village & Retreat Center",
@@ -4700,7 +5484,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal La Mansión",
@@ -4710,7 +5496,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal Santa Lucía de Abangares",
@@ -4720,7 +5508,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Tica Linda",
@@ -4730,7 +5520,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura de Puntarenas",
@@ -4740,7 +5532,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rancho Cahuin Sport Bar & Salón",
@@ -4750,7 +5544,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Parque Ignacio Pérez / Parque de Esparza",
@@ -4760,7 +5556,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal Sardinal de Puntarenas",
@@ -4770,7 +5568,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón El Pórtico",
@@ -4780,7 +5580,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tree House Restaurante & Café",
@@ -4790,7 +5592,9 @@
       "telefono": "",
       "categoria": "Jazz y Blues",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Beer Garden Monteverde",
@@ -4800,7 +5604,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Otocuma Cinema Lounge",
@@ -4810,7 +5616,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal San Luis de Monteverde",
@@ -4820,7 +5628,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Manglar Bar and Restaurant",
@@ -4830,7 +5640,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar & Restaurante Los Manitos",
@@ -4840,7 +5652,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Jacó Bar",
@@ -4850,7 +5664,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo ferial de Vasconia",
@@ -4860,7 +5676,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo ferial ASOBIPA",
@@ -4870,7 +5688,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "CR Macaws Bar & Restaurant",
@@ -4880,7 +5700,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Patio Bar & Grill",
@@ -4890,7 +5712,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Palio Bar Grill",
@@ -4900,7 +5724,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante El Kilombo",
@@ -4910,7 +5736,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Cantina BBQ",
@@ -4920,7 +5748,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Patio de Café Milagro",
@@ -4930,7 +5760,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bambujam",
@@ -4940,7 +5772,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Avión",
@@ -4950,7 +5784,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Emilio's Cafe",
@@ -4960,7 +5796,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Terraza Café Bar",
@@ -4970,7 +5808,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Marina Pez Vela",
@@ -4980,7 +5820,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cuba Libre Restaurant & Bar",
@@ -4990,7 +5832,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rio Lindo",
@@ -5000,7 +5844,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Burù Seaside Bar-Restaurant-Café",
@@ -5010,7 +5856,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tule Cafe",
@@ -5020,7 +5868,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Mercadito Gastronómico",
@@ -5030,7 +5880,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Iguana",
@@ -5040,7 +5892,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sunset Restaurant",
@@ -5050,7 +5904,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Victoria's Italian Restaurante",
@@ -5060,7 +5916,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura de Cóbano",
@@ -5070,7 +5928,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Facon",
@@ -5080,7 +5940,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rico's Sandwich Bar",
@@ -5090,7 +5952,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tikiliano Lounge & Cocktail Bar",
@@ -5100,7 +5964,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante El Carmen",
@@ -5110,7 +5976,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Calle Cimarrona",
@@ -5120,7 +5988,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Chelo's",
@@ -5130,7 +6000,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bulevar de Playa Montezuma",
@@ -5140,7 +6012,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Butterfly Brewing Co. / Imago Gastro Pub",
@@ -5150,7 +6024,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Ballena Bistro",
@@ -5160,7 +6036,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Los Gatos Locos",
@@ -5170,7 +6048,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tortilla Flats",
@@ -5180,7 +6060,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Whale Tail Brewery & Gastro Pub",
@@ -5190,7 +6072,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Samoa del Sur",
@@ -5200,7 +6084,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Las Delicias del Róbalo",
@@ -5210,7 +6096,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Tasty Waves Cantina",
@@ -5220,7 +6108,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Koki Beach",
@@ -5230,7 +6120,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Green Jaguar Irish Pub",
@@ -5240,7 +6132,9 @@
       "telefono": "",
       "categoria": "Rock y Metal",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Reggae Bar",
@@ -5250,7 +6144,9 @@
       "telefono": "",
       "categoria": "Reggae",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El Sendero Beach Club / Sendero Beach Club",
@@ -5260,7 +6156,9 @@
       "telefono": "",
       "categoria": "Reguetón y Urbano",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura Marcus Garvey",
@@ -5270,7 +6168,9 @@
       "telefono": "",
       "categoria": "Calypso",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cacao Huasi",
@@ -5280,7 +6180,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Casa de la Cultura y el Calipso Walter Ferguson",
@@ -5290,7 +6192,9 @@
       "telefono": "",
       "categoria": "Calypso",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante y Bar La Peruanita",
@@ -5300,7 +6204,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar don Juan",
@@ -5310,7 +6216,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante Oriental",
@@ -5320,7 +6228,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Linda Vista",
@@ -5330,7 +6240,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Casa Restaurante",
@@ -5340,7 +6252,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante Kung Fu",
@@ -5350,7 +6264,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Tsunami",
@@ -5360,7 +6276,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Restaurante Terramar",
@@ -5370,7 +6288,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Restaurante El Castillo",
@@ -5380,7 +6300,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Mar y Tierra",
@@ -5390,7 +6312,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Expo Pococí",
@@ -5400,7 +6324,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rancho Doble C del Caribe",
@@ -5410,7 +6336,9 @@
       "telefono": "",
       "categoria": "Calypso",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Martel",
@@ -5420,7 +6348,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Centro de Amigos ABC",
@@ -5430,7 +6360,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "My Bar Lounge and Gastro",
@@ -5440,7 +6372,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Deportiva",
@@ -5450,7 +6384,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Universal Siquirres",
@@ -5460,7 +6396,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar Salón San Martín",
@@ -5470,7 +6408,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "La Puerta del Atlántico Bar y Restaurante",
@@ -5480,7 +6420,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante El Estribo de Oro",
@@ -5490,7 +6432,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Bar y Restaurante Fuentes",
@@ -5500,7 +6444,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Redondel Pedregal (Eleden)",
@@ -5510,7 +6456,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Limón",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo ferial de Bajos de Jorco",
@@ -5520,7 +6468,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Anfiteatro de Miramar",
@@ -5530,7 +6480,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "Puntarenas",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Plaza de toros Walter Hernández Contreras",
@@ -5540,7 +6492,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de Hojancha",
@@ -5550,7 +6504,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Cancha de básquet de Hojancha",
@@ -5560,7 +6516,9 @@
       "telefono": "",
       "categoria": "Salsa y Tropical",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón Comunal de Llano Bonito",
@@ -5570,7 +6528,9 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Campo ferial y redondel de Pedregoso + Salón multiusos de Pedregoso",
@@ -5580,7 +6540,9 @@
       "telefono": "",
       "categoria": "Regional y Ranchera",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Parque Ernesto Zumbado",
@@ -5590,7 +6552,9 @@
       "telefono": "",
       "categoria": "Folclor y Tradicional",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Rancho Bambú Lourdes",
@@ -5600,7 +6564,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Quinta Las Piedras",
@@ -5610,7 +6576,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Alajuela",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Quinta El Rincón de Tito",
@@ -5620,7 +6588,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Por confirmar",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Quinta y Sala de Eventos La Crisálida",
@@ -5630,7 +6600,9 @@
       "telefono": "",
       "categoria": "Pop",
       "provincia": "Por confirmar",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Sala de Despecho Costa Rica",
@@ -5640,7 +6612,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "María Mezcal",
@@ -5650,7 +6624,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "El 13",
@@ -5660,7 +6636,9 @@
       "telefono": "",
       "categoria": "Baladas y Romántica",
       "provincia": "San José",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Los Comales (Cabinas Bar Restaurante)",
@@ -5670,7 +6648,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Legends Sport Bar",
@@ -5680,7 +6660,9 @@
       "telefono": "",
       "categoria": "Karaoke",
       "provincia": "Guanacaste",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     },
     {
       "nombre": "Salón El Esquivel",
@@ -5690,7 +6672,1079 @@
       "telefono": "",
       "categoria": "Electrónica",
       "provincia": "Cartago",
-      "menu": []
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
+    }
+  ],
+  "bandas": [
+    {
+      "nombre": "A Flock of Seagulls",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Abomination Fest",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Advertencia",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ale Fernández",
+      "categoria": "Cristiana y Gospel",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Alika + Ojo de Buey",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Anastasia El Musical",
+      "categoria": "Infantil y Familiar",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Apocalyptica",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ariacne Trujillo & Panagiotis Andreou",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Arsenal",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Avatar",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "AWA Trío",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Aydená — España, Alma y Rumba",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bad Moon (tributo Creedence)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Banda Caballos Bailadores",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bejuco del Amor — baile",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Belial Horde",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Black Cat Project (tributo Red Hot Chili Peppers)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Blaze Bayley (Iron Maiden Anniversary)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bot1ja + JP",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Boy With Apple + Tomates En Verano",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "BRAGOLIN + CARRELLEE",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Bryan Sanchez",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Buena Calle — Barra Imperial",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Cannibals Band (rock clásico: Led Zeppelin, Heart, Blondie)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Carlos Vives y Juanes",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Chelsea",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Chelsea & Jacob",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Cimarrona Los Cachorros de Hojancha",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Cocofunka",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Colemesis",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Comando Tiburón + Aldo Ranks — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Concierto de Verano: Los Ajenos + Mariana + Armando + DJ Luyah",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Contraforma",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Corazón Plata — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Corpse Garden",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "D'Classics",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "D'Classics — The Last Dance 2026, Edición 80s",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Daniel Ugalde",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Deeikel, Dario, Jeremyz y Jona",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DeepSoul",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Def Leppard",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Diego Urcola — Latido Sessions #2",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Diesel",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dirty Jack",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Bot1ja",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Cedeño",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Ivan CR",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "DJ Párraga",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dreamsea Sonica 2027",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Dúo Chévere",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Easy Rider (ene 2020)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "ECHOES THROUGH TIME — Homenaje a Pink Floyd",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ed Quesada",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Elektra Stroke",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "elrow — Hallucinarium",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Enfleshed",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Erick Sánchez y su Orquesta",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Evergreen Terrace",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Extreme",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fatiniza",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fire in the Room",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Flashback",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Flashback Rock Show",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Freddy Rodríguez y Uranio",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fresas Music",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fusión Latina",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Fyah Red — Barra Imperial",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gandhi",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gaviota",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gerardo y Los Hicsos",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gimario — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Golgota",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gorilla Fun (showcase acústico)",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grecia Extreme Noise",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo 5 Son + Pimienta Negra",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Kalúa + Calle 8",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo La Nueva Nota",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Marfil",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo Musical Frontera CR",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Grupo RQT + DJ Chris",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Gustavo Salazar",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ha*Ash",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Hellripper",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Hermanos Flores — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Homel L.",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Impaciencia",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Inkharma",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Iron Fist",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jecsinior Jara & Hermanos Vallejo",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jeff Del Castillo",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "John O'Neal",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Johnny Man",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Jorge Jiménez",
+      "categoria": "Karaoke",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Joseph Capriati",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Joshua Aaron & Yaron Cherniak",
+      "categoria": "Cristiana y Gospel",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Karina Severino y Plancha y Más — Barra Imperial",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kavvo + Bombocat — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kavvo + Gonín + El Klam",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kevin Barboza + Deeikel — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Kevin Dúo",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Koddy G",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Máquina del Rock",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Laberinto de Reyes",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Las Tortugas (tributos Pink Floyd, The Doors, Creedence)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Las Tortugas — Rock Clásico",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Lebanon Hanover + SOFT VEIN",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Liberación Punk + Gorilla Fun",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Lo mejor de Toto & Journey",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Ajenos + DJ Luyah",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Alegrísimos — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Alpes Sonideros",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Buitres",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Los Cafres",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Lucho Aguilar y Alejandra Durán + DJ Shallow",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Magpie Jay",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "MAMUT (rock clásico: Jethro Tull, Def Leppard, AC/DC, Pink Floyd — 2 mar 2019)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "mantis",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "MarAdentro (tributo Héroes del Silencio)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Martinson",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "María Daniela y su Sonido Lasser",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Milton Abarca",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Morfinx",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Mortal Kumbia Trío",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "MTV Unplugged: Una noche para revivir los 90's",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Nablo",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Nancy Garita (Fleetwood Mac, ABBA)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Olsen del Toro",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Overlord",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pablo Prado",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pablo Sandí",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Payasos Pata E' Buey, Cimarrona Los Independientes, Alma Jicaraleña, Las Guacaleñas, Alegría de Nuestro Pueblo y Atzel Ledezma",
+      "categoria": "Folclor y Tradicional",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pelo E' Gato + DJ invitado",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Perfect Strangers",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Perrozompopo",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Pimienta Negra",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Plancha Live",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Punto de Quiebre",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rades Band (tributo Iron Maiden)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "REFORMA PROTESTANTE — Punk Rock",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rina Vega + Gregory Cabrera",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rosana",
+      "categoria": "Baladas y Romántica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rotten Souls",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Rumba Jam + Jimmy Bosch",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Santos Rock 2027",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Sean Paul, Blaiz Fayah, Toledo-DJP & Pure Vibez Band, Gimario, Bombocat, Keiz, Edo DJ, Ash, DJ Luyah, DJ Kalu",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Sech + Guaynaa — Barra Imperial",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Seka",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Selecta Tali & DJ Chimi",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Servile Conceptions (USA)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Shakira",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Simón Avilés",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Ska Day Festival 2027",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Son de Tikizia: Los Papás de la Salsa",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Son Stylos — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Stefany Herrera",
+      "categoria": "Regional y Ranchera",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Stefany Rivera + Héctor Grande",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Supersticion",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Suppressor",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Temperatura Discomovil / DJ Jairo",
+      "categoria": "Electrónica",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Blues Dilemma",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Fabulous Equinox Orchestra",
+      "categoria": "Jazz y Blues",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Heist + Zaguate + The Followers",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Ketos",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "The Regent Noir",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Tiempos del Lucero",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Tropicalísimo + Orquesta Son Mayor + Rich de Costa",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Urubamba — Fiestas Patronales León Cortés",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Vacíos Cuerpos (México, darkwave/post-punk — 29 may 2026)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Voltaje",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Weedny Wax",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Wrathchilds (tributo Iron Maiden)",
+      "categoria": "",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "ZonAzul",
+      "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Último Asalto",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
     }
   ]
 }

@@ -12,7 +12,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Alcatraz",
@@ -24,7 +26,9 @@
     "telefono": "83503333",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Chamuco",
@@ -36,7 +40,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Legendario",
@@ -49,7 +55,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa Jimmy",
@@ -61,7 +69,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Muro ArtPub & Comedy Club",
@@ -73,7 +83,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Pepper's Club",
@@ -88,7 +100,9 @@
     "telefono": "63299999",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Yellow Submarine Bar",
@@ -100,7 +114,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mercadito La California",
@@ -114,7 +130,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "MundoLoco El Chante",
@@ -129,7 +147,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Jazz Café",
@@ -142,7 +162,9 @@
     "telefono": "22538933",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mangisfera",
@@ -154,7 +176,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro Imperial (Parque Viva)",
@@ -167,7 +191,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Reflexiones",
@@ -188,7 +214,9 @@
     "telefono": "88141791",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo Verde",
@@ -200,7 +228,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Al Son del Fuego",
@@ -212,7 +242,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Retro",
@@ -222,7 +254,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa Azul",
@@ -232,7 +266,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Por confirmar",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cheers Cantina",
@@ -242,7 +278,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mini Taberna",
@@ -252,7 +290,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Por confirmar",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Auditorio Vida Abundante",
@@ -262,7 +302,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Music Factory",
@@ -272,7 +314,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Centro de Eventos Pedregal",
@@ -282,7 +326,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Oasis",
@@ -292,7 +338,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Butts Bar",
@@ -302,7 +350,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Por confirmar",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casey's Bar & Restaurante",
@@ -312,7 +362,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Art Fest Urbano",
@@ -322,7 +374,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Stein Room",
@@ -332,7 +386,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Fulcro Gastro Bar",
@@ -342,7 +398,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Estadio Nacional",
@@ -352,7 +410,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo Ferial Hogar de Ancianos",
@@ -362,7 +422,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "London Room",
@@ -372,7 +434,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Sótano",
@@ -382,7 +446,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Central Pub London Room",
@@ -392,7 +458,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "CIC ANDE (Anfiteatro)",
@@ -402,7 +470,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Xcape Bar La Calle",
@@ -412,7 +482,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Palacio de los Deportes",
@@ -422,7 +494,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Fonda Mi Viejo",
@@ -432,7 +506,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro Espressivo",
@@ -442,7 +518,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Club de Bello",
@@ -452,7 +530,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Stereo Caníbal",
@@ -462,7 +542,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Antologías",
@@ -472,7 +554,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Montaña Viva",
@@ -482,7 +566,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Corsa",
@@ -492,7 +578,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Esquina Rock Bar",
@@ -502,7 +590,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mundoloco El Chante",
@@ -512,7 +602,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Retro Videos Clasicos Chepe 50's, 60's, 70's Y 80's",
@@ -522,7 +614,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cartago Ruins",
@@ -532,7 +626,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Starview",
@@ -542,7 +638,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Pepper Club",
@@ -552,7 +650,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Clande Arte Rock",
@@ -562,7 +662,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro Eugene O'Neill",
@@ -572,7 +674,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Club Oasis",
@@ -582,7 +686,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro de Cartago",
@@ -594,7 +700,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Plaza Mayor de Cartago",
@@ -608,7 +716,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Fever Sport Bar",
@@ -618,7 +728,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Pisos Rústicos San Antonio",
@@ -628,7 +740,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante LA SODA del Guarco",
@@ -638,7 +752,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "15NA Pub",
@@ -648,7 +764,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Linea Restaurant and Bar",
@@ -658,7 +776,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Por confirmar",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Amón Solar",
@@ -668,7 +788,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Las Arcadas",
@@ -678,7 +800,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Muro",
@@ -688,7 +812,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Klandestino",
@@ -698,7 +824,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Kiosko del Parque, Tejar",
@@ -710,7 +838,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Laika Rock Bar y Café",
@@ -720,7 +850,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Parque Central de Grecia",
@@ -730,7 +862,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Jazz Café Escazú",
@@ -740,7 +874,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Hooligan's City Mall",
@@ -750,7 +886,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Trova y Más",
@@ -760,7 +898,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Relatos",
@@ -770,7 +910,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cervecería Eremita",
@@ -785,7 +927,9 @@
     ],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Trapiche Familia Brenes",
@@ -802,7 +946,9 @@
     ],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Utopía Club",
@@ -812,7 +958,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cosmos Restaurante",
@@ -822,7 +970,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Pista Classics",
@@ -832,7 +982,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mechas Rock Bar",
@@ -842,7 +994,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tempo Restaurante",
@@ -852,7 +1006,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa Felix",
@@ -862,7 +1018,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mini Taberna Rock",
@@ -872,7 +1030,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Barbudos",
@@ -882,7 +1042,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Twistin' Bones",
@@ -892,7 +1054,9 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar El Cañazo",
@@ -902,7 +1066,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mood Lounge Club",
@@ -912,7 +1078,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Barra Imperial, Fiestas de Palmares",
@@ -922,7 +1090,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo Ferial de Palmares",
@@ -932,7 +1102,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "The WareHouse",
@@ -942,7 +1114,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Centro de Convenciones de Costa Rica",
@@ -952,7 +1126,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "5ta Calle Mercado Gastronómico (Quinta Calle)",
@@ -962,7 +1138,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Ninot",
@@ -972,7 +1150,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Avalon La California",
@@ -982,7 +1162,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Concha (complejo Mercado La California)",
@@ -992,7 +1174,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro de la Aduana",
@@ -1002,7 +1186,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sala Garbo",
@@ -1012,7 +1198,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cine Magaly",
@@ -1022,7 +1210,9 @@
     "telefono": "",
     "categoria": "Comedia",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro Fidel Gamboa (CENAC)",
@@ -1032,7 +1222,9 @@
     "telefono": "",
     "categoria": "Jazz y Blues",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro 1887 (CENAC)",
@@ -1042,7 +1234,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro de la Danza (CENAC)",
@@ -1052,7 +1246,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro El Triciclo",
@@ -1062,7 +1258,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro Lucho Barahona",
@@ -1072,7 +1270,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Parque Metropolitano La Sabana — tarima detrás del Museo de Arte Costarricense",
@@ -1082,7 +1282,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante y Bar Danny (Bar Danny)",
@@ -1092,7 +1294,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Máscara Tica Bar & Restaurante",
@@ -1102,7 +1306,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Higuerón Ciros (Higuerón Bar)",
@@ -1112,7 +1318,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Einstein",
@@ -1122,7 +1330,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de Cedros",
@@ -1132,7 +1342,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Ara's Bar & Restaurante",
@@ -1142,7 +1354,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Rincón de Italia Trattoria",
@@ -1152,7 +1366,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Fonda Azteca (sede Momentum Pinares)",
@@ -1162,7 +1378,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Los Itabos (Bar Los Itabos)",
@@ -1172,7 +1390,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Playa by Donde Jairo (La Playa Santa Ana)",
@@ -1182,7 +1402,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Old West Restaurante & Bar",
@@ -1192,7 +1414,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante El Jardín",
@@ -1202,7 +1426,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Circo — Plaza Gastronómica",
@@ -1212,7 +1438,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cheers Lindora",
@@ -1222,7 +1450,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "FOMO by Cheers",
@@ -1232,7 +1462,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Don Moi / Uniespaña",
@@ -1242,7 +1474,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Nuevo Churris Bar (Bar Churris)",
@@ -1252,7 +1486,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro de la Villa",
@@ -1262,7 +1498,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Parque Centenario de Guadalupe",
@@ -1272,7 +1510,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Pizza Hub Pizzería + Bar (sede Tibás)",
@@ -1282,7 +1522,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Picasso Café Bar & Restaurante Coronado",
@@ -1292,7 +1534,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Villa Restaurante & Sport Bar Coronado",
@@ -1302,7 +1546,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Nuvola Restaurante",
@@ -1312,7 +1558,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mirador Rancho Samaná",
@@ -1322,7 +1570,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante El Pará",
@@ -1332,7 +1582,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Vino Mundo",
@@ -1342,7 +1594,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Los Pinos Sport Bar",
@@ -1352,7 +1606,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de San Rafael de Puriscal",
@@ -1362,7 +1618,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar & Restaurante El Sesteo",
@@ -1372,7 +1630,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Salón El Imperial",
@@ -1382,7 +1642,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Hacienda Cafetalera CoopeTarrazú (patios techados)",
@@ -1392,7 +1654,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo Ferial de CoopeDota",
@@ -1402,7 +1666,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Los Claveles",
@@ -1412,7 +1678,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante Leo's",
@@ -1422,7 +1690,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de Santa Cruz de León Cortés",
@@ -1432,7 +1702,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Boat House Restaurant & Bar",
@@ -1442,7 +1714,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Candombe Parrillada y Pizzería Uruguaya",
@@ -1452,7 +1726,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Music's Bar (Musics Bar)",
@@ -1462,7 +1738,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Cantina de Sabina Bar-Restaurante",
@@ -1472,7 +1750,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Rock Club House",
@@ -1482,7 +1762,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Kiosco del Parque Central de Heredia",
@@ -1492,7 +1774,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cheers Cariari",
@@ -1502,7 +1786,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Los Antojitos",
@@ -1512,7 +1798,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Italia",
@@ -1522,7 +1810,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Hacienda Barvak",
@@ -1532,7 +1822,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón El Montaño",
@@ -1542,7 +1834,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "DRINKO",
@@ -1552,7 +1846,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Típico Copey",
@@ -1562,7 +1858,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Vecino Soda Cantina",
@@ -1572,7 +1870,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Área 51 Restaurante",
@@ -1582,7 +1882,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Barracos Sport Bar",
@@ -1592,7 +1894,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa San Isidro Restaurante",
@@ -1602,7 +1906,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante La Floresta",
@@ -1612,7 +1918,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Selva Restaurante",
@@ -1622,7 +1930,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Il Contadino Pizzeria & Trattoria",
@@ -1632,7 +1942,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cheers Coyote",
@@ -1642,7 +1954,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Ohana Food & Drinks (Plaza Vizcaya)",
@@ -1652,7 +1966,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Paleta Amarilla",
@@ -1662,7 +1978,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sala de Fiestas La Finca",
@@ -1672,7 +1990,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sede SAN-JOA Jazz Fest",
@@ -1682,7 +2002,9 @@
     "telefono": "",
     "categoria": "Jazz y Blues",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Prana Bar & Restaurante",
@@ -1692,7 +2014,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mi Bar (MB MiBar)",
@@ -1702,7 +2026,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Beer House Bananas (Bar Bananas)",
@@ -1712,7 +2038,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Heredia",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Club Alianza (antiguo Club Llobet)",
@@ -1722,7 +2050,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Salón La Aldea",
@@ -1732,7 +2062,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro Municipal de Alajuela",
@@ -1742,7 +2074,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Plaza del Museo Juan Santamaría",
@@ -1752,7 +2086,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Quinta San Ángel",
@@ -1762,7 +2098,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Finca Jonh",
@@ -1772,7 +2110,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Vuelta al Mundo (Mangifera Hostel)",
@@ -1782,7 +2122,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sabor Argentino Café (Casa Roble)",
@@ -1792,7 +2134,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Azkaban Rock Lounge",
@@ -1802,7 +2146,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Viejillos Bar & Discoteque",
@@ -1812,7 +2158,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante Tucson Arizona",
@@ -1822,7 +2170,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tapa's Sport Bar y Restaurante",
@@ -1832,7 +2182,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Morado's",
@@ -1842,7 +2194,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Momentos",
@@ -1852,7 +2206,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Frenesí",
@@ -1862,7 +2218,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante El Paso del Guacho",
@@ -1872,7 +2230,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Los Congos Restaurante & Bar",
@@ -1882,7 +2242,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Kenko Ciudad Quesada",
@@ -1892,7 +2254,9 @@
     "telefono": "",
     "categoria": "Comedia",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Kenko Fortuna Pool Club",
@@ -1902,7 +2266,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante El Rancho",
@@ -1912,7 +2278,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Club House / La Cantina (antes Bar Chichas)",
@@ -1922,7 +2290,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal La Perla",
@@ -1932,7 +2302,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante El Aeropuerto",
@@ -1942,7 +2314,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Gran Salón de Canalete",
@@ -1952,7 +2326,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rancho Don Horacio Bar & Restaurante",
@@ -1962,7 +2338,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón de Baile La Chichera",
@@ -1972,7 +2350,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Komiz — La Casa del Rock en Cartago",
@@ -1982,7 +2362,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sport Bar La Libanesa",
@@ -1992,7 +2374,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Rest. Jirara",
@@ -2002,7 +2386,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Isla 1977 / La Isla de Lima",
@@ -2012,7 +2398,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Centro Cultural Victoria",
@@ -2022,7 +2410,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "RestoBar Los Pinares",
@@ -2032,7 +2422,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Terraza (antiguo Énfasis)",
@@ -2042,7 +2434,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Centro de las Artes TEC (Auditorio)",
@@ -2052,7 +2446,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Ciudad — Edificio Pirie (TEC)",
@@ -2062,7 +2458,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro Doble",
@@ -2072,7 +2470,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Centro de la Cultura Cartaginesa",
@@ -2082,7 +2482,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Katmandu CR (Katmandú Tiki Bar & Restaurante)",
@@ -2092,7 +2494,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Terra Nostra Café",
@@ -2102,7 +2506,9 @@
     "telefono": "",
     "categoria": "Jazz y Blues",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante El Cóndor",
@@ -2112,7 +2518,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura Guarqueña",
@@ -2122,7 +2530,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar/Salón La Cabaña",
@@ -2132,7 +2542,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Rincón",
@@ -2142,7 +2554,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Las Brisas Resto Bar (by Pipo's)",
@@ -2152,7 +2566,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Quinta Don Quinquín",
@@ -2162,7 +2578,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Veracruz",
@@ -2172,7 +2590,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura de Tres Ríos",
@@ -2182,7 +2602,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Rincón del Pueblo",
@@ -2192,7 +2614,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón La Puerta del Atlántico Bar y Restaurante",
@@ -2202,7 +2626,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Aquiares",
@@ -2212,7 +2638,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Teatro Municipal Omar Salazar Obando",
@@ -2222,7 +2650,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura Jorge Debravo",
@@ -2232,7 +2662,9 @@
     "telefono": "",
     "categoria": "Todos",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Esquivel",
@@ -2242,7 +2674,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Ranchito",
@@ -2252,7 +2686,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Las Terrazas",
@@ -2262,7 +2698,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro de la Banda de Conciertos de Guanacaste",
@@ -2272,7 +2710,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Museo del Sabanero / Casa de la Cultura de Liberia",
@@ -2282,7 +2722,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sal & Fuego Steak House",
@@ -2292,7 +2734,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Marea Gastronomy Park",
@@ -2302,7 +2746,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Lomas Bar Restaurante",
@@ -2312,7 +2758,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Iguana's Bar and Grill",
@@ -2322,7 +2770,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Plaza CocoMar / Restaurantes Cocomar",
@@ -2332,7 +2782,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Coconutz Brewhouse",
@@ -2342,7 +2794,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Baulas Sunset Community",
@@ -2352,7 +2806,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Manta Restaurante",
@@ -2362,7 +2818,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Hemingway's",
@@ -2372,7 +2830,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Potrero Brewing Company",
@@ -2382,7 +2842,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Las Brisas",
@@ -2392,7 +2854,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "The Shack",
@@ -2402,7 +2866,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rancho Santa Fe",
@@ -2412,7 +2878,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Azotea Rooftop Restaurant & Sport Bar D'Marios Pizza",
@@ -2422,7 +2890,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Coco Loco",
@@ -2432,7 +2902,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Pura Pesca Grand Slam, Marina Flamingo",
@@ -2442,7 +2914,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar La Media Vuelta",
@@ -2452,7 +2926,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Gusto Beach Club Sámara",
@@ -2462,7 +2938,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Arriba",
@@ -2472,7 +2950,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Ancla Beach Bar & Restaurant",
@@ -2482,7 +2962,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Hula Jungla",
@@ -2492,7 +2974,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Blue Zone Brewery",
@@ -2502,7 +2986,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Ruco",
@@ -2512,7 +2998,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Il Basilico",
@@ -2522,7 +3010,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Howlers Nosara",
@@ -2532,7 +3022,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Olgas Bar",
@@ -2542,7 +3034,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Brasa",
@@ -2552,7 +3046,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Chivo Republic",
@@ -2562,7 +3058,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Pulpo",
@@ -2572,7 +3070,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Negra Nosara",
@@ -2582,7 +3082,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "PachaMama Eco Village & Retreat Center",
@@ -2592,7 +3094,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal La Mansión",
@@ -2602,7 +3106,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal Santa Lucía de Abangares",
@@ -2612,7 +3118,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Tica Linda",
@@ -2622,7 +3130,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura de Puntarenas",
@@ -2632,7 +3142,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rancho Cahuin Sport Bar & Salón",
@@ -2642,7 +3154,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Parque Ignacio Pérez / Parque de Esparza",
@@ -2652,7 +3166,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal Sardinal de Puntarenas",
@@ -2662,7 +3178,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón El Pórtico",
@@ -2672,7 +3190,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tree House Restaurante & Café",
@@ -2682,7 +3202,9 @@
     "telefono": "",
     "categoria": "Jazz y Blues",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Beer Garden Monteverde",
@@ -2692,7 +3214,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Otocuma Cinema Lounge",
@@ -2702,7 +3226,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal San Luis de Monteverde",
@@ -2712,7 +3238,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Manglar Bar and Restaurant",
@@ -2722,7 +3250,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar & Restaurante Los Manitos",
@@ -2732,7 +3262,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Jacó Bar",
@@ -2742,7 +3274,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo ferial de Vasconia",
@@ -2752,7 +3286,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo ferial ASOBIPA",
@@ -2762,7 +3298,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "CR Macaws Bar & Restaurant",
@@ -2772,7 +3310,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Patio Bar & Grill",
@@ -2782,7 +3322,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Palio Bar Grill",
@@ -2792,7 +3334,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante El Kilombo",
@@ -2802,7 +3346,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Cantina BBQ",
@@ -2812,7 +3358,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Patio de Café Milagro",
@@ -2822,7 +3370,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bambujam",
@@ -2832,7 +3382,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Avión",
@@ -2842,7 +3394,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Emilio's Cafe",
@@ -2852,7 +3406,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Terraza Café Bar",
@@ -2862,7 +3418,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Marina Pez Vela",
@@ -2872,7 +3430,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cuba Libre Restaurant & Bar",
@@ -2882,7 +3442,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rio Lindo",
@@ -2892,7 +3454,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Burù Seaside Bar-Restaurant-Café",
@@ -2902,7 +3466,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tule Cafe",
@@ -2912,7 +3478,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Mercadito Gastronómico",
@@ -2922,7 +3490,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Iguana",
@@ -2932,7 +3502,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sunset Restaurant",
@@ -2942,7 +3514,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Victoria's Italian Restaurante",
@@ -2952,7 +3526,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura de Cóbano",
@@ -2962,7 +3538,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Facon",
@@ -2972,7 +3550,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rico's Sandwich Bar",
@@ -2982,7 +3562,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tikiliano Lounge & Cocktail Bar",
@@ -2992,7 +3574,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante El Carmen",
@@ -3002,7 +3586,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Calle Cimarrona",
@@ -3012,7 +3598,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Chelo's",
@@ -3022,7 +3610,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bulevar de Playa Montezuma",
@@ -3032,7 +3622,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Butterfly Brewing Co. / Imago Gastro Pub",
@@ -3042,7 +3634,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Ballena Bistro",
@@ -3052,7 +3646,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Los Gatos Locos",
@@ -3062,7 +3658,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tortilla Flats",
@@ -3072,7 +3670,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Whale Tail Brewery & Gastro Pub",
@@ -3082,7 +3682,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Samoa del Sur",
@@ -3092,7 +3694,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Las Delicias del Róbalo",
@@ -3102,7 +3706,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Tasty Waves Cantina",
@@ -3112,7 +3718,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Koki Beach",
@@ -3122,7 +3730,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Green Jaguar Irish Pub",
@@ -3132,7 +3742,9 @@
     "telefono": "",
     "categoria": "Rock y Metal",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Reggae Bar",
@@ -3142,7 +3754,9 @@
     "telefono": "",
     "categoria": "Reggae",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El Sendero Beach Club / Sendero Beach Club",
@@ -3152,7 +3766,9 @@
     "telefono": "",
     "categoria": "Reguetón y Urbano",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura Marcus Garvey",
@@ -3162,7 +3778,9 @@
     "telefono": "",
     "categoria": "Calypso",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cacao Huasi",
@@ -3172,7 +3790,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Casa de la Cultura y el Calipso Walter Ferguson",
@@ -3182,7 +3802,9 @@
     "telefono": "",
     "categoria": "Calypso",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante y Bar La Peruanita",
@@ -3192,7 +3814,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar don Juan",
@@ -3202,7 +3826,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante Oriental",
@@ -3212,7 +3838,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Linda Vista",
@@ -3222,7 +3850,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Casa Restaurante",
@@ -3232,7 +3862,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante Kung Fu",
@@ -3242,7 +3874,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Tsunami",
@@ -3252,7 +3886,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Restaurante Terramar",
@@ -3262,7 +3898,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Restaurante El Castillo",
@@ -3272,7 +3910,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Mar y Tierra",
@@ -3282,7 +3922,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Expo Pococí",
@@ -3292,7 +3934,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rancho Doble C del Caribe",
@@ -3302,7 +3946,9 @@
     "telefono": "",
     "categoria": "Calypso",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Martel",
@@ -3312,7 +3958,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Centro de Amigos ABC",
@@ -3322,7 +3970,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "My Bar Lounge and Gastro",
@@ -3332,7 +3982,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Deportiva",
@@ -3342,7 +3994,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Universal Siquirres",
@@ -3352,7 +4006,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar Salón San Martín",
@@ -3362,7 +4018,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "La Puerta del Atlántico Bar y Restaurante",
@@ -3372,7 +4030,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante El Estribo de Oro",
@@ -3382,7 +4042,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Bar y Restaurante Fuentes",
@@ -3392,7 +4054,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Redondel Pedregal (Eleden)",
@@ -3402,7 +4066,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Limón",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo ferial de Bajos de Jorco",
@@ -3412,7 +4078,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Anfiteatro de Miramar",
@@ -3422,7 +4090,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "Puntarenas",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Plaza de toros Walter Hernández Contreras",
@@ -3432,7 +4102,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de Hojancha",
@@ -3442,7 +4114,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Cancha de básquet de Hojancha",
@@ -3452,7 +4126,9 @@
     "telefono": "",
     "categoria": "Salsa y Tropical",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón Comunal de Llano Bonito",
@@ -3462,7 +4138,9 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Campo ferial y redondel de Pedregoso + Salón multiusos de Pedregoso",
@@ -3472,7 +4150,9 @@
     "telefono": "",
     "categoria": "Regional y Ranchera",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Parque Ernesto Zumbado",
@@ -3482,7 +4162,9 @@
     "telefono": "",
     "categoria": "Folclor y Tradicional",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Rancho Bambú Lourdes",
@@ -3492,7 +4174,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Quinta Las Piedras",
@@ -3502,7 +4186,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Alajuela",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Quinta El Rincón de Tito",
@@ -3512,7 +4198,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Por confirmar",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Quinta y Sala de Eventos La Crisálida",
@@ -3522,7 +4210,9 @@
     "telefono": "",
     "categoria": "Pop",
     "provincia": "Por confirmar",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Sala de Despecho Costa Rica",
@@ -3532,7 +4222,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "María Mezcal",
@@ -3542,7 +4234,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "El 13",
@@ -3552,7 +4246,9 @@
     "telefono": "",
     "categoria": "Baladas y Romántica",
     "provincia": "San José",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Los Comales (Cabinas Bar Restaurante)",
@@ -3562,7 +4258,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Legends Sport Bar",
@@ -3572,7 +4270,9 @@
     "telefono": "",
     "categoria": "Karaoke",
     "provincia": "Guanacaste",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   },
   {
     "nombre": "Salón El Esquivel",
@@ -3582,6 +4282,8 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Cartago",
-    "menu": []
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   }
 ]

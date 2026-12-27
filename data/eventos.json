@@ -11,7 +11,9 @@
     "fuente": "https://www.teletica.com/entretenimiento/banda-costarricense-firepit-estrena-este-jueves-su-segundo-disco_420971",
     "entradas": "Venta en Tiquetebox",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "CRIM (punk rock, gira despedida)",
@@ -25,7 +27,9 @@
     "hora": "7:30 PM",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Sin Anestesia: The Riot Company + Morfinx + Gorilla Fun",
@@ -39,7 +43,9 @@
     "nota": "Rock alternativo y punk en vivo: The Riot Company (nuevo sencillo Entre Líneas), Morfinx (punk rock), Gorilla Fun (rock alternativo).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Diesel Rock presenta: Especial de Metallica",
@@ -52,7 +58,9 @@
     "hora": "20:30",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "La Experiencia Queen + Beatles (Ed Quesada & Full Banda)",
@@ -65,7 +73,9 @@
     "hora": "20:30",
     "region": "Cartago",
     "categoria": "Rock y Metal",
-    "provincia": "Cartago"
+    "provincia": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Awesome as Fuck presenta Tributo a Green Day",
@@ -79,7 +89,9 @@
     "nota": "Tributo en vivo. Hora 21:00 confirmada en GAM Cultural.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "BACK TO SEATTLE III — Alice in Chains + Nirvana (noche 1)",
@@ -94,7 +106,9 @@
     "entradas": "Venta en Tiquetebox",
     "nota": "Hora 21:00 según póster oficial (13 y 14 de noviembre, 9:00 PM, El Muro).",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "El Parque — Lanzamiento del EP “Inercia”",
@@ -108,7 +122,9 @@
     "fuente": "https://www.larepublica.net/el-parque-estrena-inercia-y-prepara-una-noche-de-recuerdos/",
     "nota": "Lanzamiento del EP “Inercia” (4 canciones + videoclip “Instinto”) + grandes éxitos. Reservas WhatsApp 8890-8586.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Rock con Todo Corazón (festival benéfico)",
@@ -123,7 +139,9 @@
     "nota": "Concierto benéfico a beneficio del Hogar de Ancianos. Bandas de rock en vivo en dos escenarios alternos; cartel por anunciar. Puertas 9:00 AM, cierre 10:00 PM. Entradas: SINPE Móvil 8487-0115 (comprobante por WhatsApp). Menores de 10 gratis.",
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Elektra Stroke",
@@ -138,7 +156,9 @@
     "nota": "Décimo aniversario. Rock alternativo con influencias post-punk, synth pop y new wave; con Peregrino Gris. Concierto gratuito en el marco del Día del Músico Costarricense.",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Manolo Kabezabolo y los Maes del Bolo",
@@ -151,7 +171,9 @@
     "hora": "17:00",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gorillaz (The Mountain Tour 2026, totalmente en vivo)",
@@ -165,7 +187,9 @@
     "hora": "19:00",
     "region": "Alajuela",
     "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
+    "provincia": "Alajuela",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Invasion Grunge Chepe: The Skarlatas + Dharma + Needlejar",
@@ -179,7 +203,9 @@
     "nota": "3ª edición: grunge / nu metal / post-grunge en vivo. Puertas 19:30. Reservas 7035-4145. (Dharma reemplaza a In Front To Doom, actualización delfino.cr 2026-11-05.)",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Outside Attack Reason (Outside The Circle + Attack Sick + Reason Remains)",
@@ -193,7 +219,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1870556/outside-attack-reason",
     "entradas": "Venta en Tiquetebox",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Especial a Oasis",
@@ -206,7 +234,9 @@
     "hora": "20:30",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "BACK TO SEATTLE III — Stone Temple Pilots + Pearl Jam (noche 2)",
@@ -220,7 +250,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1873741/back-to-seattle-iii",
     "entradas": "Venta en Tiquetebox",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Sight of Emptiness + Fractal Sun — “ADIÓS 2026”",
@@ -235,7 +267,9 @@
     "nota": "Último concierto del año; recorrido por sus 5 álbumes. Death metal melódico.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Solocarne 30 años + Codefendants + Bufonic",
@@ -250,7 +284,9 @@
     "nota": "Punk rock: Solocarne celebra 30 años con Codefendants (EE. UU., proyecto de Fat Mike de NOFX) y Bufonic. Organiza Stand Up.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Rushing Notes",
@@ -264,7 +300,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1840303/the-rushing-notes",
     "nota": "Before Streaming: Music Through The Screen. Grunge y rock alternativo de los 90 hasta pop y punk de los 2000 (Pearl Jam, Alice In Chains, Oasis, Blink-182, Green Day, Incubus). (Póster oficial: 7:30 PM; la ficha GAM lista 20:00.)",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Los Fabulosos Cadillacs + Molotov (abre: Calle Dolores)",
@@ -279,7 +317,9 @@
     "region": "Alajuela",
     "nota": "Molotov co-estelar; abre Calle Dolores (ska tico, regreso a los escenarios). Entradas eticket.",
     "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
+    "provincia": "Alajuela",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ROLLER COASTER presenta: PULSE (tributo a Pink Floyd)",
@@ -292,7 +332,9 @@
     "hora": "20:00",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ASCENDANT – Tributo a Avenged Sevenfold",
@@ -307,7 +349,9 @@
     "entradas": "Tiquetebox: https://www.tiquetebox.app/e/ascendant_tributo_a_avenged_sevenfold",
     "nota": "Tributo metal en vivo; debut en vivo de ASCENDANT. GAM muestra 14:00 en la tarjeta pero la descripción dice 8:00 p.m.; se publica 20:00.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Estamos Perdidos",
@@ -321,7 +365,9 @@
     "nota": "Rock alternativo/garage/post-punk/shoegaze de Quito, Ecuador; primera vez en Costa Rica.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "El Rito — Especial Soda Stereo & Gustavo Cerati",
@@ -335,7 +381,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1883483/soda-stereo-cerati",
     "nota": "Tributo en vivo a Soda Stereo y Cerati; primera vez de El Rito en Fever. Reservas WhatsApp 8404-2923.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bad Moon (tributo a Creedence Clearwater Revival)",
@@ -348,7 +396,9 @@
     "region": "San José",
     "fuente": "flyers/badmoon-tour.jpg",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Picha",
@@ -363,7 +413,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Tributo a Bullet for My Valentine interpretado x Burst Into Fire (2ª edición)",
@@ -377,7 +429,9 @@
     "fuente": "https://starticket.cr/e/tributo-a-bullet-for-my-valentine-interpretado-x-burst-into-fire-segunda-edicion/9828",
     "entradas": "Segunda edición del tributo en vivo. Cupo limitado.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bad Moon (tributo a Creedence Clearwater Revival)",
@@ -390,7 +444,9 @@
     "region": "San José",
     "fuente": "flyers/badmoon-tour.jpg",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Liberacion Punk",
@@ -406,7 +462,9 @@
     "nota": "Punk en vivo; serie punk del GAM. Confirmado por Bandsintown (lugar + hora).",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Metal Roadshow: Testament + Municipal Waste + Dying Fetus + Immolation",
@@ -419,7 +477,9 @@
     "region": "San José",
     "fuente": "https://www.teletica.com/entretenimiento/the-metal-roadshow-reunira-a-cuatro-gigantes-del-metal-en-costa-rica_414567",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Militarie Gun",
@@ -433,7 +493,9 @@
     "fuente": "https://starticket.cr/e/militarie-gun/9383",
     "nota": "Hardcore punk en vivo.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Allison (Euforia Tour)",
@@ -446,7 +508,9 @@
     "region": "San José",
     "fuente": "https://www.passline.com/eventos/allison-euforia-tour",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Nirvana Unplugged y otros éxitos (tributo a Nirvana)",
@@ -460,7 +524,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1869305/nirvana-unplugged-y-otros-exitos",
     "entradas": "Venta en Tiquetebox",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Time After: Tributo a Nirvana",
@@ -474,7 +540,9 @@
     "nota": "Unplugged in New York y otros éxitos. Segundo tributo a Nirvana del día en Jazz Café (el de las 14:30 es de Stone Dive).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gandhi — A LA CARTA",
@@ -487,7 +555,9 @@
     "region": "San José",
     "fuente": "https://www.gamcultural.com/cr/events/1879502/gandhi-a-la-carta-26-de-noviembre",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Natsu 10° Aniversario",
@@ -502,7 +572,9 @@
     "nota": "10° aniversario; banda de rock anime en vivo (guitarra, bajo, batería, teclado y voz); invitados Imani Campbell y Adrián Martín.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Time's Forgotten (20 años)",
@@ -516,7 +588,9 @@
     "nota": "Interpreta completo su álbum debut 'A Relative Moment of Peace' más repertorio reciente. Entradas en Tiquetebox.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gandhi — A LA CARTA",
@@ -529,7 +603,9 @@
     "region": "San José",
     "fuente": "https://www.gamcultural.com/cr/events/1879503/gandhi-a-la-carta-27-de-noviembre",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "A.N.I.M.A.L + Deznuke + Tributo a Rage Against the Machine",
@@ -543,7 +619,9 @@
     "nota": "Metal argentino; con Deznuke (CR) y tributo a Rage Against the Machine. Entradas en kuikpei.com (productora Grito Latino).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Flashback Rock Show",
@@ -558,7 +636,9 @@
     "nota": "Clásicos del rock en vivo; apertura Fiestas Patronales Inmaculada Concepción Tejar 2026, entrada gratuita",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "PROVINCIA + MFLA",
@@ -572,7 +652,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1884760/provincia-mfla-no-es-casa-por-siempre",
     "nota": "'NO ES CASA POR SIEMPRE'; preventa ₡5.000 / día del evento ₡7.000; rock alternativo/indie.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "SLAVON 30 aniversario + Eviltwin",
@@ -587,7 +669,9 @@
     "nota": "Heavy metal tico: Slavon 30 aniversario, banda invitada Eviltwin. Información y reservas 8757-9901.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "From the Bottom of Grunge vol. 3",
@@ -602,7 +686,9 @@
     "nota": "Tributos grunge en vivo: Stone Temple Pilots, Nirvana, Alice in Chains, Pearl Jam, Smashing Pumpkins, Hole, Soundgarden",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Triddi — lanzamiento «Ángel de Luz»",
@@ -617,7 +703,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Val Batrez — Noche de Clásicos del Rock",
@@ -631,7 +719,9 @@
     "region": "Cartago",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Sangre X Sangre: Sentencia + BORYS + MOMENTOS + Exile + Living End + Terminal Force + Inersia + Sideways",
@@ -646,7 +736,9 @@
     "entradas": "Festival hardcore centroamericano: Sentencia (El Salvador), BORYS (Honduras), MOMENTOS (Panamá) + Exile, Living End, Terminal Force, Inersia y Sideways (CR). Organizan Omega Crew Productions y karmax1vez.",
     "nota": "Festival hardcore centroamericano (Teletica 18-nov-2026).",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Inner Sun + Morfinx + My Sweet Agony + Inception + Elysium + Social Ink",
@@ -660,7 +752,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1873126/concierto-benefico-2026",
     "nota": "Concierto Benéfico 2026, Territorio de Zaguates (Inner Sun presenta); hora 16:00 según póster oficial (GAM dice 10:00, erróneo); se reciben donaciones de alimento sellado para perros y dinero al 8387 5130.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Voices of Faith: Jamie Rowe + Guardian + Bloodgood (rock cristiano)",
@@ -675,7 +769,9 @@
     "entradas": "Concierto público de rock/metal cristiano.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Diffuse Horizons En Concierto",
@@ -688,7 +784,9 @@
     "region": "San José",
     "fuente": "https://www.gamcultural.com/cr/events/1855018/diffuse-horizons-en-concierto",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Overlord",
@@ -702,7 +800,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Death November: Almare + Another Front + Artes Oscuras + Hazze",
@@ -716,7 +816,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bad Moon (tributo a Creedence Clearwater Revival)",
@@ -730,7 +832,9 @@
     "fuente": "https://www.facebook.com/badmooncr/posts/pfbid0uLc8LrQg7KJXxpoFLV1H8irN1h7rbspSvbLEYRabuQojCpSdciv9ghecZAs4bwZ2l",
     "nota": "Hora y cover confirmados por el póster oficial de la banda (FB 24 nov): sáb 28 nov 8:00 PM, ₡3.000, reservas 8814 1791. Antes en la cartelera: 'Por confirmar' sin cover.",
     "categoria": "Rock y Metal",
-    "provincia": "Heredia"
+    "provincia": "Heredia",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Eclipse y Demolition Lovers presenta 20 aniversario de Black Parade (tributo a My Chemical Romance)",
@@ -744,7 +848,9 @@
     "nota": "Tributo en vivo. Hora 20:00 según patrón GAM Cultural (ficha 2026-11-29T02:00).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Fireplace — Tributo a Arctic Monkeys & The Strokes",
@@ -759,7 +865,9 @@
     "nota": "Tributo en vivo a Arctic Monkeys & The Strokes; entradas por Tiquete Box",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Las Tortugas (Rock Clásico)",
@@ -774,7 +882,9 @@
     "nota": "Hora confirmada 8:00 PM por el póster oficial de la banda (FB 31 oct / IG 4 nov) y la agenda semanal de Jazz Café (IG 23 nov: 'Tortugas Gas Rock Clásico' 8:00 PM). Cover ₡8.500 por Tiquete Box según el póster (antes ₡8.000 en la cartelera). GAM contradice: ficha 14:00 pero descripción 8:00 PM — se toma el póster oficial, igual que el Concierto Benéfico (GAM decía 10:00, póster oficial 4:00 PM). WhatsApp info 8496 8111.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mustang65 18 Aniversario",
@@ -789,7 +899,9 @@
     "nota": "18 aniversario; tributo a Pearl Jam.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Malpaís",
@@ -803,7 +915,9 @@
     "nota": "Concierto gratuito de encendido navideño de la Municipalidad de Grecia",
     "region": "Alajuela",
     "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
+    "provincia": "Alajuela",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Brutal Voltage: Dunwich + Guns for Lola",
@@ -817,7 +931,9 @@
     "region": "Heredia",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Especial de Imagine Dragons",
@@ -831,7 +947,9 @@
     "nota": "Tributo en vivo, banda de 5 músicos: Carlos Cisneros, Pablo Mesen, Ariel Arroyo, David Solano, Omar Arroyo; pop-rock/alternativo",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "El Último Ke Zierre (EUKZ)",
@@ -846,7 +964,9 @@
     "nota": "Punk en español; regreso a Pepper's Club. Puertas 18:00. +15 con adulto.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mustang65",
@@ -861,7 +981,9 @@
     "region": "Alajuela",
     "categoria": "Rock y Metal",
     "provincia": "Alajuela",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Castros",
@@ -876,7 +998,9 @@
     "nota": "Indie Music Night; con Emma Brott y Hierba Mala Social Cult; se piden víveres o juguetes para donar.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Voltaje + Liberacion Punk + Dosis DK (Ruido por Sonrisas)",
@@ -892,7 +1016,9 @@
     "region": "Cartago",
     "categoria": "Rock y Metal",
     "provincia": "Cartago",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "D'Classics — Hola Juventud en Concierto",
@@ -906,7 +1032,9 @@
     "nota": "Homenaje en vivo a Hola Juventud, clásicos de los 60–80. Preventa ₡10.000/₡12.000; día del evento ₡13.000. Cupo limitado, una sola función.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Stone Dive — Tributo a Red Hot Chili Peppers",
@@ -920,7 +1048,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Askatasuna (24 aniversario)",
@@ -935,7 +1065,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Golpe Bajo 10° Aniversario",
@@ -949,7 +1081,9 @@
     "fuente": "https://www.teletica.com/entretenimiento/golpe-bajo-celebrara-sus-10-anos-con-un-concierto_421751",
     "nota": "10° aniversario; con Sobre Tormentas, Sin Caer y Overseas; DJ set de Feeling This solo en el after party; preventa ₡6.000 / día ₡8.000.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "A Night Like This: Tributo a The Cure",
@@ -963,7 +1097,9 @@
     "nota": "Homenaje a The Cure (post-punk / rock alternativo).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ALT NATION (Carter's: Arctic Monkeys, The Strokes, Foo Fighters, The Killers, Incubus, Muse)",
@@ -977,7 +1113,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1870558/alt-nation",
     "entradas": "Venta en Tiquetebox",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Endemia + Bihotza + Vendaval",
@@ -992,7 +1130,9 @@
     "entradas": "Punk rock tico (Endemia) + punk español (Bihotza) + Vendaval + DJ Six. Entradas: La Tiquetera CR / SINPE 8308-6619.",
     "nota": "Punk rock tico (Endemia) + punk español (Bihotza) + Vendaval + DJ Six. Entradas: La Tiquetera CR / SINPE 8308-6619.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "INNER SUN x My Sweet Agony",
@@ -1007,7 +1147,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Glorious Bastards — Rock Navidad '26",
@@ -1021,7 +1163,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Dave Matthews Band (tributo, The Central Park Concert)",
@@ -1035,7 +1179,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1867939/dave-matthews-band",
     "entradas": "Venta en Tiquetebox",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Navidarks: Navidarks + In Front To Doom + D.H.A.R.M.A + The Skarlatas",
@@ -1049,7 +1195,9 @@
     "region": "Heredia",
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "La Experiencia — Tributo a Queen",
@@ -1063,7 +1211,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "NOX Melodiam",
@@ -1077,7 +1227,9 @@
     "nota": "Sábado de Rock (gratis, al aire libre): NOX Melodiam + Banda Pesacabal + Descafeinados + Contratempo.",
     "region": "Cartago",
     "categoria": "Rock y Metal",
-    "provincia": "Cartago"
+    "provincia": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Core Collapse Festival: Everlasting Brutality + Voice of Vultures + Heresy + Eye of Fate + Terminal Force + Ablaze The Embers + Eris Devotion + Shadeborn",
@@ -1092,7 +1244,9 @@
     "nota": "8 bandas metalcore/deathcore en vivo. Puertas 2:00 PM, inicia 3:00 PM. Confirmado por el flyer oficial y maetickets.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grecia Metal Fest: Death Invocation + God Misanthropy XX + Dead Planet + Trenches of Hadal + Demencia",
@@ -1106,7 +1260,9 @@
     "nota": "Sexta banda del cartel con logo poco legible (posible 'Hydabku' según un flyer).",
     "region": "Alajuela",
     "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
+    "provincia": "Alajuela",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mimayato + Cuarteto de Cuerdas",
@@ -1120,7 +1276,9 @@
     "nota": "Presenta su primer álbum en vivo; dúo Abel Guier (bajo eléctrico) + Alberto Moreno (contrabajo) con cuarteto de cuerdas; entradas en Tiquetebox; presentado por Rock Fest",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "RITUAL LUNAR DEL ROCK III: Laberinto de Reyes + Inkharma + mantis + Morfinx",
@@ -1135,7 +1293,9 @@
     "nota": "Una noche de tarot, magia y metal; organiza LDR Metalhood House.",
     "entradas": "Reservas 8657-4626",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Sad Lunatics + Soft Damage",
@@ -1150,7 +1310,9 @@
     "nota": "Cierre de año de The Sad Lunatics; rock gótico/alternativo, Soft Damage darkwave/industrial; music programmer Chris Void; invita ONR Studio.",
     "entradas": "Entradas por Sinpe con DNR Studio (62269867)",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Chivo del Juguete: Finados + Tony Delgado + Sweet Complex + Leunamme Zenemij",
@@ -1164,7 +1326,9 @@
     "region": "Heredia",
     "nota": "Colecta benéfica de juguetes.",
     "categoria": "Rock y Metal",
-    "provincia": "Heredia"
+    "provincia": "Heredia",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Flashback Rock Show — 80s vs. 90s",
@@ -1178,7 +1342,9 @@
     "nota": "Éxitos 80s vs. 90s; entradas en Starticket",
     "region": "Cartago",
     "categoria": "Rock y Metal",
-    "provincia": "Cartago"
+    "provincia": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Krampus Revenge: Los Perfect Strangers",
@@ -1191,7 +1357,9 @@
     "direccion_display": "Bar Rock Reflexiones, Santiago, San Rafael, Heredia",
     "region": "Heredia",
     "categoria": "Rock y Metal",
-    "provincia": "Heredia"
+    "provincia": "Heredia",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Vinilo 24",
@@ -1204,7 +1372,9 @@
     "direccion_display": "La Pista Classics, 75 m oeste de la Clínica Carlos Durán, Zapote, San José",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "El Nervio — Especial a Caifanes",
@@ -1218,7 +1388,9 @@
     "nota": "Tributo en vivo a Caifanes + hits de rock en español; reservas 8484-9035",
     "region": "Heredia",
     "categoria": "Rock y Metal",
-    "provincia": "Heredia"
+    "provincia": "Heredia",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mimayato + Cuarteto de Cuerdas",
@@ -1232,7 +1404,9 @@
     "nota": "Presenta su primer álbum en vivo; dúo Abel Guier (bajo eléctrico) + Alberto Moreno (contrabajo) con cuarteto de cuerdas; entradas en Tiquetebox; presentado por Rock Fest",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "El Rito — Especial Soda Stereo",
@@ -1247,7 +1421,9 @@
     "entradas": "Reservas por WhatsApp: 8404-2923.",
     "nota": "Especial a Soda Stereo por El Rito CR (promotor del evento en GAM). Reservas WhatsApp 8404-2923.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Liverpool — La leyenda del Rock",
@@ -1262,7 +1438,9 @@
     "nota": "Tributo rock en vivo: Álvaro Sibaja, Jacinto Acuña, Erick Nassar, Alberto Choto, Marco Chinchilla. Reservas 88210938.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bad Moon (tributo a Creedence Clearwater Revival)",
@@ -1275,7 +1453,9 @@
     "region": "Alajuela",
     "fuente": "flyers/badmoon-tour.jpg",
     "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
+    "provincia": "Alajuela",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Navidad Metal Fest: Moikano + Gorilla Fun + Salt",
@@ -1289,7 +1469,9 @@
     "nota": "Hora según el póster oficial de la banda: 1:00 PM; Bandsintown indica 3:00 PM. Rock en vivo. Festival de Pactum Producciones; entrada ₡1.000 + juguete sin envolver (no bélico).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "UFO 30 años: UFO + Seka + El Guato + Tropa 56 + Wise Up + Deznuke + Endemia + Bastardos Oi! + Mala Fama",
@@ -1303,7 +1485,9 @@
     "nota": "El Chopo Tico presenta: 30 años de UFO (punk tico), 15:00-22:00. UFO + Seka + El Guato + Tropa 56 + Wise Up + Deznuke + Endemia + Bastardos Oi! + Mala Fama en vivo. Fuentes: Gamma Digital 4-nov-2026 y Bandsintown.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Calibre 40 (Rock Pop 80's 90's)",
@@ -1317,7 +1501,9 @@
     "nota": "Tarde de Rock en vivo, clásicos rock-pop 80s/90s. Confirmado 5-dic por re-lectura del carrusel 'Afiches CHIVOS DICIEMBRE 2026' de Chivos Ticos (facebook-cli post read): flyer legible con fecha, hora, cover y contactos de la banda (FB calibre40cr, calibre40music@gmail.com). Precedente publicado: Vinilo 24.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "KREATOR y DIMMU BORGIR — The Grand Karmageddon",
@@ -1331,7 +1517,9 @@
     "fuente": "https://eleven-to.com/product/kreator-y-dimmu-borgir-the-grand-karmageddon/",
     "entradas": "Fecha única en Centroamérica. Apertura de puertas 18:00.",
     "categoria": "Rock y Metal",
-    "provincia": "Heredia"
+    "provincia": "Heredia",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Scream for me Mundoloco!! (Especial Iron Maiden — World Slavery Tour)",
@@ -1346,7 +1534,9 @@
     "entradas": "Venta en Tiquetebox",
     "nota": "Tributo Iron Maiden — World Slavery Tour. Corrección 2026-11-29: el flyer oficial dice 8:30 PM (GAM Cultural marcaba 14:30 por error); early bird ₡6.565, diciembre ₡8.565, 2x ₡15.000, puerta ₡10.000.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Tributo a BUNBURY (Secuencia)",
@@ -1360,7 +1550,9 @@
     "nota": "Último show de Secuencia del año 2026, Nuevas Mutaciones Tour 2026. Entradas por WhatsApp (wa.link/77z99h).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Señor Loop — «La Leña Que Prende Madera»",
@@ -1374,7 +1566,9 @@
     "nota": "Rock alternativo/indie en vivo (Panamá); Fase 2 en La Tiquetera CR; VIP y Fase 1 agotadas",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Adiós Cometa + RosaViolento + SRUF",
@@ -1389,7 +1583,9 @@
     "entradas": "Tiquetebox: https://www.tiquetebox.app/e/adios_cometa_en_el_stein_room",
     "nota": "GAM muestra 13:00 pero el póster oficial dice 19:00; se publica 19:00.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Diesel Rock — «Appetite for Rock» (tributo a Guns N' Roses)",
@@ -1403,7 +1599,9 @@
     "nota": "Reservas por teléfono",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "CATARSIS",
@@ -1418,7 +1616,9 @@
     "nota": "Canciones originales y éxitos del rock en español.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Rock Chivos CR (Tributo a Zoé)",
@@ -1431,7 +1631,9 @@
     "hora": "21:00",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Tributo a Tool & A Perfect Circle",
@@ -1445,7 +1647,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1777199/pop-hits",
     "nota": "Por Sweet Insanity; entradas en tiquetebox.app.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "UNIDOS POR UN AMIGO: Punto de Quiebre + Impaciencia + Voltaje + Advertencia + Los Buitres + The Ketos",
@@ -1459,7 +1663,9 @@
     "fuente": "https://www.instagram.com/p/DgAmH3cpKEi/",
     "nota": "Chivo solidario: beneficio para Ángel (batería para silla de ruedas). Corralillo es zona rural de Cartago, dentro del radio de búsqueda (30 millas de San José).",
     "categoria": "Rock y Metal",
-    "provincia": "Cartago"
+    "provincia": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ACERO - Heavy Metal Costa Rica",
@@ -1473,7 +1679,9 @@
     "fuente": "https://www.bandsintown.com/es/e/109097679-acero-heavy-metal-costa-rica-at-esquina-rock-bar",
     "nota": "Chivo del Clan Agotaras. Heavy metal costarricense en vivo.",
     "categoria": "Rock y Metal",
-    "provincia": "Heredia"
+    "provincia": "Heredia",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "BLACK SABBATH & OZZY OSBOURNE — THE LEGACY",
@@ -1487,7 +1695,9 @@
     "nota": "Tributo en vivo. Hora 20:00 según patrón GAM Cultural (ficha 2026-12-13T02:00).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Moldo",
@@ -1503,7 +1713,9 @@
     "nota": "Moldo Solo Show en su aniversario (Bandsintown)",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Red Apple Cvlt + RODYA — Pre-lanzamiento EP \"On The Seventh Day (I destroyed it)\"",
@@ -1516,7 +1728,9 @@
     "direccion_display": "El Sótano, Amón Solar, Barrio Amón, San José",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Senda'91 — Tributo a Héroes del Silencio",
@@ -1529,7 +1743,9 @@
     "hora": "20:30",
     "region": "Cartago",
     "categoria": "Rock y Metal",
-    "provincia": "Cartago"
+    "provincia": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gorilla Fun",
@@ -1544,7 +1760,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Tributo a Nirvana (Nevermind)",
@@ -1558,7 +1776,9 @@
     "region": "Cartago",
     "nota": "El flyer no nombra a la banda ejecutante.",
     "categoria": "Rock y Metal",
-    "provincia": "Cartago"
+    "provincia": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Whitecross & MKL — Noche especial",
@@ -1572,7 +1792,9 @@
     "nota": "Metal y Fe: cierre de año, Whitecross + MKL en concierto; entrada por confirmar ('Pronto mas información'). Show distinto del Whitecross & MKL del 20-dic en el mismo auditorio.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Riff and Toys: Rotten Layer + Suplicio + Neurosis + Desorden",
@@ -1586,7 +1808,9 @@
     "region": "Alajuela",
     "nota": "3ra edición; benéfico para niños de escasos recursos.",
     "categoria": "Rock y Metal",
-    "provincia": "Alajuela"
+    "provincia": "Alajuela",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "CHIVO EN BENEFICIO AL STARVIEW: Zor Maria Riot + Inviernø + Jug Bundish + Amäth + Buenaire + Enemigos del Crimen",
@@ -1600,7 +1824,9 @@
     "fuente": "https://www.facebook.com/JugBundish/posts/pfbid0zZTJ8KSdRjUE8jW2yMaWLYUvfcVxBZEcHrsxJqimASjFDACEtZYY3EiJH63C1DKcl",
     "nota": "Chivo solidario: el 100% de lo recaudado y donaciones adicionales van a la reconstrucción de Bar Starview tras el incendio del 28-nov. Seis bandas punk/hardcore en vivo.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Clínica de Guitarra Rex Carroll + Jam",
@@ -1614,7 +1840,9 @@
     "fuente": "https://www.facebook.com/events/1763833128370744/",
     "nota": "Clínica de guitarra con Rex Carroll (Whitecross) seguida de jam en vivo con Rex Carroll, Alberto Chaves y Allan Murillo \"Kalay\". Entrada incluye refresco, hamburguesa y choripán, BBQ después. Cupo limitado, entradas WhatsApp 8813-4040, traducción inglés-español.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Centro Sónico III: ALTURAS + Nomeolvides + Maldito DeLorean",
@@ -1629,7 +1857,9 @@
     "nota": "Tercera edición de Centro Sónico: rock alternativo (shoegaze/dream pop/post-rock) en vivo. Reservaciones 8707-5747.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Tributo a Soda Stereo y Cerati",
@@ -1644,7 +1874,9 @@
     "nota": "Agenda semanal de El Muro (15-20 dic): concierto tributo a Soda Stereo y Cerati, 50 m norte del Parque Morazán. La fuente no nombra la banda tributo.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Malpaís — Concierto de Navidad y Fin de Año",
@@ -1658,7 +1890,9 @@
     "nota": "Entradas en mistickets.com. Puertas 6:00 pm; Malpaís sube al escenario a las 8:00 pm.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "MACUA FEST 506: Demencia + Fumigador + Malak + Dead Planet",
@@ -1671,7 +1905,9 @@
     "hora": "19:00",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mentados (Fiesta Navideña)",
@@ -1685,7 +1921,9 @@
     "nota": "Fiesta Navideña con Ara Macao como artista invitado. Entradas en latiqueteracr.com.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Las Tortugas — Navidad Rockera",
@@ -1700,7 +1938,9 @@
     "nota": "Rock clásico en vivo, Navidad Rockera. Reserva al 8342-9214.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "MarAdentro — Tributo a Héroes del Silencio",
@@ -1714,7 +1954,9 @@
     "fuente": "https://www.facebook.com/maradentrocr/posts/pfbid02SksmNbhvXf9wsJfhZNwwqKgGGuBLWNc3opxQjfXYGnvGLyUnxGGaauE7HKcNNPoBl",
     "nota": "Mega Chivo Navideño, 3 horas dedicadas a Héroes del Silencio; reservas SINPE 8332-8255.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Senda'91 — Especial Bunbury & Héroes del Silencio",
@@ -1727,7 +1969,9 @@
     "hora": "21:00",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Stereo Fest: Joaquín Barquero + Nájera Music + Nandez + Overlord + Inception + Kay-Man",
@@ -1742,7 +1986,9 @@
     "nota": "Toda la tarde desde las 14:30; Joaquín Barquero abre; Overlord anuncia su set a las 16:00. Corrección 2026-11-29: el flyer oficial (26-nov) y el póster de Overlord confirman a Overlord en lugar de Overdose, que aparecía en el video inicial.",
     "entradas": "Venta en ticketmanagerapp.com",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Whitecross & MKL",
@@ -1757,7 +2003,9 @@
     "nota": "Metal cristiano en vivo, concierto público abierto (Metal y Fe presenta). Fecha corregida a 20-dic 19:00 según póster oficial del organizador (GAM aún muestra 13-dic, desactualizado); banda invitada MKI en el póster; entradas WhatsApp 8813-4040.",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "FIN DE AÑO FIESTA METALERA: Fumigador + Trenches of Hadal + Golgota + Insanity + Dead Planet",
@@ -1771,7 +2019,9 @@
     "nota": "El flyer de Trenches of Hadal en Threads lista a Boleota en lugar de Golgota; se publica con Golgota según el flyer de Fumigador y de Golgota CR.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Fire in the Room",
@@ -1786,7 +2036,9 @@
     "provincia": "Heredia",
     "fuente": "https://www.facebook.com/groups/711473409563541/permalink/2107238003320401/",
     "nota": "Banda juvenil de rock; precio por confirmar (flyer en el post)",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grupo La Nueva Nota",
@@ -1801,7 +2053,9 @@
     "provincia": "Alajuela",
     "fuente": "https://www.facebook.com/groups/1106468634055132/permalink/1863930538308934/",
     "nota": "Gran Baile de fin de Año; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "STONE DIVE — Rock de Microondas: Rock Gen 1995-2005",
@@ -1816,7 +2070,9 @@
     "nota": "Covers de rock 1995–2005 (System of a Down, Tool, Korn, Evanescence, Creed y más).",
     "entradas": "Reservas WhatsApp 6316 3139",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Los Ajenos + DJ Luyah",
@@ -1831,7 +2087,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://entrecantones.com/index.php/2026/12/14/concierto-en-playa-samara-bajara-el-telon-del-ano-2026/",
     "nota": "Coral Fest/cierre de año; DJ desde 13:00, Los Ajenos 16:00; lugar exacto y precio por confirmar; Salsa y Tropical también (a confirmar)",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "DJ Párraga",
@@ -1846,7 +2104,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Los Alpes Sonideros",
@@ -1861,7 +2121,9 @@
     "provincia": "Cartago",
     "fuente": "https://www.facebook.com/groups/427110962255211/permalink/1732299471736347/",
     "nota": "",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mortal Kumbia Trío",
@@ -1876,7 +2138,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
     "nota": "gira tropical; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "John O'Neal",
@@ -1891,7 +2155,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Pablo Prado",
@@ -1906,7 +2172,9 @@
     "provincia": "Alajuela",
     "fuente": "https://www.facebook.com/pablociroprado/posts/pfbid0296P5hCKbMa6LzUKh7txdQ4wUEqgp8bzCV2Q4tECpPfzQ7TXP1xhkj2QfJ25XALQl",
     "nota": "Especial argentino; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Ed Quesada",
@@ -1921,7 +2189,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.facebook.com/groups/564953533548940/permalink/30079575601660009/",
     "nota": "categoría y precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Jorge Jiménez",
@@ -1936,7 +2206,9 @@
     "provincia": "Cartago",
     "fuente": "https://www.facebook.com/groups/1960824824377073/permalink/2712367182556163/",
     "nota": "Show de Jorge Jiménez; precio por confirmar; grafía Jirara/Tirara por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grupo Musical Frontera CR",
@@ -1951,7 +2223,9 @@
     "provincia": "Cartago",
     "fuente": "https://www.facebook.com/reel/2184935938795441/",
     "nota": "Video del día; hora/precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Sean Paul, Blaiz Fayah, Toledo-DJP & Pure Vibez Band, Gimario, Bombocat, Keiz, Edo DJ, Ash, DJ Luyah, DJ Kalu",
@@ -1966,7 +2240,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://crhoy.com/entretenimiento/sean-paul-regresa-para-encabezar-cierre-de-ano-en-cocoland-2026/",
     "nota": "COCOLAND 2026, 15:00-02:00, +18; Reguetón y Urbano también",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "John O'Neal",
@@ -1981,7 +2257,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bryan Sanchez",
@@ -1995,7 +2273,9 @@
     "provincia": "Guanacaste",
     "categoria": "Pop",
     "fuente": "https://refugio-cr.com/eventos",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Freddy Rodríguez y Uranio",
@@ -2010,7 +2290,9 @@
     "provincia": "Cartago",
     "fuente": "https://www.facebook.com/groups/427110962255211/permalink/1732299471736347/",
     "nota": "Precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grupo Kalúa + Calle 8",
@@ -2024,7 +2306,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Fiestas de Zapote. Precio por confirmar. Búsqueda Mike 2026-12-27."
+    "nota": "Fiestas de Zapote. Precio por confirmar. Búsqueda Mike 2026-12-27.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mortal Kumbia Trío",
@@ -2039,7 +2323,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
     "nota": "gira tropical; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grupo Marfil",
@@ -2054,7 +2340,9 @@
     "provincia": "San José",
     "fuente": "https://www.facebook.com/JakamoMusic/posts/pfbid02pcway9jKmFQe297pG4s4kPXNrfUjJATe7Taz21KEiM1iKHYjotSeWgpABXrszDerl",
     "nota": "Evento en hotel, no local de catálogo; póster con grafía MAYFIL, confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Selecta Tali & DJ Chimi",
@@ -2069,7 +2357,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://nosaracalendar.com/event/noche-de-reggae-bluezone/",
     "nota": "Noche de Reggae 21:00-23:30; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "John O'Neal",
@@ -2084,7 +2374,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "D'Classics — The Last Dance 2026, Edición 80s",
@@ -2099,7 +2391,9 @@
     "categoria": "Baladas y Romántica",
     "fuente": "https://www.gamcultural.com/cr/events/1899735/the-last-dance-2026-edicion-80s-con-d-classics",
     "nota": "Música en vivo 80s.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "La Máquina del Rock",
@@ -2114,7 +2408,9 @@
     "provincia": "Cartago",
     "fuente": "https://www.facebook.com/miguel.la.maquina.del.rock/posts/pfbid02LqL86ZJf1eBZVQ5vP7ZWw73BxxD2rPTwoS7dtENa5r2xDQ3xXJbDUjpRfVYykfnLl",
     "nota": "Evento rock de despedida; hora/precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bot1ja + JP",
@@ -2129,7 +2425,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Kavvo + Gonín + El Klam",
@@ -2143,7 +2441,9 @@
     "provincia": "Alajuela",
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.facebook.com/reel/2258248458427870/",
-    "nota": "Precio del cartel por confirmar."
+    "nota": "Precio del cartel por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "John O'Neal",
@@ -2158,7 +2458,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Chelsea",
@@ -2172,7 +2474,9 @@
     "provincia": "Guanacaste",
     "categoria": "Pop",
     "fuente": "https://refugio-cr.com/eventos",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grupo RQT + DJ Chris",
@@ -2187,7 +2491,9 @@
     "provincia": "Heredia",
     "fuente": "https://event.marriott.com/sjocr-costa-rica-marriott-hotel-hacienda-belen/events/heredia/disco-glam-fiesta-de-ao-nuevo--hospedaje-31-de-diciembre",
     "nota": "Disco Glam Fiesta de Año Nuevo 19:00–03:00; evento en hotel, no local de catálogo",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Martinson",
@@ -2202,7 +2508,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.opentable.com.mx/r/gusto-beach-club-samara?corrid=47b5a878-d2fe-4e5e-ad9c-46700b401c6c&avt=eyJ2IjoyLCJtIjoxLCJwIjowLCJzIjowLCJuIjowfQ",
     "nota": "Black & White NYE desde 19:00; bebidas no incluidas según fuente; categoría a confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Tropicalísimo + Orquesta Son Mayor + Rich de Costa",
@@ -2217,7 +2525,9 @@
     "provincia": "San José",
     "fuente": "https://www.ihg.com/crowneplaza/hotels/es/es/san-jose/sjocp/hoteldetail",
     "nota": "Fiesta de Fin de Año, cena de gala; evento en hotel, no local de catálogo; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Lucho Aguilar y Alejandra Durán + DJ Shallow",
@@ -2232,7 +2542,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://beachhomecostarica.com/es/2026/12/17/christmas-2026-and-new-years-eve-in-jaco-costa-rica-where-to-eat-dance-and-celebrate/",
     "nota": "Jungle Bloom 20:00-01:00; evento en hotel/resort: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mortal Kumbia Trío",
@@ -2247,7 +2559,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
     "nota": "gira tropical; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Stefany Rivera + Héctor Grande",
@@ -2261,7 +2575,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Fiestas de Zapote. Precio por confirmar."
+    "nota": "Fiestas de Zapote. Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Deeikel, Dario, Jeremyz y Jona",
@@ -2276,7 +2592,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "La última del año; local ya en biblioteca, no contado como nuevo; categoría/precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gustavo Salazar",
@@ -2291,7 +2609,9 @@
     "provincia": "Alajuela",
     "fuente": "https://www.facebook.com/GustavoSalazar1977/posts/pfbid09XjzHTcRvXghyFZF4wvjJsb3EFMT2Y9p1dE3bvP1t2pBKM7LAmsDBjUFa3m6Ep3rl",
     "nota": "Especial bailable fin de año; restaurante de hotel, evento sí, local NO va al catálogo",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Pelo E' Gato + DJ invitado",
@@ -2306,7 +2626,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "fin de año; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Fresas Music",
@@ -2320,7 +2642,9 @@
     "provincia": "Guanacaste",
     "categoria": "Salsa y Tropical",
     "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
-    "nota": "Baile fin de año."
+    "nota": "Baile fin de año.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Cimarrona Los Cachorros de Hojancha",
@@ -2334,7 +2658,9 @@
     "provincia": "Guanacaste",
     "categoria": "Regional y Ranchera",
     "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
-    "nota": "Diana de inicio de año."
+    "nota": "Diana de inicio de año.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Pablo Sandí",
@@ -2349,7 +2675,9 @@
     "provincia": "Heredia",
     "fuente": "https://www.instagram.com/reel/Dggu3HKhrYM/",
     "nota": "Saxofón; programa diciembre-enero; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grupo 5 Son + Pimienta Negra",
@@ -2364,7 +2692,9 @@
     "provincia": "Alajuela",
     "fuente": "https://www.facebook.com/groups/762791963864454/permalink/4318583381618610/",
     "nota": "Precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "John O'Neal",
@@ -2379,7 +2709,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://monteverdeticket.com/es/eventos",
     "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Mortal Kumbia Trío",
@@ -2394,7 +2726,9 @@
     "provincia": "Puntarenas",
     "fuente": "https://www.instagram.com/p/DhLwd1ymkwl/",
     "nota": "gira tropical; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Fusión Latina",
@@ -2409,7 +2743,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.facebook.com/FUSIONLAT/posts/pfbid02R4BPnB4UFkxEEzeKtDGQdhCSgkw5wFnNB4QhnuUrYEnu7rsXigCNBVNeu2k1bCcLl",
     "nota": "noche bailable año nuevo; local ya mencionado antes, no contado como local nuevo",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "DJ Ivan CR",
@@ -2424,7 +2760,9 @@
     "provincia": "Cartago",
     "fuente": "https://www.facebook.com/groups/4205038949785824/permalink/4667562403533474/",
     "nota": "Gran Baile de Año Nuevo 2027 (Kali Eventos); también Salsa y Tropical según ficha.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Johnny Man",
@@ -2438,7 +2776,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Fiestas de Zapote. Precio por confirmar."
+    "nota": "Fiestas de Zapote. Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Temperatura Discomovil / DJ Jairo",
@@ -2453,7 +2793,9 @@
     "provincia": "San José",
     "fuente": "https://www.facebook.com/groups/1777253572427454/permalink/3812629305556527/",
     "nota": "baile de Año Nuevo; Salsa y Tropical también por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Dúo Chévere",
@@ -2468,7 +2810,9 @@
     "provincia": "San José",
     "fuente": "https://www.facebook.com/groups/899694580999705/permalink/2024994788469673/",
     "nota": "Diego Galeano + Crow Gimôn, noche de complacencias; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ZonAzul",
@@ -2483,7 +2827,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.facebook.com/ProduccionesSinLimiteCostaRica/posts/pfbid02qLLKMfhD8o4skSi61RkVnTStttr5PGNBjULVeLKyKyKh8bxucDroA9n6RmfrJ33Tl",
     "nota": "primer bailongo del año",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "DJ Cedeño",
@@ -2498,7 +2844,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Rina Vega + Gregory Cabrera",
@@ -2512,7 +2860,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Fiestas de Zapote. Precio por confirmar."
+    "nota": "Fiestas de Zapote. Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Bejuco del Amor — baile",
@@ -2526,7 +2876,9 @@
     "provincia": "Guanacaste",
     "categoria": "Salsa y Tropical",
     "fuente": "https://wecodesoftwaresloth.com/es/blog/festejos-hojancha-2026-2027-programa-oficial",
-    "nota": "Festejos Hojancha. Hora/precio por confirmar."
+    "nota": "Festejos Hojancha. Hora/precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Payasos Pata E' Buey, Cimarrona Los Independientes, Alma Jicaraleña, Las Guacaleñas, Alegría de Nuestro Pueblo y Atzel Ledezma",
@@ -2541,7 +2893,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dhajo8gCpIm/",
     "nota": "Semana Cultural Santa Cruz 2027-01-04 a 2027-01-11; nombres nuevos del cartel, día exacto por grupo y precio por confirmar. Fecha = inicio del rango, no día confirmado de cada grupo.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Fabulous Equinox Orchestra",
@@ -2556,7 +2910,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.facebook.com/adig2016/posts/pfbid03Ujux5tn9GAX71nw4KfK2SRJq88dN4P15yMdKMLfZTj9Z6FRc33EuvqPLe1hK5wJl",
     "nota": "Orquesta/big band de EE. UU.; invitan BTK Costa Rica y ADI Guayabo, rol de Municipalidad de Bagaces por confirmar; palomitas/inflables para niños.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Dirty Jack",
@@ -2570,7 +2926,9 @@
     "nota": "12vo aniversario. Género confirmado 2026-12-25: rock-grunge (GAM Cultural, evento anterior de la banda) y rock en inglés/español (Rock & Grill 2025). Banda nueva para sources.json/personas al publicar.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Chelsea & Jacob",
@@ -2585,7 +2943,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Daniel Ugalde",
@@ -2600,7 +2960,9 @@
     "provincia": "Alajuela",
     "fuente": "https://restaurantekenko.com/es/experiencias/",
     "nota": "Stand-up; precio por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Blues Dilemma",
@@ -2615,7 +2977,9 @@
     "categoria": "Jazz y Blues",
     "fuente": "https://www.gamcultural.com/cr/events/1904194",
     "nota": "",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Daniel Ugalde",
@@ -2630,7 +2994,9 @@
     "provincia": "Alajuela",
     "fuente": "https://restaurantekenko.com/es/experiencias/",
     "nota": "Stand-up; precio por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "The Heist + Zaguate + The Followers",
@@ -2644,7 +3010,9 @@
     "nota": "Chivo de rock alternativo en vivo. Puertas 19:00, cupo limitado, mayores de edad. Entradas en Starticket (https://starticket.cr/e/chivo-the-heist-zaguate-the-followers/10814).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Ariacne Trujillo & Panagiotis Andreou",
@@ -2659,7 +3027,9 @@
     "imagen": "categorias/jazz-y-blues.svg",
     "nota": "Fecha y hora verificadas en agenda GAM Cultural; precio por confirmar.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Joseph Capriati",
@@ -2674,7 +3044,9 @@
     "categoria": "Electrónica",
     "fuente": "https://starticket.cr/e/10821/terms-and-conditions",
     "nota": "3AM presenta.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Liberación Punk + Gorilla Fun",
@@ -2688,7 +3060,9 @@
     "fuente": "https://www.bandsintown.com/es/c/san-pedro-costa-rica/all-dates/genre/all-genres?free=true",
     "nota": "Punk en vivo; nueva fecha (también tocan 3-dic en LA SODA del Guarco). Gorilla Fun se suma esa noche según su póster oficial (28-nov).",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Olsen del Toro",
@@ -2703,7 +3077,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar; Noche Latina",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Aydená — España, Alma y Rumba",
@@ -2718,7 +3094,9 @@
     "categoria": "Pop",
     "fuente": "https://www.gamcultural.com/cr/events/1901382/espana-alma-y-rumba",
     "nota": "Pop con rumba flamenca y ritmos latinos; invitado El Gatillazo.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Stefany Herrera",
@@ -2732,7 +3110,9 @@
     "provincia": "San José",
     "categoria": "Regional y Ranchera",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "AWA Trío",
@@ -2747,7 +3127,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Nablo",
@@ -2762,7 +3144,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Banda Caballos Bailadores",
@@ -2776,7 +3160,9 @@
     "provincia": "Alajuela",
     "categoria": "Regional y Ranchera",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Cocofunka",
@@ -2791,7 +3177,9 @@
     "categoria": "Reggae",
     "fuente": "https://www.gamcultural.com/cr/events/1888111",
     "nota": "Varias localidades agotadas en Starticket; quedaban VIP 2do piso.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Blaze Bayley (Iron Maiden Anniversary)",
@@ -2805,7 +3193,9 @@
     "hora": "",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Son de Tikizia: Los Papás de la Salsa",
@@ -2820,7 +3210,9 @@
     "categoria": "Salsa y Tropical",
     "fuente": "https://www.gamcultural.com/cr/events/1900324",
     "nota": "",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Kevin Barboza + Deeikel — Barra Imperial",
@@ -2834,7 +3226,9 @@
     "provincia": "Alajuela",
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Santos Rock 2027",
@@ -2849,7 +3243,9 @@
     "imagen": "categorias/rock-y-metal.svg",
     "nota": "Undécima edición, 15 propuestas costarricenses, 13:00 a medianoche. Entradas en latiqueteracr.com. Tercera tanda Mike 2026-12-27.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gerardo y Los Hicsos",
@@ -2864,7 +3260,9 @@
     "categoria": "Salsa y Tropical",
     "fuente": "https://www.gamcultural.com/cr/events/1899736",
     "nota": "",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Koddy G",
@@ -2879,7 +3277,9 @@
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.gamcultural.com/cr/events/1899724/koddy-g-en-costa-rica-18",
     "nota": "+18.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Comando Tiburón + Aldo Ranks — Barra Imperial",
@@ -2894,7 +3294,9 @@
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
     "nota": "Gratis, +18, por orden de llegada. Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Kavvo + Bombocat — Barra Imperial",
@@ -2908,7 +3310,9 @@
     "provincia": "Alajuela",
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
@@ -2923,7 +3327,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Stefany Herrera",
@@ -2937,7 +3343,9 @@
     "provincia": "Puntarenas",
     "categoria": "Regional y Ranchera",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Jeff Del Castillo",
@@ -2952,7 +3360,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Fyah Red — Barra Imperial",
@@ -2966,7 +3376,9 @@
     "provincia": "Alajuela",
     "categoria": "Reggae",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-    "nota": "Dancehall. Hora por confirmar."
+    "nota": "Dancehall. Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Diego Urcola — Latido Sessions #2",
@@ -2981,7 +3393,9 @@
     "categoria": "Jazz y Blues",
     "fuente": "https://www.gamcultural.com/cr/events/1902035",
     "nota": "",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Avatar",
@@ -2996,7 +3410,9 @@
     "nota": "Confirmado por Bandsintown: Avatar (metal, Suecia) en Pepper's Club.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "El Rito — Soda Stereo: 20 años de Gira Me Verás Volver (tributo a Soda Stereo)",
@@ -3010,7 +3426,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1897700/soda-stereo-20-anos-de-gira-me-veras-volver",
     "nota": "Reservaciones WA 8404-2923",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Kevin Dúo",
@@ -3025,7 +3443,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Urubamba — Fiestas Patronales León Cortés",
@@ -3039,7 +3459,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Las Tortugas — Rock Clásico",
@@ -3053,7 +3475,9 @@
     "nota": "Rock clásico en vivo; GAM Cultural 2026-12-27, entradas en tiquetebox.app. Banda y bar ya guardados.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "María Daniela y su Sonido Lasser",
@@ -3068,7 +3492,9 @@
     "imagen": "categorias/pop.svg",
     "nota": "Electropop, mayores de edad, entradas en Eventik. Verificado en La Nación.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Karina Severino y Plancha y Más — Barra Imperial",
@@ -3082,7 +3508,9 @@
     "provincia": "Alajuela",
     "categoria": "Baladas y Romántica",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Dreamsea Sonica 2027",
@@ -3097,7 +3525,9 @@
     "imagen": "categorias/electronica.svg",
     "nota": "Día 1 de 2 (22 y 23 de enero). Roger Sanchez, Neliah Kandisha, Camilo Franco y más. Verificado en Starticket.",
     "provincia": "Guanacaste",
-    "region": "Guanacaste"
+    "region": "Guanacaste",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Evergreen Terrace",
@@ -3111,7 +3541,9 @@
     "nota": "Metalcore de Jacksonville, Florida; regresa a CR después de casi 22 años. Confirmado en Starticket (Fase 1 ₡17.050 agotada, Fase 2 ₡19.850), GAM agenda Amon Solar y Concert Archives. Entra en ventana de 60 días hoy 2026-11-23 (FIN 2027-01-22).",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Son Stylos — Fiestas Patronales León Cortés",
@@ -3125,7 +3557,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Dreamsea Sonica 2027",
@@ -3140,7 +3574,9 @@
     "imagen": "categorias/electronica.svg",
     "nota": "Día 2 de 2 (22 y 23 de enero). Verificado en Starticket.",
     "provincia": "Guanacaste",
-    "region": "Guanacaste"
+    "region": "Guanacaste",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Jecsinior Jara & Hermanos Vallejo",
@@ -3155,7 +3591,9 @@
     "imagen": "categorias/regional-y-ranchera.svg",
     "nota": "Celebrando mi cumpleaños. Fecha, hora y lugar verificados en GAM Cultural; precio por confirmar.",
     "provincia": "Cartago",
-    "region": "Cartago"
+    "region": "Cartago",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Erick Sánchez y su Orquesta",
@@ -3169,7 +3607,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://www.facebook.com/fiestassanpablo/posts/pfbid0DECQAqABZ14PBDtT75iLpjNGsKmv6ni9tec8HR8Qx7AcJ6oZ1aPNebDmzRP8uQ8Bl",
-    "nota": "Noche bailable. Precio por confirmar."
+    "nota": "Noche bailable. Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Buena Calle — Barra Imperial",
@@ -3183,7 +3623,9 @@
     "provincia": "Alajuela",
     "categoria": "Pop",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Grecia Extreme Noise",
@@ -3198,7 +3640,9 @@
     "categoria": "Rock y Metal",
     "fuente": "",
     "nota": "Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Sech + Guaynaa — Barra Imperial",
@@ -3213,7 +3657,9 @@
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
     "nota": "Gratis, +18, por orden de llegada. Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Los Cafres",
@@ -3228,7 +3674,9 @@
     "categoria": "Reggae",
     "fuente": "https://elsoldeoccidente.com/cantonales/palmares/los-cafres-ofreceran-concierto-gratuito-en-las-fiestas-de-palmares-2027/",
     "nota": "Actividad desde 14:00; hora de salida de la banda por definir.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Overlord",
@@ -3241,7 +3689,9 @@
     "hora": "16:00",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "DJ Bot1ja",
@@ -3256,7 +3706,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Último Asalto",
@@ -3270,7 +3722,9 @@
     "nota": "Oi!/street punk (Barcelona, 25+ años); abren The Agrios, Golpe de Estado y Disturbio Kallejero (flyer confirmado 14-dic); entradas en Starticket",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Hermanos Flores — Fiestas Patronales León Cortés",
@@ -3284,7 +3738,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Apocalyptica",
@@ -3298,7 +3754,9 @@
     "fuente": "https://www.bandsintown.com/es/a/2210-apocalyptica",
     "nota": "Apocalyptica Plays Metallica Vol. 2 + hits; gira LatAm; entradas eleven.to / insomnio.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gimario — Barra Imperial",
@@ -3312,7 +3770,9 @@
     "provincia": "Alajuela",
     "categoria": "Reguetón y Urbano",
     "fuente": "https://www.openradiocr.net/guaynaa-y-sech-conciertos-gratis-palmares-enero-2027/",
-    "nota": "Hora por confirmar."
+    "nota": "Hora por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Corazón Plata — Fiestas Patronales León Cortés",
@@ -3326,7 +3786,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Hellripper",
@@ -3340,7 +3802,9 @@
     "nota": "Black/speed metal (Escocia), gira Latinoamérica 2027; GAM Cultural indica 20:00 — hora por confirmar; cover por confirmar",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Los Alegrísimos — Fiestas Patronales León Cortés",
@@ -3354,7 +3818,9 @@
     "provincia": "San José",
     "categoria": "Salsa y Tropical",
     "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar."
+    "nota": "Precio por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "DeepSoul",
@@ -3369,7 +3835,9 @@
     "categoria": "Jazz y Blues",
     "fuente": "https://www.gamcultural.com/cr/events/1883057/deepsoul",
     "nota": "Soul/R&B en vivo; categoría Jazz y Blues por cercanía.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Fatiniza",
@@ -3384,7 +3852,9 @@
     "provincia": "Guanacaste",
     "fuente": "https://www.instagram.com/p/Dg57Q2slMfF/",
     "nota": "programación Manta dic/ene; sesiones 17:00-20:00 según cartel (31 dic 17:00-01:00); precio y categoría exacta por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Gorilla Fun (showcase acústico)",
@@ -3398,7 +3868,9 @@
     "nota": "Showcase acústico en vivo, según el póster oficial de la banda.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "MTV Unplugged: Una noche para revivir los 90's",
@@ -3413,7 +3885,9 @@
     "nota": "Tributo en vivo a los 90: Nirvana, Alice in Chains, Pearl Jam, The Cranberries, Alanis Morissette, Stone Temple Pilots. Músicos: Jimena Bermúdez, Luis Bermúdez, Javier Chaves, Beto Durán, José Pérez, Juan Manuel Rodríguez Orozco y Ari Lotringer. Produce Bermúdez Entertainment.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Simón Avilés",
@@ -3427,7 +3901,9 @@
     "provincia": "San José",
     "categoria": "Pop",
     "fuente": "https://www.instagram.com/p/Dha3YZUEdxH/",
-    "nota": "Puertas 19:00. Género por confirmar."
+    "nota": "Puertas 19:00. Género por confirmar.",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Ale Fernández",
@@ -3442,7 +3918,9 @@
     "provincia": "Heredia",
     "fuente": "https://siguememagazine.com/nota/level-up-2027-heredia-dejar-la-pasividad",
     "nota": "Level Up 2027; hora y precio por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Plancha Live",
@@ -3457,7 +3935,9 @@
     "categoria": "Baladas y Romántica",
     "fuente": "https://www.gamcultural.com/cr/events/1901486",
     "nota": "",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Abomination Fest",
@@ -3472,7 +3952,9 @@
     "imagen": "categorias/rock-y-metal.svg",
     "nota": "Confirmado por Mike, tercera tanda 2026-12-27; hora y precio por confirmar.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Ale Fernández",
@@ -3487,7 +3969,9 @@
     "provincia": "Heredia",
     "fuente": "https://siguememagazine.com/nota/level-up-2027-heredia-dejar-la-pasividad",
     "nota": "Level Up 2027; hora y precio por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Concierto de Verano: Los Ajenos + Mariana + Armando + DJ Luyah",
@@ -3502,7 +3986,9 @@
     "categoria": "Salsa y Tropical",
     "fuente": "",
     "nota": "Pop/tropical. Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Rumba Jam + Jimmy Bosch",
@@ -3517,7 +4003,9 @@
     "categoria": "Salsa y Tropical",
     "fuente": "",
     "nota": "Fuente: Facebook, búsqueda de Mike 2026-12-27. Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Shakira",
@@ -3532,7 +4020,9 @@
     "categoria": "Pop",
     "fuente": "https://www.gamcultural.com/cr/events/1904632",
     "nota": "Hora por confirmar (Publitickets 19:00, permiso 20:00).",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Weedny Wax",
@@ -3547,7 +4037,9 @@
     "provincia": "Alajuela",
     "fuente": "https://restaurantekenko.com/es/experiencias/",
     "nota": "Comedia y música en vivo; precio por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Joshua Aaron & Yaron Cherniak",
@@ -3562,7 +4054,9 @@
     "provincia": "San José",
     "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid02gph42Z6siZPMFLdMdkah6ysvRPPqu5evAidpyqVGicCMJ2WHFvPaqERvLwidVZDMl&id=61597089304464",
     "nota": "Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Shakira",
@@ -3577,7 +4071,9 @@
     "categoria": "Pop",
     "fuente": "https://www.gamcultural.com/cr/events/1904632",
     "nota": "Fecha agotada según prensa. Hora por confirmar.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Lebanon Hanover + SOFT VEIN",
@@ -3592,7 +4088,9 @@
     "region": "San José",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "REFORMA PROTESTANTE — Punk Rock",
@@ -3606,7 +4104,9 @@
     "nota": "Punk rock en vivo, serie Metal y Fe; entrada gratis.",
     "region": "San José",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Ha*Ash",
@@ -3621,7 +4121,9 @@
     "categoria": "Pop",
     "fuente": "https://events.lat/blog/conciertos-costa-rica-2027-calendario-mes-a-mes",
     "nota": "Entradas en eticket.cr.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ECHOES THROUGH TIME — Homenaje a Pink Floyd",
@@ -3635,7 +4137,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1903766/show-inmersivo-homenaje-a-pink-floyd-echoes-through-time",
     "nota": "Show inmersivo homenaje a Pink Floyd; verificado en GAM Cultural por Mike 2026-12-27.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Ska Day Festival 2027",
@@ -3650,7 +4154,9 @@
     "imagen": "categorias/reggae.svg",
     "nota": "4ta edición de Ska Day Festival. Verificado en GAM Cultural.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
@@ -3665,7 +4171,9 @@
     "nota": "Primera vez en Costa Rica. Apertura de puertas 18:00. Detectado en corrida 2026-12-12; pendiente de publicar (ver log).",
     "categoria": "Rock y Metal",
     "provincia": "San José",
-    "imagen": "categorias/rock-y-metal.svg"
+    "imagen": "categorias/rock-y-metal.svg",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "BRAGOLIN + CARRELLEE",
@@ -3680,7 +4188,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1878390/bragolin-carrellee",
     "nota": "Darkwave/post-punk. GAM Cultural: preventa ₡12.000 (texto hasta 30 de septiembre, verificar precio actual), 20:00; Bandsintown 19:00, hora por confirmar. Sin póster oficial; imagen de categoría.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "elrow — Hallucinarium",
@@ -3695,7 +4205,9 @@
     "categoria": "Electrónica",
     "fuente": "https://events.lat/blog/conciertos-costa-rica-2027-calendario-mes-a-mes",
     "nota": "18:00 a 6:00, +18. Entradas en Publitickets.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Carlos Vives y Juanes",
@@ -3710,7 +4222,9 @@
     "categoria": "Pop",
     "fuente": "https://observador.cr/carlos-vives-y-juanes-juntos-en-costa-rica-ambos-cantaran-en-febrero-del-2027-con-entradas-desde-36-000/",
     "nota": "Hora por confirmar. Entradas en eticket.cr, +18.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Rosana",
@@ -3725,7 +4239,9 @@
     "categoria": "Baladas y Romántica",
     "fuente": "https://observador.cr/rosana-regresa-a-costa-rica-para-celebrar-30-anos-de-lunas-rotas-vea-precios-de-las-entradas/",
     "nota": "Entradas en eticket.cr.",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Lo mejor de Toto & Journey",
@@ -3740,7 +4256,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1900676/lo-mejor-de-toto-journey",
     "nota": "Verificado en GAM Cultural por Mike 2026-12-27; sin póster oficial.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Anastasia El Musical",
@@ -3755,7 +4273,9 @@
     "provincia": "San José",
     "fuente": "https://www.instagram.com/p/DhbYBYPjBla/",
     "nota": "Precio por confirmar; conflicto de inicio entre pósters (19 vs 20 feb), verificar. Venta miboleteria.org según póster.",
-    "entradas": "miboleteria.org (según póster, verificar)"
+    "entradas": "miboleteria.org (según póster, verificar)",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Alika + Ojo de Buey",
@@ -3770,7 +4290,9 @@
     "imagen": "categorias/reggae.svg",
     "nota": "ALIKA por primera vez en Costa Rica 2027-02-19 20:00 según GAM Cultural, con Ojo de Buey según Mike; precio por confirmar.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Anastasia El Musical",
@@ -3785,7 +4307,9 @@
     "provincia": "San José",
     "fuente": "https://www.instagram.com/p/DhbYBYPjBla/",
     "nota": "Precio por confirmar. Venta miboleteria.org según póster.",
-    "entradas": "miboleteria.org (según póster, verificar)"
+    "entradas": "miboleteria.org (según póster, verificar)",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
@@ -3799,7 +4323,9 @@
     "fuente": "https://www.gamcultural.com/cr/events/1894106/all-about-rock-nuestro-10-aniversario",
     "nota": "10 aniversario de Carters; clásicos del rock en vivo (Beatles, Guns N' Roses, AC/DC, Queen, Led Zeppelin y más). Entró en ventana el 2026-12-22.",
     "categoria": "Rock y Metal",
-    "provincia": "San José"
+    "provincia": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Anastasia El Musical",
@@ -3814,7 +4340,9 @@
     "provincia": "San José",
     "fuente": "https://www.instagram.com/p/DhbYBYPjBla/",
     "nota": "Precio por confirmar; funciones 27/28 feb fuera de ventana. Venta miboleteria.org según póster.",
-    "entradas": "miboleteria.org (según póster, verificar)"
+    "entradas": "miboleteria.org (según póster, verificar)",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Boy With Apple + Tomates En Verano",
@@ -3829,7 +4357,9 @@
     "imagen": "categorias/pop.svg",
     "nota": "Dream pop/shoegaze, gira latinoamericana; hora según GAM Cultural, precio por confirmar.",
     "provincia": "San José",
-    "region": "San José"
+    "region": "San José",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   },
   {
     "banda": "Weedny Wax",
@@ -3844,6 +4374,8 @@
     "provincia": "Alajuela",
     "fuente": "https://restaurantekenko.com/es/kenko-ciudad-quesada/",
     "nota": "Comedia y música en vivo; precio por confirmar",
-    "entradas": ""
+    "entradas": "",
+    "logo_banda": "",
+    "logo_banda_fuente": ""
   }
 ]

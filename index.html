@@ -160,6 +160,23 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
 .bar-head{display:flex;gap:1rem;align-items:center}
 .monograma{width:3.4rem;height:3.4rem;border-radius:var(--r-lg);display:grid;place-items:center;font-weight:900;font-size:1.25rem;flex:none;color:#14100a}
 .menu-estado{font-size:.9rem;color:var(--muted)}
+/* Logos oficiales (nunca inventados): si no hay logo, placeholder honesto */
+.logo-stack{position:relative;width:3.4rem;height:3.4rem;flex:none;display:inline-block}
+.logo-stack.grande{width:4rem;height:4rem}
+.logo-stack.chico{width:2.3rem;height:2.3rem}
+.logo-stack .monograma{width:100%;height:100%}
+.logo-stack img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:var(--r-lg);padding:.25rem;border:1px solid var(--border-soft)}
+.logo-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.logo-ph small{font-size:.48rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;opacity:.75;margin-top:.22rem}
+.logo-stack.chico .logo-ph{font-size:.95rem;border-radius:var(--r-md)}
+.logo-stack.chico .logo-ph small{display:none}
+.logo-stack.chico img{border-radius:var(--r-md);padding:.12rem}
+.banda-fila{display:flex;align-items:center;gap:.65rem}
+.banda-fila h3{flex:1;min-width:0}
+.btn.mini{padding:.5rem .85rem;min-height:40px;font-size:.9rem;flex:none}
+.btn.siguiendo{background:rgba(245,184,61,.14);color:var(--accent2);border-color:rgba(245,184,61,.45)}
+.btn.siguiendo:hover{background:rgba(245,184,61,.22)}
+.sin-logo-nota{color:var(--faint);font-size:.85rem;margin:.25rem 0 0}
 .menu-estado b{color:var(--text)}
 
 /* Estados */
@@ -229,11 +246,11 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
   .rail{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:40;padding:.45rem .5rem calc(.45rem + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--border-soft);background:color-mix(in srgb,var(--bg2) 94%,transparent);backdrop-filter:blur(12px)}
   .rail .logo,.rail .pie{display:none}
   .rail nav{flex-direction:row;justify-content:space-around}
-  .navbtn{flex-direction:column;gap:.15rem;padding:.45rem .15rem;font-size:.62rem;white-space:nowrap}
+  .navbtn{flex-direction:column;gap:.15rem;padding:.45rem .05rem;font-size:.57rem;white-space:nowrap}
   .nav-larga{display:none}.nav-corta{display:inline}
   .contacto-acciones{grid-template-columns:1fr 1fr}
   .navbtn{border-radius:var(--r-md);width:auto;flex:1;align-items:center;text-align:center}
-  .navbtn .ic{width:22px;height:22px}
+  .navbtn .ic{width:20px;height:20px}
   .topbar{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem .25rem;max-width:76rem;margin:0 auto}
   .topbar .quien{color:var(--muted);font-weight:700;font-size:.9rem}
   .main{padding:.75rem 1rem calc(6.5rem + env(safe-area-inset-bottom))}
@@ -347,6 +364,7 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
       <button class="navbtn" id="nav-conciertos"><svg class="ic"><use href="#i-ticket"/></svg>Conciertos</button>
       <button class="navbtn" id="nav-bares"><svg class="ic"><use href="#i-beer"/></svg><span><span class="nav-larga">Bares y menús</span><span class="nav-corta">Bares</span></span></button>
       <button class="navbtn" id="nav-favoritos"><svg class="ic"><use href="#i-heart"/></svg>Favoritos</button>
+      <button class="navbtn" id="nav-bandas"><svg class="ic"><use href="#i-music"/></svg>Bandas</button>
       <button class="navbtn" id="nav-contacto"><svg class="ic"><use href="#i-chat"/></svg>Contacto</button>
       <button class="navbtn" id="nav-config"><svg class="ic"><use href="#i-gear"/></svg><span><span class="nav-larga">Configuración</span><span class="nav-corta">Ajustes</span></span></button>
     </nav>
@@ -377,6 +395,11 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
         <h2 class="seccion">Próximos conciertos para vos <span class="conteo" id="conteo-proximos"></span></h2>
         <div class="grid" id="grid-proximos"></div>
         <div class="vacio" id="vacio-proximos" hidden></div>
+        <div id="bloque-seguidas" hidden>
+          <h2 class="seccion">De las bandas que seguís <span class="conteo" id="conteo-seguidas-inicio"></span></h2>
+          <div class="grid" id="grid-seguidas-inicio"></div>
+          <div class="vacio" id="vacio-seguidas-inicio" hidden><b>Tus bandas no tienen conciertos próximos en cartelera</b>Cuando publiquen una fecha, aparecerá aquí.</div>
+        </div>
         <div style="display:flex;gap:.625rem;flex-wrap:wrap;margin-top:1.5rem">
           <button class="btn" id="btn-ver-conciertos">Ver todos los conciertos</button>
           <button class="btn sec" id="btn-cambiar-generos">Cambiar mis géneros</button>
@@ -444,6 +467,31 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
         </div>
       </section>
 
+      <!-- BANDAS -->
+      <section id="sec-bandas" hidden>
+        <p class="eyebrow">Tu música</p>
+        <h1 class="titulo">Bandas</h1>
+        <p class="subtitulo">Seguí a las bandas que te gustan y mirá sus próximos conciertos en un solo lugar.</p>
+        <div class="filtros">
+          <div class="fila">
+            <div class="buscador"><svg class="ic"><use href="#i-search"/></svg>
+              <input id="q-banda" type="search" placeholder="Buscar banda…" aria-label="Buscar bandas"></div>
+          </div>
+          <div class="fechas" id="filtro-bandas" role="group" aria-label="Filtrar bandas">
+            <button class="fchip sel" data-banda-filtro="">Todas</button>
+            <button class="fchip" data-banda-filtro="siguiendo">Las que sigo</button>
+            <button class="fchip" data-banda-filtro="con-fecha">Con concierto próximo</button>
+          </div>
+        </div>
+        <h2 class="seccion">Bandas que seguís <span class="conteo" id="conteo-seguidas"></span></h2>
+        <div class="grid" id="grid-seguidas"></div>
+        <div class="vacio" id="vacio-seguidas" hidden><b>Todavía no seguís ninguna banda</b>Tocá «Seguir» en una banda o en su concierto y sus próximas fechas quedarán aquí.</div>
+        <h2 class="seccion">Todas las bandas <span class="conteo" id="conteo-bandas"></span></h2>
+        <div class="grid" id="grid-bandas"></div>
+        <div class="vacio" id="vacio-bandas" hidden><b>Sin bandas con ese filtro</b>Probá con otro nombre.</div>
+        <p class="sin-logo-nota">El logo de cada banda y bar es el oficial cuando está publicado; si dice «Sin logo», todavía no lo tenemos y no se inventa ninguno.</p>
+      </section>
+
       <!-- CONTACTO -->
       <section id="sec-contacto" hidden>
         <p class="eyebrow">Bandas y bares</p>
@@ -501,6 +549,7 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
           <p id="config-favs"></p>
           <div class="acciones-col">
             <button class="btn sec" id="btn-borrar-favs">Borrar todos mis favoritos</button>
+            <button class="btn sec" id="btn-borrar-seguidos">Dejar de seguir todas las bandas</button>
           </div>
         </div>
         <div class="panel">
@@ -533,8 +582,8 @@ const GENEROS_DEF=["Rock y Metal","Pop","Reguetón y Urbano","Salsa y Tropical",
 const PROV_DEF=["San José","Alajuela","Cartago","Heredia","Guanacaste","Puntarenas","Limón"];
 const COLOR={"Rock y Metal":"#ff6b6b","Pop":"#ff8fab","Reguetón y Urbano":"#ffa94d","Salsa y Tropical":"#ffd43b","Regional y Ranchera":"#b197fc","Electrónica":"#4dd0e1","Jazz y Blues":"#f5b83d","Reggae":"#69db7c","Baladas y Romántica":"#f783ac","Cristiana y Gospel":"#ffe08a","Infantil y Familiar":"#8ce8ff","Comedia":"#ffb3e2","Karaoke":"#c3a6ff","Folclor y Tradicional":"#a8e063","Calypso":"#6ee7c8","Todos":"#f5b83d"};
 const K_USERS="drinkers_usuarios_v1",K_SESION="drinkers_sesion_v1",K_INV="drinkers_invitado_v1";
-let D=null,sec="acceso",modoAcceso="crear",sesion=null,generos=[],favs={eventos:[],bares:[]};
-let errorCarga=false,fechaFiltro="",favTab="ev",ultimoFoco=null;
+let D=null,sec="acceso",modoAcceso="crear",sesion=null,generos=[],favs={eventos:[],bares:[]},seguidos=[];
+let errorCarga=false,fechaFiltro="",favTab="ev",ultimoFoco=null,bandaFiltro="",ventanaActual=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const sinAcentos=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
@@ -562,32 +611,32 @@ async function cifrar(clave,saltHex){
 /* ---- Perfil / sesión (mismas llaves de siempre: nadie pierde su cuenta) ---- */
 function perfil(){
   if(!sesion)return null;
-  if(sesion.tipo==="invitado"){const inv=leer(K_INV,{});return{tipo:"invitado",nombre:"Invitado",generos:inv.generos||[],favs:inv.favs||{eventos:[],bares:[]}}}
+  if(sesion.tipo==="invitado"){const inv=leer(K_INV,{});return{tipo:"invitado",nombre:"Invitado",generos:inv.generos||[],favs:inv.favs||{eventos:[],bares:[]},seguidos:inv.seguidos||[]}}
   const u=leer(K_USERS,{})[sesion.correo];
-  return u?{tipo:"usuario",correo:sesion.correo,nombre:u.nombre||sesion.correo,generos:u.generos||[],favs:u.favs||{eventos:[],bares:[]}}:null;
+  return u?{tipo:"usuario",correo:sesion.correo,nombre:u.nombre||sesion.correo,generos:u.generos||[],favs:u.favs||{eventos:[],bares:[]},seguidos:u.seguidos||[]}:null;
 }
 function guardarPerfil(){
   if(!sesion)return;
-  if(sesion.tipo==="invitado"){guardar(K_INV,{generos,favs});return}
+  if(sesion.tipo==="invitado"){guardar(K_INV,{generos,favs,seguidos});return}
   const users=leer(K_USERS,{});
-  if(users[sesion.correo]){users[sesion.correo].generos=generos;users[sesion.correo].favs=favs;guardar(K_USERS,users)}
+  if(users[sesion.correo]){users[sesion.correo].generos=generos;users[sesion.correo].favs=favs;users[sesion.correo].seguidos=seguidos;guardar(K_USERS,users)}
 }
 function entrar(s){
   sesion=s;guardar(K_SESION,s);
-  const p=perfil();generos=(p&&p.generos)||[];favs=(p&&p.favs)||{eventos:[],bares:[]};
+  const p=perfil();generos=(p&&p.generos)||[];favs=(p&&p.favs)||{eventos:[],bares:[]};seguidos=(p&&p.seguidos)||[];
   ir(generos.length?"inicio":"generos");
 }
 function salir(){
-  sesion=null;generos=[];favs={eventos:[],bares:[]};localStorage.removeItem(K_SESION);
+  sesion=null;generos=[];favs={eventos:[],bares:[]};seguidos=[];localStorage.removeItem(K_SESION);
   $("in-clave").value="";cerrarVentana();ir("acceso");
 }
 function ir(s){
   sec=s;
   $("sec-acceso").hidden=s!=="acceso";
   $("sec-generos").hidden=s!=="generos";
-  const enApp=["inicio","conciertos","bares","favoritos","contacto","config"].includes(s);
+  const enApp=["inicio","conciertos","bares","favoritos","bandas","contacto","config"].includes(s);
   $("app").hidden=!enApp;
-  ["inicio","conciertos","bares","favoritos","contacto","config"].forEach(x=>{
+  ["inicio","conciertos","bares","favoritos","bandas","contacto","config"].forEach(x=>{
     $("sec-"+x).hidden=x!==s;
     $("nav-"+x).classList.toggle("sel",x===s);
     $("nav-"+x).setAttribute("aria-current",x===s?"page":"false");
@@ -607,6 +656,69 @@ const idBar=b=>slug(b.nombre||"");
 const esFavEv=e=>favs.eventos.includes(idEv(e));
 const esFavBar=b=>favs.bares.includes(idBar(b));
 const inicial=g=>(g||"D").trim().charAt(0).toUpperCase();
+/* Logo oficial o placeholder honesto: nunca se inventa un logo */
+function logoStack(nombre,logo,categoria,tam){
+  return `<span class="logo-stack ${tam||""}" title="${logo?"Logo oficial de "+esc(nombre):"Logo oficial por agregar"}"><span class="monograma logo-ph" style="background:${COLOR[categoria]||"#f5b83d"}" aria-hidden="true">${esc(inicial(nombre))}<small>Sin logo</small></span>${logo?`<img src="${esc(logo)}" alt="Logo oficial de ${esc(nombre)}" loading="lazy" onerror="this.remove()">`:""}</span>`;
+}
+const idBanda=n=>slug(n);
+const sigueBanda=n=>seguidos.includes(idBanda(n));
+function logoBandaDe(nombre,e){
+  if(e&&(e.logo_banda||e.banda_logo))return e.logo_banda||e.banda_logo;
+  const b=((D&&D.bandas)||[]).find(x=>slug(x.nombre)===slug(nombre));
+  return b?b.logo||"":"";
+}
+function botonSeguir(nombre,mini){
+  const s=sigueBanda(nombre);
+  return `<button class="btn ${mini?"mini":""} ${s?"siguiendo":"sec"}" data-seguir="${esc(nombre)}" aria-pressed="${s}" aria-label="${s?"Dejar de seguir a":"Seguir a"} ${esc(nombre)}">${s?ic("check")+"Siguiendo":ic("music")+"Seguir"}</button>`;
+}
+function alternarSeguir(nombre){
+  if(!nombre)return;
+  seguidos=sigueBanda(nombre)?seguidos.filter(x=>x!==idBanda(nombre)):seguidos.concat(idBanda(nombre));
+  guardarPerfil();
+  toast(sigueBanda(nombre)?"Ahora seguís a "+nombre:"Dejaste de seguir a "+nombre);
+  render();
+  if(!$("fondo").hidden&&ventanaActual){
+    if(ventanaActual.tipo==="ev")abrirEvento(ventanaActual.obj,true);
+    else if(ventanaActual.tipo==="bar")abrirBar(ventanaActual.obj,true);
+  }
+}
+/* Catálogo de bandas: datos (D.bandas con logo oficial) + cartelera + historial de bares */
+function bandasCatalogo(){
+  const mapa=new Map();
+  const pon=(nombre,categoria,logo)=>{
+    if(!nombre)return null;
+    const id=slug(nombre);
+    if(!mapa.has(id))mapa.set(id,{nombre,categoria:categoria||"",logo:logo||"",proximos:[]});
+    const b=mapa.get(id);
+    if(categoria&&!b.categoria)b.categoria=categoria;
+    if(logo&&!b.logo)b.logo=logo;
+    return b;
+  };
+  ((D&&D.bandas)||[]).forEach(b=>pon(b.nombre,b.categoria,b.logo));
+  ((D&&D.eventos)||[]).forEach(e=>{
+    const b=pon(bandaDe(e),e.categoria,e.logo_banda||e.banda_logo);
+    if(b&&diasHasta(e.fecha)>=0)b.proximos.push(e);
+  });
+  ((D&&D.locales)||[]).forEach(bar=>(bar.historial||[]).forEach(n=>pon(n,"","")));
+  const lista=[...mapa.values()];
+  lista.forEach(b=>b.proximos.sort((a,c)=>(a.fecha+(a.hora||"99")).localeCompare(c.fecha+(c.hora||"99"))));
+  return lista.sort((a,b)=>(b.proximos.length-a.proximos.length)||a.nombre.localeCompare(b.nombre,"es"));
+}
+function tarjetaBanda(b){
+  const prox=b.proximos[0];
+  return `<article class="card"><div class="body">
+      <div class="bar-head">
+        ${logoStack(b.nombre,b.logo,b.categoria)}
+        <div style="min-width:0"><h3>${esc(b.nombre)}</h3>${b.categoria?tagGenero(b.categoria):'<span class="genero-tag">Género por confirmar</span>'}</div>
+      </div>
+      <div class="meta">
+        ${prox?`<span>${ic("cal")}Próximo: ${esc(fechaCorta(prox.fecha))} · ${esc(hora12(prox.hora))} · ${esc(barDe(prox))}</span>`:`<span>${ic("cal")}Sin conciertos próximos en cartelera</span>`}
+        ${b.proximos.length>1?`<span>${ic("ticket")}${b.proximos.length} conciertos próximos</span>`:""}
+      </div>
+      ${b.proximos.slice(0,3).map(e=>`<button class="mini-ev" data-mini-ev="${esc(idEv(e))}" style="margin:0"><b>${esc(fechaCorta(e.fecha))} · ${esc(hora12(e.hora))}</b><br><span>${esc(barDe(e))}${provDe(e)?" · "+esc(provDe(e)):""} · ${esc(precioDe(e)||"Precio por confirmar")}</span></button>`).join("")}
+      <div class="pie">${botonSeguir(b.nombre,true)}<span class="menu-estado">${b.logo?"Logo oficial":"Sin logo todavía"}</span></div>
+    </div></article>`;
+}
 function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,2800)}
 function alternarFavEv(e){const id=idEv(e);favs.eventos=esFavEv(e)?favs.eventos.filter(x=>x!==id):favs.eventos.concat(id);guardarPerfil();toast(esFavEv(e)?"Guardado en favoritos":"Quitado de favoritos");render();if(!$("fondo").hidden)abrirEvento(e,true)}
 function alternarFavBar(b){const id=idBar(b);favs.bares=esFavBar(b)?favs.bares.filter(x=>x!==id):favs.bares.concat(id);guardarPerfil();toast(esFavBar(b)?"Bar guardado en favoritos":"Quitado de favoritos");render();if(!$("fondo").hidden)abrirBar(b,true)}
@@ -636,7 +748,7 @@ function tarjetaEvento(e){
       <button class="fav ${esFavEv(e)?"on":""}" data-fav-ev="${esc(idEv(e))}" aria-label="${esFavEv(e)?"Quitar de":"Guardar en"} favoritos" aria-pressed="${esFavEv(e)}">${ic("heart")}</button>
     </div>
     <div class="body">
-      <h3>${esc(bandaDe(e))}</h3>
+      <div class="banda-fila">${logoStack(bandaDe(e),logoBandaDe(bandaDe(e),e),e.categoria,"chico")}<h3>${esc(bandaDe(e))}</h3>${botonSeguir(bandaDe(e),true)}</div>
       <div class="meta">
         <span>${ic("cal")}${esc(fechaCorta(e.fecha))} · ${esc(hora12(e.hora))}${c&&c!=="¡HOY!"?" · "+c:""}</span>
         <span>${ic("pin")}${esc(barDe(e))}${provDe(e)?" · "+esc(provDe(e)):""}</span>
@@ -651,7 +763,7 @@ function tarjetaBar(b){
   return `<article class="card" data-bar="${esc(idBar(b))}" tabindex="0" role="button" aria-label="Ver detalle de ${esc(b.nombre)}">
     <div class="body">
       <div class="bar-head">
-        <span class="monograma" style="background:${COLOR[b.categoria]||"#f5b83d"}">${esc(inicial(b.nombre))}</span>
+        ${logoStack(b.nombre,b.logo,b.categoria)}
         <div style="min-width:0"><h3>${esc(b.nombre)}</h3>${tagGenero(b.categoria)}</div>
         <button class="fav ${esFavBar(b)?"on":""}" data-fav-bar="${esc(idBar(b))}" style="position:static;margin-left:auto;background:var(--surface2);border-color:var(--border)" aria-label="${esFavBar(b)?"Quitar de":"Guardar en"} favoritos" aria-pressed="${esFavBar(b)}">${ic("heart")}</button>
       </div>
@@ -677,7 +789,7 @@ function conectarTarjetas(el){
   if(!D||!el)return;
   el.querySelectorAll("[data-ev]").forEach(c=>{
     const e=D.eventos.find(x=>idEv(x)===c.dataset.ev);
-    c.onclick=ev=>{if(ev.target.closest("[data-fav-ev]"))return;ultimoFoco=c;abrirEvento(e)};
+    c.onclick=ev=>{if(ev.target.closest("[data-fav-ev],[data-seguir]"))return;ultimoFoco=c;abrirEvento(e)};
     c.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();ultimoFoco=c;abrirEvento(e)}};
   });
   el.querySelectorAll("[data-bar]").forEach(c=>{
@@ -687,6 +799,8 @@ function conectarTarjetas(el){
   });
   el.querySelectorAll("[data-fav-ev]").forEach(btn=>btn.onclick=ev=>{ev.stopPropagation();alternarFavEv(D.eventos.find(x=>idEv(x)===btn.dataset.favEv))});
   el.querySelectorAll("[data-fav-bar]").forEach(btn=>btn.onclick=ev=>{ev.stopPropagation();alternarFavBar(D.locales.find(x=>idBar(x)===btn.dataset.favBar))});
+  el.querySelectorAll("[data-seguir]").forEach(btn=>btn.onclick=ev=>{ev.stopPropagation();alternarSeguir(btn.dataset.seguir)});
+  el.querySelectorAll("[data-mini-ev]").forEach(btn=>btn.onclick=ev=>{ev.stopPropagation();const e=D.eventos.find(x=>idEv(x)===btn.dataset.miniEv);if(e)abrirEvento(e)});
 }
 function tarjetasGeneros(el,alTocar){
   const disp=generosDisponibles();
@@ -770,6 +884,7 @@ function descargarICS(e){
 }
 function abrirEvento(e,refrescar){
   if(!e)return;
+  ventanaActual={tipo:"ev",obj:e};
   const c=cuando(e.fecha);
   const entradasUrl=e.entradas_url||e.link_entradas||(/^https?:\/\//.test(e.entradas||"")?e.entradas:"");
   const reserva="Hola, quiero hacer una reservación para "+bandaDe(e)+" el "+fecha(e.fecha)+" a las "+hora12(e.hora)+" en "+barDe(e)+". ¿Me confirman disponibilidad, por favor? (Drinkers)";
@@ -777,7 +892,8 @@ function abrirEvento(e,refrescar){
     <img class="portada" src="${esc(imgDe(e))}" alt="Póster de ${esc(bandaDe(e))}" onerror="this.onerror=null;this.src='categorias/${slug(e.categoria||"rock-y-metal")}.svg'">
     <div class="vbody">
       ${tagGenero(e.categoria)}${c?` <span class="chip" style="margin-left:.4rem">${esc(c)}</span>`:""}
-      <h2 id="v-titulo">${esc(bandaDe(e))}</h2>
+      <div class="bar-head" style="margin-top:.6rem">${logoStack(bandaDe(e),logoBandaDe(bandaDe(e),e),e.categoria,"grande")}<h2 id="v-titulo" style="margin:0">${esc(bandaDe(e))}</h2></div>
+      ${logoBandaDe(bandaDe(e),e)?"":'<p class="sin-logo-nota">Logo oficial de la banda por agregar.</p>'}
       <div class="datos">
         ${dato("cal","Fecha",esc(fecha(e.fecha)))}
         ${dato("clock","Hora",esc(hora12(e.hora)))}
@@ -791,6 +907,7 @@ function abrirEvento(e,refrescar){
       <div class="acciones">
         ${botonReserva(telDeEvento(e),reserva)}
         <button class="btn ${esFavEv(e)?"sec":""}" id="v-fav" aria-pressed="${esFavEv(e)}">${ic("heart")}${esFavEv(e)?"En favoritos":"Guardar favorito"}</button>
+        <button class="btn ${sigueBanda(bandaDe(e))?"siguiendo":"sec"}" id="v-seguir" aria-pressed="${sigueBanda(bandaDe(e))}">${sigueBanda(bandaDe(e))?ic("check")+"Siguiendo a la banda":ic("music")+"Seguir a la banda"}</button>
         <a class="btn sec" target="_blank" rel="noopener" href="${wazeUrl(barDe(e)+", "+dirDe(e))}">${ic("nav")}Ir con Waze</a>
         <a class="btn sec" target="_blank" rel="noopener" href="${mapsUrl(dirDe(e))}">${ic("map")}Cómo llegar</a>
         <button class="btn sec" id="v-compartir">${ic("share")}Compartir</button>
@@ -800,6 +917,7 @@ function abrirEvento(e,refrescar){
       <p class="nota" style="text-align:left">«Reservar por WhatsApp» abre el chat del lugar con tu mensaje de reserva listo para enviar.</p>
     </div>`);
   $("v-fav").onclick=()=>alternarFavEv(e);
+  $("v-seguir").onclick=()=>alternarSeguir(bandaDe(e));
   $("v-compartir").onclick=()=>compartir("Drinkers: "+bandaDe(e),
     bandaDe(e)+" — "+fechaCorta(e.fecha)+" "+hora12(e.hora)+" en "+barDe(e)+(precioDe(e)?" · "+precioDe(e):"")+" · Drinkers",location.href);
   $("v-calendario").onclick=()=>descargarICS(e);
@@ -808,13 +926,14 @@ function abrirEvento(e,refrescar){
 }
 function abrirBar(b,refrescar){
   if(!b)return;
+  ventanaActual={tipo:"bar",obj:b};
   const prox=proximosEnBar(b).sort((a,c)=>a.fecha.localeCompare(c.fecha));
   const reserva="Hola "+b.nombre+", quiero hacer una reservación. ¿Me confirman disponibilidad y horarios, por favor? (Drinkers)";
   abrirVentana(`
     <div class="vbody" style="padding-top:2.5rem">
       <div class="bar-head">
-        <span class="monograma" style="background:${COLOR[b.categoria]||"#f5b83d"};width:4rem;height:4rem;font-size:1.5rem">${esc(inicial(b.nombre))}</span>
-        <div>${tagGenero(b.categoria)}<h2 id="v-titulo" style="margin:.25rem 0 0">${esc(b.nombre)}</h2></div>
+        ${logoStack(b.nombre,b.logo,b.categoria,"grande")}
+        <div>${tagGenero(b.categoria)}<h2 id="v-titulo" style="margin:.25rem 0 0">${esc(b.nombre)}</h2>${b.logo?"":'<p class="sin-logo-nota">Logo oficial del bar por agregar.</p>'}</div>
       </div>
       <div class="datos">
         ${dato("pin","Dirección",esc(b.direccion||"Dirección por confirmar"),true)}
@@ -880,6 +999,13 @@ function render(){
       conectarTarjetas($("grid-proximos"));
       $("vacio-proximos").hidden=prox.length>0;
       if(!prox.length)$("vacio-proximos").innerHTML=vacioHtml("ev");
+      const deSeguidas=D.eventos.filter(e=>sigueBanda(bandaDe(e))&&diasHasta(e.fecha)>=0)
+        .sort((a,b)=>(a.fecha+(a.hora||"99")).localeCompare(b.fecha+(b.hora||"99")));
+      $("bloque-seguidas").hidden=!seguidos.length;
+      $("conteo-seguidas-inicio").textContent=seguidos.length?"· "+seguidos.length+" banda"+(seguidos.length===1?"":"s")+" · "+deSeguidas.length+" concierto"+(deSeguidas.length===1?"":"s")+" próximo"+(deSeguidas.length===1?"":"s"):"";
+      $("grid-seguidas-inicio").innerHTML=deSeguidas.slice(0,6).map(tarjetaEvento).join("");
+      conectarTarjetas($("grid-seguidas-inicio"));
+      $("vacio-seguidas-inicio").hidden=deSeguidas.length>0;
     }else{
       $("grid-proximos").innerHTML=errorCarga?"":esqueletos(3);
       $("vacio-proximos").hidden=!errorCarga;
@@ -892,7 +1018,7 @@ function render(){
     $("config-detalle").textContent=p.tipo==="invitado"
       ?"Tus géneros y favoritos se guardan en este teléfono."
       :p.correo+" · Tu usuario, géneros y favoritos se guardan en este teléfono por ahora.";
-    $("config-favs").textContent=favs.eventos.length+" conciertos y "+favs.bares.length+" bares en favoritos.";
+    $("config-favs").textContent=favs.eventos.length+" conciertos y "+favs.bares.length+" bares en favoritos · "+seguidos.length+" banda"+(seguidos.length===1?"":"s")+" que seguís.";
     $("btn-crear-desde-invitado").hidden=p.tipo!=="invitado";
     $("btn-borrar-cuenta").hidden=p.tipo!=="usuario";
     if(D)$("config-acerca").textContent="Drinkers · Conciertos de todos los géneros en todo Costa Rica. Cartelera actualizada el "+
@@ -943,6 +1069,24 @@ function render(){
     $("vacio-fav-ev").hidden=evs.length>0;
     $("vacio-fav-bar").hidden=bs.length>0;
   }
+  if(sec==="bandas"){
+    const todas=bandasCatalogo();
+    const mias=todas.filter(b=>sigueBanda(b.nombre));
+    const q=sinAcentos($("q-banda").value);
+    let lista=todas.filter(b=>(!q||sinAcentos(b.nombre).includes(q))
+      &&(bandaFiltro!=="siguiendo"||sigueBanda(b.nombre))
+      &&(bandaFiltro!=="con-fecha"||b.proximos.length>0));
+    const total=lista.length;
+    if(!q&&bandaFiltro==="")lista=lista.slice(0,60);
+    $("conteo-seguidas").textContent=mias.length?"· "+mias.length+" banda"+(mias.length===1?"":"s"):"";
+    $("grid-seguidas").innerHTML=mias.map(tarjetaBanda).join("");
+    conectarTarjetas($("grid-seguidas"));
+    $("vacio-seguidas").hidden=mias.length>0;
+    $("conteo-bandas").textContent="· "+(lista.length<total?"mostrando "+lista.length+" de "+total+" · buscá para ver el resto":total+" banda"+(total===1?"":"s"));
+    $("grid-bandas").innerHTML=lista.map(tarjetaBanda).join("");
+    conectarTarjetas($("grid-bandas"));
+    $("vacio-bandas").hidden=lista.length>0;
+  }
 }
 /* ---- Acceso ---- */
 function modo(m){
@@ -976,7 +1120,7 @@ $("form-acceso").onsubmit=async ev=>{
       const salt=hex(crypto.getRandomValues(new Uint8Array(16)));
       const inv=leer(K_INV,{});
       users[correo]={nombre:nombre||correo.split("@")[0],salt,hash:await cifrar(clave,salt),
-        generos:inv.generos||[],favs:inv.favs||{eventos:[],bares:[]},creado:new Date().toISOString()};
+        generos:inv.generos||[],favs:inv.favs||{eventos:[],bares:[]},seguidos:inv.seguidos||[],creado:new Date().toISOString()};
       guardar(K_USERS,users);
       entrar({tipo:"usuario",correo});
     }else{
@@ -1007,11 +1151,20 @@ $("btn-borrar-cuenta").onclick=()=>{
     const users=leer(K_USERS,{});delete users[sesion.correo];guardar(K_USERS,users);salir();toast("Usuario borrado de este teléfono");
   }
 };
+$("btn-borrar-seguidos").onclick=()=>{
+  if(!seguidos.length){toast("No seguís ninguna banda todavía");return}
+  if(confirm("¿Dejar de seguir todas las bandas?")){seguidos=[];guardarPerfil();toast("Ya no seguís ninguna banda");render()}
+};
 $("fav-tab-ev").onclick=()=>{favTab="ev";render()};
 $("fav-tab-bar").onclick=()=>{favTab="bar";render()};
-["inicio","conciertos","bares","favoritos","contacto","config"].forEach(s=>$("nav-"+s).onclick=()=>ir(s));
+["inicio","conciertos","bares","favoritos","bandas","contacto","config"].forEach(s=>$("nav-"+s).onclick=()=>ir(s));
 ["prov-ev","prov-bar","genero-ev","genero-bar"].forEach(id=>$(id).onchange=render);
-["q-ev","q-bar"].forEach(id=>$(id).oninput=render);
+["q-ev","q-bar","q-banda"].forEach(id=>$(id).oninput=render);
+$("filtro-bandas").querySelectorAll(".fchip").forEach(ch=>ch.onclick=()=>{
+  bandaFiltro=ch.dataset.bandaFiltro;
+  $("filtro-bandas").querySelectorAll(".fchip").forEach(x=>x.classList.toggle("sel",x===ch));
+  render();
+});
 $("fechas-ev").querySelectorAll(".fchip").forEach(ch=>ch.onclick=()=>{
   fechaFiltro=ch.dataset.fecha;
   $("fechas-ev").querySelectorAll(".fchip").forEach(x=>x.classList.toggle("sel",x===ch));
@@ -1020,13 +1173,13 @@ $("fechas-ev").querySelectorAll(".fchip").forEach(ch=>ch.onclick=()=>{
 /* ---- Carga ---- */
 sesion=leer(K_SESION,null);
 if(sesion&&!perfil()){sesion=null;localStorage.removeItem(K_SESION)}
-if(sesion){const p=perfil();generos=p.generos||[];favs=p.favs||{eventos:[],bares:[]};ir(generos.length?"inicio":"generos")}else{ir("acceso")}
+if(sesion){const p=perfil();generos=p.generos||[];favs=p.favs||{eventos:[],bares:[]};seguidos=p.seguidos||[];ir(generos.length?"inicio":"generos")}else{ir("acceso")}
 function cargar(){
   errorCarga=false;
   fetch("data/app.json?v="+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
     d.categorias=(d.categorias&&d.categorias.length)?d.categorias:GENEROS_DEF.concat("Todos");
     d.provincias=(d.provincias&&d.provincias.length)?d.provincias:PROV_DEF;
-    d.eventos=d.eventos||[];d.locales=d.locales||[];D=d;
+    d.eventos=d.eventos||[];d.locales=d.locales||[];d.bandas=d.bandas||[];D=d;
     const extras=[...new Set([...d.eventos,...d.locales].map(provDe).filter(p=>p&&!d.provincias.includes(p)))];
     const opts='<option value="">Toda Costa Rica</option>'+d.provincias.concat(extras).map(p=>`<option>${esc(p)}</option>`).join("");
     const provEv=$("prov-ev").value,provBar=$("prov-bar").value;
