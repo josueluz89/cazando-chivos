@@ -2,7 +2,7 @@
 // - App shell: cache-first (la web abre sin conexión).
 // - app.json en vivo: network-first (cartelera fresca; copia en caché si no hay red).
 // - Afiches: stale-while-revalidate.
-const VERSION = "drinkers-v4"; // subir en cada subida web
+const VERSION = "drinkers-v5"; // subir en cada subida web
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
   "./css/base.css", "./css/layout.css", "./css/components.css",

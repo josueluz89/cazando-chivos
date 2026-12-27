@@ -222,6 +222,27 @@ document.addEventListener("click", async (ev) => {
 
 window.addEventListener("hashchange", () => { render(); main.focus({ preventScroll: true }); window.scrollTo(0, 0); });
 
+// Pantalla de carga: el brindis se ve un tiempo mínimo antes de géneros,
+// y no se va hasta que la cartelera cargó. Toque para saltarla.
+const splashStart = performance.now();
+let splashGone = false;
+function hideSplash() {
+  if (splashGone) return;
+  splashGone = true;
+  const el = document.getElementById("splash");
+  if (!el) return;
+  el.classList.add("splash-out");
+  setTimeout(() => el.remove(), 650);
+}
+document.getElementById("splash")?.addEventListener("click", hideSplash);
+async function waitSplash() {
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const minMs = reduced ? 0 : 3600;
+  const left = minMs - (performance.now() - splashStart);
+  if (left > 0) await new Promise((r) => setTimeout(r, left));
+  hideSplash();
+}
+
 async function init() {
   const state = getState();
   if (state.province) {
@@ -235,9 +256,11 @@ async function init() {
     main.innerHTML = `<div class="empty" role="alert"><p class="empty-title">No pudimos cargar la cartelera.</p>
       <p class="muted">Revisá tu conexión y recargá la página.</p>
       <p><button type="button" class="btn btn-primary" onclick="location.reload()">Recargar</button></p></div>`;
+    hideSplash();
     return;
   }
   render();
+  waitSplash();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(() => { /* PWA opcional */ });
   }
