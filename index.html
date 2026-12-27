@@ -744,13 +744,12 @@ function abrirEvento(e,refrescar){
         <button class="btn sec" id="v-compartir">${ic("share")}Compartir</button>
         <button class="btn sec" id="v-calendario">${ic("cal")}Recordatorio</button>
         ${entradasUrl?`<a class="btn ancho" target="_blank" rel="noopener" href="${esc(entradasUrl)}">${ic("ticket")}Comprar entradas</a>`:""}
-        ${e.fuente?`<a class="btn ${entradasUrl?"sec":""} ancho" target="_blank" rel="noopener" href="${esc(e.fuente)}">${ic("link")}Ver fuente oficial</a>`:""}
       </div>
       <p class="nota" style="text-align:left">«Reservar por WhatsApp» abre el chat del lugar con tu mensaje de reserva listo para enviar.</p>
     </div>`);
   $("v-fav").onclick=()=>alternarFavEv(e);
   $("v-compartir").onclick=()=>compartir("Drinkers: "+bandaDe(e),
-    bandaDe(e)+" — "+fechaCorta(e.fecha)+" "+hora12(e.hora)+" en "+barDe(e)+(precioDe(e)?" · "+precioDe(e):"")+" · Drinkers",e.fuente||location.href);
+    bandaDe(e)+" — "+fechaCorta(e.fecha)+" "+hora12(e.hora)+" en "+barDe(e)+(precioDe(e)?" · "+precioDe(e):"")+" · Drinkers",location.href);
   $("v-calendario").onclick=()=>descargarICS(e);
   const sin=$("v-reserva-sin");
   if(sin)sin.onclick=()=>toast("Este lugar no tiene WhatsApp publicado todavía");
