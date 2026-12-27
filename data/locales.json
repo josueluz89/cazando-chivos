@@ -556,12 +556,12 @@
   },
   {
     "nombre": "Clande Arte Rock",
-    "direccion": "Clande Arte Rock, San José",
+    "direccion": "Ciudad Quesada, San Carlos, Alajuela",
     "estilo": "",
     "telefono": "",
     "historial": [],
     "categoria": "Rock y Metal",
-    "provincia": "San José",
+    "provincia": "Alajuela",
     "menu": []
   },
   {
@@ -905,16 +905,6 @@
     "menu": []
   },
   {
-    "nombre": "Hotel del Sur",
-    "direccion": "Pérez Zeledón, San José",
-    "estilo": "Hotel, conciertos",
-    "historial": [],
-    "telefono": "",
-    "categoria": "Salsa y Tropical",
-    "provincia": "San José",
-    "menu": []
-  },
-  {
     "nombre": "Mood Lounge Club",
     "direccion": "Paseo Colón, San Bosco, San José",
     "estilo": "Club, música urbana",
@@ -962,6 +952,2636 @@
     "telefono": "",
     "categoria": "Electrónica",
     "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "5ta Calle Mercado Gastronómico (Quinta Calle)",
+    "direccion": "Barrio Escalante, San José",
+    "estilo": "Mercado gastronómico/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Ninot",
+    "direccion": "Barrio Escalante, San José",
+    "estilo": "Bar/restaurante música en vivo, cantautor",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Avalon La California",
+    "direccion": "Barrio La California, Distrito Carmen, San José",
+    "estilo": "Club nocturno: perreo, reggae dancehall, electrónica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reguetón y Urbano",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Concha (complejo Mercado La California)",
+    "direccion": "Barrio La California, San José",
+    "estilo": "Club nocturno reggae/dancehall",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro de la Aduana",
+    "direccion": "Calle 25, San José",
+    "estilo": "Teatro, conciertos/flamenco",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Sala Garbo",
+    "direccion": "Av. 2, Calle 26-28, Paseo Colón, San José",
+    "estilo": "Sala de cine/eventos, conciertos/proyecciones musicales",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Cine Magaly",
+    "direccion": "Calle 23, Barrio La California, San José",
+    "estilo": "Cine/sala de eventos, shows en vivo y comedia",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Comedia",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Anfiteatro Fidel Gamboa (CENAC)",
+    "direccion": "CENAC, San José",
+    "estilo": "Anfiteatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Jazz y Blues",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro 1887 (CENAC)",
+    "direccion": "Av. 3, CENAC, San José",
+    "estilo": "Teatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro de la Danza (CENAC)",
+    "direccion": "CENAC, San José",
+    "estilo": "Teatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro El Triciclo",
+    "direccion": "Calle 13A, Av. 8-10, Barrio González Lahmann, San José",
+    "estilo": "Teatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro Lucho Barahona",
+    "direccion": "Calle 11, Av. 6-8, San José",
+    "estilo": "Teatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Parque Metropolitano La Sabana — tarima detrás del Museo de Arte Costarricense",
+    "direccion": "La Sabana, San José",
+    "estilo": "Parque/tarima al aire libre",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante y Bar Danny (Bar Danny)",
+    "direccion": "Hatillo 3, altos de la Defensa Pública, San José",
+    "estilo": "Bar/restaurante bailable, trova/lounge, baile del recuerdo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Máscara Tica Bar & Restaurante",
+    "direccion": "Plaza Carolina, diagonal rotonda de la Bandera, San Pedro, Montes de Oca",
+    "estilo": "Bar/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Higuerón Ciros (Higuerón Bar)",
+    "direccion": "San Pedro, Montes de Oca",
+    "estilo": "Bar/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Einstein",
+    "direccion": "Calle de la Amargura, Calle 61, Av. 1-7, San Pedro, Montes de Oca",
+    "estilo": "Bar/club universitario",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reguetón y Urbano",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal de Cedros",
+    "direccion": "Cedros de Sabanilla, Montes de Oca",
+    "estilo": "Salón comunal/baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Ara's Bar & Restaurante",
+    "direccion": "Plaza Unión, 1 km este del Walmart de Curridabat",
+    "estilo": "Bar/restaurante música en vivo, noche de complacencias",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Rincón de Italia Trattoria",
+    "direccion": "Centro Comercial Vinti, Curridabat",
+    "estilo": "Restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Fonda Azteca (sede Momentum Pinares)",
+    "direccion": "Momentum Pinares local R09, Pinares, Curridabat",
+    "estilo": "Restaurante música en vivo, cocina mexicana",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Los Itabos (Bar Los Itabos)",
+    "direccion": "San Antonio de Escazú",
+    "estilo": "Bar/salón bailable",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Playa by Donde Jairo (La Playa Santa Ana)",
+    "direccion": "Santa Ana",
+    "estilo": "Bar/restaurante música en vivo, show variado",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Old West Restaurante & Bar",
+    "direccion": "Frente a Santa Ana Town Center, Santa Ana",
+    "estilo": "Restaurante/bar música en vivo, rock clásico",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante El Jardín",
+    "direccion": "Contiguo a la estación de bomberos, Santa Ana",
+    "estilo": "Bar/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Circo — Plaza Gastronómica",
+    "direccion": "200 m este de la Cruz Roja de Santa Ana",
+    "estilo": "Plaza gastronómica con agenda de música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Cheers Lindora",
+    "direccion": "Lindora (cantón por confirmar en fuente)",
+    "estilo": "Restaurante/bar música en vivo/shows, cadena Cheers",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "FOMO by Cheers",
+    "direccion": "Mercadito Calle 33, Barrio Escalante, San José",
+    "estilo": "Restaurante/bar música en vivo, cadena Cheers",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Don Moi / Uniespaña",
+    "direccion": "Patarrá, Desamparados",
+    "estilo": "Bar/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "El Nuevo Churris Bar (Bar Churris)",
+    "direccion": "Patarrá, junto a la piscina de Patarrá, Desamparados",
+    "estilo": "Bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro de la Villa",
+    "direccion": "Desamparados",
+    "estilo": "Teatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Parque Centenario de Guadalupe",
+    "direccion": "Guadalupe, Goicoechea",
+    "estilo": "Parque/tarima municipal, concierto bailable",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Pizza Hub Pizzería + Bar (sede Tibás)",
+    "direccion": "Cruce de Tibás y Moravia, diagonal al Auto Mercado (cantón exacto por confirmar)",
+    "estilo": "Pizzería/bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Picasso Café Bar & Restaurante Coronado",
+    "direccion": "Vázquez de Coronado",
+    "estilo": "Café/bar/restaurante música latina: salsa/merengue",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "La Villa Restaurante & Sport Bar Coronado",
+    "direccion": "Del Más x Menos Coronado 100 norte y 75 este, Vázquez de Coronado",
+    "estilo": "Restaurante/sport bar música en vivo, especial bailable",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Nuvola Restaurante",
+    "direccion": "Las Nubes de Coronado, Vázquez de Coronado",
+    "estilo": "Restaurante música en vivo, complacencias",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Mirador Rancho Samaná",
+    "direccion": "Las Nubes, Vázquez de Coronado",
+    "estilo": "Mirador/rancho restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante El Pará",
+    "direccion": "Patalillo (cantón por confirmar en fuente)",
+    "estilo": "Bar/restaurante con bailes todos los sábados",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Vino Mundo",
+    "direccion": "Ciudad Colón/Brasil de Mora, Mora",
+    "estilo": "Restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Los Pinos Sport Bar",
+    "direccion": "La Fila de Mora (póster dice Puriscal; comentarios aclaran cantón Mora — confirmar)",
+    "estilo": "Salón/sport bar bailable",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal de San Rafael de Puriscal",
+    "direccion": "San Rafael, Puriscal",
+    "estilo": "Salón comunal/baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar & Restaurante El Sesteo",
+    "direccion": "Chirraca, Acosta",
+    "estilo": "Bar/restaurante baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Salón El Imperial",
+    "direccion": "San Carlos de Tarrazú, Tarrazú",
+    "estilo": "Bar/salón de baile, festival ranchero/cumbia/popular",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Hacienda Cafetalera CoopeTarrazú (patios techados)",
+    "direccion": "San Marcos, Tarrazú",
+    "estilo": "Hacienda/finca de eventos",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Campo Ferial de CoopeDota",
+    "direccion": "Santa María de Dota, Dota",
+    "estilo": "Campo ferial",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Los Claveles",
+    "direccion": "Santa Cruz, León Cortés",
+    "estilo": "Salón de baile cumbia/bolero/bachata",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante Leo's",
+    "direccion": "San Pablo, León Cortés",
+    "estilo": "Bar/restaurante música en vivo, covers rock en inglés/español (grafía Leco's en fuente, por confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal de Santa Cruz de León Cortés",
+    "direccion": "Santa Cruz, León Cortés",
+    "estilo": "Salón comunal/baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Boat House Restaurant & Bar",
+    "direccion": "Barrio Morazán, Calle Los Almendros, San Isidro de El General, Pérez Zeledón",
+    "estilo": "Restaurante/bar, noches con música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Candombe Parrillada y Pizzería Uruguaya",
+    "direccion": "Barrio El Relleno, San Isidro del General, Pérez Zeledón",
+    "estilo": "Restaurante música en vivo todos los días según directorio (verificar vigencia)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Music's Bar (Musics Bar)",
+    "direccion": "Heredia centro, del nuevo templo Corazón de Jesús 200 m norte (otra ficha dice 200 m oeste; confirmar)",
+    "estilo": "Bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "La Cantina de Sabina Bar-Restaurante",
+    "direccion": "Heredia (zona exacta por confirmar)",
+    "estilo": "Bar/restaurante música en vivo, complacencias",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Rock Club House",
+    "direccion": "Avenida 1, Heredia",
+    "estilo": "Bar (género rock por nombre, por confirmar en fuente)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Kiosco del Parque Central de Heredia",
+    "direccion": "Parque Central, Heredia centro",
+    "estilo": "Kiosco/tarima al aire libre",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Cheers Cariari",
+    "direccion": "Centro Comercial Real Cariari local 1, Heredia",
+    "estilo": "Restaurante/bar música en vivo, cadena Cheers",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante Los Antojitos",
+    "direccion": "Paseo Las Flores, Heredia",
+    "estilo": "Restaurante música en vivo viernes y sábado según reseña (verificar vigencia)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Italia",
+    "direccion": "Santa Lucía de Barva, Barva",
+    "estilo": "Salón de baile salsa/merengue/cumbia/swing/bachata/boleros/soca",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Hacienda Barvak",
+    "direccion": "Faldas del volcán Barva (cantón por confirmar en fuente)",
+    "estilo": "Hacienda/finca de eventos, salón + picadero techado; conciertos públicos por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Salón El Montaño",
+    "direccion": "Santa Rosa, Santo Domingo",
+    "estilo": "Salón/bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "DRINKO",
+    "direccion": "Santo Domingo centro, casa histórica",
+    "estilo": "Bar/restaurante con DJ/música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Típico Copey",
+    "direccion": "San Pedro de Santa Bárbara, Santa Bárbara",
+    "estilo": "Salón de baile típico (vigencia a reconfirmar, último constatado 2025-10-12)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "El Vecino Soda Cantina",
+    "direccion": "Concepción, frente a la plaza, San Rafael",
+    "estilo": "Soda cantina/bar música en vivo, rock clásico en inglés/español",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Área 51 Restaurante",
+    "direccion": "Getsemaní, Calle La Joaquina, San Rafael",
+    "estilo": "Restaurante música en vivo latino/plancha/charanga/tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Barracos Sport Bar",
+    "direccion": "400 m oeste de la Municipalidad, San Rafael",
+    "estilo": "Sport bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Casa San Isidro Restaurante",
+    "direccion": "San Isidro de Heredia",
+    "estilo": "Restaurante/jardines música en vivo: cantantes, violín, guitarra, saxofón",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante La Floresta",
+    "direccion": "San Isidro de Heredia",
+    "estilo": "Restaurante música en vivo, flamenco",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "La Selva Restaurante",
+    "direccion": "800 m de la entrada Santa Elena hacia el peaje Ruta 32, San Isidro",
+    "estilo": "Restaurante/baile del recuerdo 70s-90s, DJ",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Il Contadino Pizzeria & Trattoria",
+    "direccion": "San Isidro de Heredia",
+    "estilo": "Pizzería/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Cheers Coyote",
+    "direccion": "Centro Comercial La Riviera, Belén",
+    "estilo": "Restaurante/bar música en vivo, cadena Cheers",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Ohana Food & Drinks (Plaza Vizcaya)",
+    "direccion": "Plaza Vizcaya, San Joaquín, Flores",
+    "estilo": "Restaurante/bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "La Paleta Amarilla",
+    "direccion": "San Joaquín, Flores",
+    "estilo": "Restaurante/bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Sala de Fiestas La Finca",
+    "direccion": "San Joaquín, Flores",
+    "estilo": "Sala de fiestas/baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Sede SAN-JOA Jazz Fest",
+    "direccion": "Avenida Kínder, portón rojo, 500 m este de la Municipalidad de Flores, San Joaquín",
+    "estilo": "Espacio al aire libre/festival de jazz",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Jazz y Blues",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Prana Bar & Restaurante",
+    "direccion": "San Pablo de Heredia",
+    "estilo": "Bar/restaurante música en vivo, agenda mensual variada",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Mi Bar (MB MiBar)",
+    "direccion": "Puerto Viejo de Sarapiquí, Sarapiquí",
+    "estilo": "Bar/tarima de fiestas",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Beer House Bananas (Bar Bananas)",
+    "direccion": "Puerto Viejo, Sarapiquí",
+    "estilo": "Bar/restaurante karaoke viernes según descripción; música en vivo por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Heredia",
+    "menu": []
+  },
+  {
+    "nombre": "Club Alianza (antiguo Club Llobet)",
+    "direccion": "Barrio San José, 200 m oeste y 50 m sur iglesia católica, carretera a La Garita, Alajuela",
+    "estilo": "Club/salón de baile campestre",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Salón La Aldea",
+    "direccion": "Fraijanes, Alajuela",
+    "estilo": "Bar/salón de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro Municipal de Alajuela",
+    "direccion": "Alajuela centro",
+    "estilo": "Teatro municipal ~220 butacas, reabierto 2026-09-26",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Plaza del Museo Juan Santamaría",
+    "direccion": "Alajuela centro",
+    "estilo": "Plaza/escenario al aire libre",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Quinta San Ángel",
+    "direccion": "Tuetal, Tambor, Alajuela",
+    "estilo": "Quinta/salón de eventos privados",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Finca Jonh",
+    "direccion": "Cantón/zona por confirmar, Alajuela",
+    "estilo": "Finca/salones de eventos privados",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Vuelta al Mundo (Mangifera Hostel)",
+    "direccion": "Costado norte del Parque Central, Grecia",
+    "estilo": "Restaurante/bar & grill, venue de eventos, jardín al aire libre; conciertos/teatro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Sabor Argentino Café (Casa Roble)",
+    "direccion": "Casa Roble, San Ramón",
+    "estilo": "Café/restaurante música en vivo, especial argentino",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Azkaban Rock Lounge",
+    "direccion": "C. 8, San Ramón",
+    "estilo": "Bar rock/metal",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Viejillos Bar & Discoteque",
+    "direccion": "Sarchí Sur, Rincón de Alpízar, Valverde Vega",
+    "estilo": "Bar/discoteca baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante Tucson Arizona",
+    "direccion": "San Isidro, Altos de Naranjo, Atenas",
+    "estilo": "Bar/restaurante baile (cerrado desde 24 dic hasta 2027 según post; reapertura por confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Tapa's Sport Bar y Restaurante",
+    "direccion": "Cruce de Cirrí, Naranjo",
+    "estilo": "Sport bar/restaurante",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Morado's",
+    "direccion": "San Jerónimo, a un costado de la iglesia, Naranjo",
+    "estilo": "Bar/restaurante plancha/bailable",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante Momentos",
+    "direccion": "Naranjo (zona por confirmar)",
+    "estilo": "Restaurante música en vivo retro 70s–2000s",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Frenesí",
+    "direccion": "Costado suroeste plaza de deportes, San Mateo",
+    "estilo": "Bar/restaurante música en vivo/karaoke, trova/rock",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante El Paso del Guacho",
+    "direccion": "San Mateo (zona por confirmar)",
+    "estilo": "Bar/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Los Congos Restaurante & Bar",
+    "direccion": "San Jerónimo, Orotina",
+    "estilo": "Restaurante/bar música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Kenko Ciudad Quesada",
+    "direccion": "200 m este de la Catedral, Ciudad Quesada, San Carlos",
+    "estilo": "Restaurante, actividades/comedia/música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Comedia",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Kenko Fortuna Pool Club",
+    "direccion": "600 m oeste del parque, La Fortuna, San Carlos",
+    "estilo": "Pool club/restaurante/bar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante El Rancho",
+    "direccion": "Barrio La Llanada, 300 m oeste de la cervecería, Ciudad Quesada, San Carlos",
+    "estilo": "Bar/restaurante regional mexicano",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Club House / La Cantina (antes Bar Chichas)",
+    "direccion": "La Fortuna, San Carlos",
+    "estilo": "Club/bar cantina",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal La Perla",
+    "direccion": "La Perla de La Fortuna, San Carlos",
+    "estilo": "Salón comunal de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante El Aeropuerto",
+    "direccion": "El Tanque de La Fortuna, San Carlos",
+    "estilo": "Bar/restaurante baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Gran Salón de Canalete",
+    "direccion": "Canalete, Upala",
+    "estilo": "Salón de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Rancho Don Horacio Bar & Restaurante",
+    "direccion": "Diagonal al Banco de Costa Rica, Upala centro",
+    "estilo": "Bar/restaurante música en vivo, clásicos",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Salón de Baile La Chichera",
+    "direccion": "San Rafael de Guatuso, Guatuso",
+    "estilo": "Salón de baile de fiestas (grafía también La Chicherera, por confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Komiz — La Casa del Rock en Cartago",
+    "direccion": "Cartago (zona exacta por confirmar)",
+    "estilo": "Bar rock",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Sport Bar La Libanesa",
+    "direccion": "Cartago (zona por confirmar)",
+    "estilo": "Sport bar rock/DJ",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Rest. Jirara",
+    "direccion": "Agua Caliente, frente a plaza de deportes, Cartago",
+    "estilo": "Bar/restaurante show/karaoke (grafía Tirara en una fuente, por confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "La Isla 1977 / La Isla de Lima",
+    "direccion": "La Lima, Cartago",
+    "estilo": "Salón/discoteca de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Centro Cultural Victoria",
+    "direccion": "Oriental, Av. 0 calle 3, 50 m este de las Ruinas, Cartago",
+    "estilo": "Centro cultural, conciertos rock/blues",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "RestoBar Los Pinares",
+    "direccion": "Entrada a Cocorí, Cartago",
+    "estilo": "Resto-bar con pista de baile, retro",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "La Terraza (antiguo Énfasis)",
+    "direccion": "Cartago (zona por confirmar)",
+    "estilo": "Salón/discoteca retro 70s/80s",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Centro de las Artes TEC (Auditorio)",
+    "direccion": "Cartago",
+    "estilo": "Auditorio universitario",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Ciudad — Edificio Pirie (TEC)",
+    "direccion": "Cartago",
+    "estilo": "Casa cultural",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro Doble",
+    "direccion": "Cartago (zona por confirmar)",
+    "estilo": "Teatro/sala independiente",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Centro de la Cultura Cartaginesa",
+    "direccion": "Cartago",
+    "estilo": "Centro cultural",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Katmandu CR (Katmandú Tiki Bar & Restaurante)",
+    "direccion": "Tejar, 100 m oeste y 25 m norte de DEKRA, El Guarco",
+    "estilo": "Tiki bar/restaurante música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Terra Nostra Café",
+    "direccion": "Tejar, frente costado este Escuela Ricardo Jiménez Oreamuno, El Guarco",
+    "estilo": "Café música instrumental en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Jazz y Blues",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante El Cóndor",
+    "direccion": "Tejar, El Guarco",
+    "estilo": "Bar/restaurante karaoke/DJ",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura Guarqueña",
+    "direccion": "El Guarco",
+    "estilo": "Casa cultural",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Bar/Salón La Cabaña",
+    "direccion": "Paraíso (zona por confirmar)",
+    "estilo": "Bar/salón de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "El Rincón",
+    "direccion": "Calle el Rincón, Paraíso",
+    "estilo": "Bar/restaurante parrilla música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Las Brisas Resto Bar (by Pipo's)",
+    "direccion": "Birrisito, 350 m oeste iglesia, Paraíso",
+    "estilo": "Resto-bar baile retro/DJ 70s–90s",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Quinta Don Quinquín",
+    "direccion": "Paraíso, montañas (zona por confirmar)",
+    "estilo": "Quinta de eventos/conciertos privados",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Veracruz",
+    "direccion": "Tres Ríos, La Unión",
+    "estilo": "Salón tardes bailables viernes 13:00–18:00, swing/bolero",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura de Tres Ríos",
+    "direccion": "Tres Ríos, La Unión",
+    "estilo": "Casa cultural",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "El Rincón del Pueblo",
+    "direccion": "Tres Ríos centro, La Unión",
+    "estilo": "Bar/restaurante baile (nombre según flyer; verificar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Salón La Puerta del Atlántico Bar y Restaurante",
+    "direccion": "Pavones, Turrialba",
+    "estilo": "Salón/bar/restaurante de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Aquiares",
+    "direccion": "Aquiares, Turrialba",
+    "estilo": "Salón de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Teatro Municipal Omar Salazar Obando",
+    "direccion": "Turrialba",
+    "estilo": "Teatro municipal",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura Jorge Debravo",
+    "direccion": "Turrialba (zona por confirmar)",
+    "estilo": "Casa cultural",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Esquivel",
+    "direccion": "Juan Viñas, Jiménez",
+    "estilo": "Salón de baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "El Ranchito",
+    "direccion": "Cervantes, diagonal a la gasolinera vía Cervantes, Alvarado",
+    "estilo": "Restaurante abierto música en vivo/baile",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Las Terrazas",
+    "direccion": "Oreamuno (zona por confirmar; posts Cot/Oreamuno)",
+    "estilo": "Salón/discoteca discomóvil/DJ",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "Anfiteatro de la Banda de Conciertos de Guanacaste",
+    "direccion": "Liberia",
+    "estilo": "anfiteatro; Todos",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Museo del Sabanero / Casa de la Cultura de Liberia",
+    "direccion": "Barrio Condega, Liberia",
+    "estilo": "casa de cultura/museo; Todos, Baladas y Romántica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Sal & Fuego Steak House",
+    "direccion": "Playas del Coco, Carrillo",
+    "estilo": "restaurante/bar; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Marea Gastronomy Park",
+    "direccion": "Playas del Coco, Carrillo",
+    "estilo": "parque gastronómico; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Lomas Bar Restaurante",
+    "direccion": "Playas del Coco, Carrillo",
+    "estilo": "bar/restaurante; Regional y Ranchera, Salsa y Tropical (marimba)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Iguana's Bar and Grill",
+    "direccion": "Playas del Coco, Carrillo",
+    "estilo": "bar/restaurante; Pop, Baladas y Romántica (acústico)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Plaza CocoMar / Restaurantes Cocomar",
+    "direccion": "Playas del Coco, Carrillo",
+    "estilo": "plaza/restaurantes con tarima; Salsa y Tropical, Pop (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Coconutz Brewhouse",
+    "direccion": "Playas del Coco, Carrillo",
+    "estilo": "cervecería/bar; karaoke martes, covers (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Baulas Sunset Community",
+    "direccion": "Huacas, Santa Cruz",
+    "estilo": "finca/desarrollo, recinto de festival al aire libre; Reggae, Reguetón y Urbano, Electrónica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Manta Restaurante",
+    "direccion": "Playa Avellanas, Santa Cruz",
+    "estilo": "restaurante/bar de playa; Pop, Salsa y Tropical, Reggae, Electrónica, Baladas y Romántica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Hemingway's",
+    "direccion": "Playa Potrero, Santa Cruz",
+    "estilo": "restaurante/club de playa; Rock y Metal, Pop",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Potrero Brewing Company",
+    "direccion": "Playa Potrero, Santa Cruz",
+    "estilo": "cervecería/bar; Rock y Metal, Pop (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Las Brisas",
+    "direccion": "Playa Potrero, Santa Cruz",
+    "estilo": "bar/restaurante; Reguetón y Urbano, Electrónica (DJ, a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reguetón y Urbano",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "The Shack",
+    "direccion": "Playa Potrero, Santa Cruz",
+    "estilo": "bar/restaurante; Rock y Metal, Pop",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Rancho Santa Fe",
+    "direccion": "zona Potrero, Santa Cruz (ubicación exacta por confirmar)",
+    "estilo": "finca/rancho de eventos; Electrónica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "La Azotea Rooftop Restaurant & Sport Bar D'Marios Pizza",
+    "direccion": "Brasilito, Santa Cruz",
+    "estilo": "restaurante/bar azotea; Baladas y Romántica (plancha)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Coco Loco",
+    "direccion": "Playa Flamingo, Santa Cruz",
+    "estilo": "bar/restaurante de playa; música en vivo por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Pura Pesca Grand Slam, Marina Flamingo",
+    "direccion": "Marina Flamingo, Santa Cruz",
+    "estilo": "restaurante de marina; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Bar La Media Vuelta",
+    "direccion": "Hernández, Santa Cruz",
+    "estilo": "bar/salón de baile; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Gusto Beach Club Sámara",
+    "direccion": "Playa Sámara, Nicoya",
+    "estilo": "club de playa/restaurante; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Arriba",
+    "direccion": "Sámara centro, Nicoya",
+    "estilo": "bar al aire libre; Electrónica, Pop (DJ/música en vivo)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "El Ancla Beach Bar & Restaurant",
+    "direccion": "Sámara, Nicoya",
+    "estilo": "bar/restaurante de playa; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Hula Jungla",
+    "direccion": "Playa Carrillo, Nicoya",
+    "estilo": "bar/restaurante; Rock y Metal",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Blue Zone Brewery",
+    "direccion": "Guiones Norte, Nosara, Nicoya",
+    "estilo": "cervecería/bar; Reggae, Electrónica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "El Ruco",
+    "direccion": "Nosara, Nicoya",
+    "estilo": "bar; karaoke martes (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Il Basilico",
+    "direccion": "Playa Guiones, Nosara, Nicoya",
+    "estilo": "restaurante/bar; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Howlers Nosara",
+    "direccion": "Nosara, Nicoya",
+    "estilo": "bar/lounge de playa; open mic/jam",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Olgas Bar",
+    "direccion": "Nosara, Nicoya",
+    "estilo": "bar; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "La Brasa",
+    "direccion": "Guiones Norte, Nosara, Nicoya",
+    "estilo": "restaurante/bar; música en vivo jueves 19:00-21:00 según carta; menú PDF verificado en fuente pero sin platos/precios transcritos en archivo: https://enam-cdn.carta.menu/storage/media/companies_menu_pdf/116354298/la-brasa-nosara-carta.pdf",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "El Chivo Republic",
+    "direccion": "Nosara, Nicoya",
+    "estilo": "bar/restaurante; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Pulpo",
+    "direccion": "Pelada, Nosara, Nicoya",
+    "estilo": "restaurante; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "La Negra Nosara",
+    "direccion": "Nosara, Nicoya",
+    "estilo": "restaurante/bar; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "PachaMama Eco Village & Retreat Center",
+    "direccion": "Nicoya (zona exacta por confirmar)",
+    "estilo": "finca/centro de retiro temático/espiritual; Electrónica; fuera por criterio en archivo, verificar criterio vigente",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal La Mansión",
+    "direccion": "La Mansión, Nicoya",
+    "estilo": "salón comunal; Regional y Ranchera, Salsa y Tropical (cimarrona/baile)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal Santa Lucía de Abangares",
+    "direccion": "Santa Lucía, Abangares",
+    "estilo": "salón comunal; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante Tica Linda",
+    "direccion": "Pozo Azul, Abangares (mapeo lugar-pueblo por confirmar)",
+    "estilo": "restaurante/salón (a confirmar); Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura de Puntarenas",
+    "direccion": "Puntarenas centro",
+    "estilo": "casa de cultura/teatro; Baladas y Romántica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Rancho Cahuin Sport Bar & Salón",
+    "direccion": "Barranca, frente al CNP, Puntarenas",
+    "estilo": "sport bar/salón de baile; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Parque Ignacio Pérez / Parque de Esparza",
+    "direccion": "Esparza",
+    "estilo": "parque municipal (si son el mismo, por confirmar); Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal Sardinal de Puntarenas",
+    "direccion": "Sardinal, Puntarenas",
+    "estilo": "salón comunal; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Salón El Pórtico",
+    "direccion": "Río Seco de Miramar, Montes de Oro (mapeo por confirmar)",
+    "estilo": "salón de baile; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Tree House Restaurante & Café",
+    "direccion": "Santa Elena, Monteverde",
+    "estilo": "restaurante/bar; Jazz y Blues, Pop, Baladas y Romántica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Jazz y Blues",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Beer Garden Monteverde",
+    "direccion": "Santa Elena, Monteverde",
+    "estilo": "bar/cervecería; Pop, Electrónica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Otocuma Cinema Lounge",
+    "direccion": "Santa Elena, Monteverde",
+    "estilo": "lounge/cine; Electrónica (vinyl DJ)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal San Luis de Monteverde",
+    "direccion": "San Luis, Monteverde",
+    "estilo": "salón comunal; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Manglar Bar and Restaurant",
+    "direccion": "Los Faroles, Jacó, Garabito",
+    "estilo": "bar/restaurante; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Bar & Restaurante Los Manitos",
+    "direccion": "Jacó, Garabito",
+    "estilo": "bar/restaurante; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Jacó Bar",
+    "direccion": "Jacó centro, Garabito",
+    "estilo": "bar/restaurante; Pop, Electrónica, Rock y Metal (a confirmar); menú vía LocalView no oficial sin platos/precios en archivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Campo ferial de Vasconia",
+    "direccion": "Vasconia, Parrita",
+    "estilo": "campo ferial/redondel; Salsa y Tropical, Regional y Ranchera, Reguetón y Urbano (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Campo ferial ASOBIPA",
+    "direccion": "Parrita",
+    "estilo": "campo ferial; Salsa y Tropical, Regional y Ranchera (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "CR Macaws Bar & Restaurant",
+    "direccion": "Esterillos Oeste, Parrita",
+    "estilo": "bar/restaurante; Regional y Ranchera (country), Pop",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "El Patio Bar & Grill",
+    "direccion": "Esterillos Oeste, Parrita",
+    "estilo": "bar/restaurante; Salsa y Tropical, Rock y Metal",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "El Palio Bar Grill",
+    "direccion": "Esterillos Oeste, Parrita",
+    "estilo": "bar/grill; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante El Kilombo",
+    "direccion": "Parrita",
+    "estilo": "bar/restaurante/salón; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "La Cantina BBQ",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "restaurante/bar; Reggae, Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "El Patio de Café Milagro",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "café/bar; Salsa y Tropical, Pop",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Bambujam",
+    "direccion": "Manuel Antonio, Quepos (zona exacta por confirmar)",
+    "estilo": "bar/restaurante; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "El Avión",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "restaurante/bar; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Emilio's Cafe",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "café/bar; Pop, Baladas y Romántica (acústico)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "La Terraza Café Bar",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "café/bar; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Marina Pez Vela",
+    "direccion": "Quepos",
+    "estilo": "marina (bares/restaurantes); categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Cuba Libre Restaurant & Bar",
+    "direccion": "Marina Pez Vela, Quepos",
+    "estilo": "restaurante/bar; Salsa y Tropical (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Rio Lindo",
+    "direccion": "Quepos/Manuel Antonio (zona exacta por confirmar)",
+    "estilo": "restaurante/bar (tipo por confirmar); categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Burù Seaside Bar-Restaurant-Café",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "bar/restaurante/café de playa; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Tule Cafe",
+    "direccion": "Quepos/Manuel Antonio (zona exacta por confirmar)",
+    "estilo": "café; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Mercadito Gastronómico",
+    "direccion": "Quepos/Manuel Antonio (zona exacta por confirmar)",
+    "estilo": "mercado gastronómico; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Iguana",
+    "direccion": "Quepos/Manuel Antonio (zona exacta por confirmar)",
+    "estilo": "bar; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Sunset Restaurant",
+    "direccion": "Manuel Antonio, Quepos",
+    "estilo": "restaurante; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Victoria's Italian Restaurante",
+    "direccion": "Quepos/Manuel Antonio (zona exacta por confirmar)",
+    "estilo": "restaurante; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura de Cóbano",
+    "direccion": "Cóbano",
+    "estilo": "casa de cultura; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "El Facon",
+    "direccion": "Santa Teresa, Cóbano",
+    "estilo": "bar & grill/restaurante; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Rico's Sandwich Bar",
+    "direccion": "Santa Teresa, Cóbano",
+    "estilo": "bar de eventos; Electrónica, Pop (DJ/música en vivo)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Tikiliano Lounge & Cocktail Bar",
+    "direccion": "Santa Teresa, Cóbano",
+    "estilo": "lounge/bar; Reggae, Reguetón y Urbano",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante El Carmen",
+    "direccion": "Santa Teresa, Cóbano",
+    "estilo": "restaurante; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Calle Cimarrona",
+    "direccion": "Malpaís, Cóbano",
+    "estilo": "calle/recinto de evento (tipo por confirmar); Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Chelo's",
+    "direccion": "Montezuma, Cóbano",
+    "estilo": "bar/restaurante (tipo por confirmar); categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Bulevar de Playa Montezuma",
+    "direccion": "Montezuma, Cóbano",
+    "estilo": "bulevar/espacio público; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Butterfly Brewing Co. / Imago Gastro Pub",
+    "direccion": "Montezuma, Cóbano",
+    "estilo": "cervecería/gastropub; categoría a confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Ballena Bistro",
+    "direccion": "Playa Ballena, Uvita, Osa",
+    "estilo": "restaurante/bar; Salsa y Tropical, Reguetón y Urbano",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Los Gatos Locos",
+    "direccion": "Ojochal, Osa",
+    "estilo": "restaurante mexicano/bar; Pop, Rock y Metal, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Tortilla Flats",
+    "direccion": "Playa Dominical, Osa",
+    "estilo": "bar/restaurante de playa; Pop, Rock y Metal (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Whale Tail Brewery & Gastro Pub",
+    "direccion": "Uvita, Osa",
+    "estilo": "cervecería/gastropub; Pop, Baladas y Romántica (a confirmar)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Samoa del Sur",
+    "direccion": "Golfito",
+    "estilo": "restaurante/bar frente al mar (tipo por confirmar); Baladas y Romántica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante Las Delicias del Róbalo",
+    "direccion": "Parrita",
+    "estilo": "restaurante; música por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Tasty Waves Cantina",
+    "direccion": "Puerto Viejo, Talamanca",
+    "estilo": "bar/restaurante; bandas/solistas, género por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Koki Beach",
+    "direccion": "Puerto Viejo, Talamanca",
+    "estilo": "bar/restaurante playa; música en vivo, género por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Green Jaguar Irish Pub",
+    "direccion": "Puerto Viejo, Talamanca",
+    "estilo": "pub; música original en vivo, Rock y Metal por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Rock y Metal",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Reggae Bar",
+    "direccion": "Playa Negra, Cahuita, Talamanca",
+    "estilo": "bar; Reggae, música en vivo mié y vie 19:30",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "El Sendero Beach Club / Sendero Beach Club",
+    "direccion": "Puerto Viejo, Talamanca",
+    "estilo": "beach club; Reguetón y Urbano/Electrónica por confirmar; vigencia por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reguetón y Urbano",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura Marcus Garvey",
+    "direccion": "Puerto Viejo, Talamanca",
+    "estilo": "centro cultural/espacio eventos; cultura afrocaribeña",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Calypso",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Cacao Huasi",
+    "direccion": "Puerto Viejo centro, Talamanca",
+    "estilo": "local (tipo por confirmar); Baladas y Romántica/Pop, guitarra lunes 18:30",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Casa de la Cultura y el Calipso Walter Ferguson",
+    "direccion": "Cahuita, Talamanca",
+    "estilo": "centro cultural; calypso",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Calypso",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante y Bar La Peruanita",
+    "direccion": "carretera principal, Cahuita, Talamanca",
+    "estilo": "restaurante/bar; música en vivo según guía, género por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar don Juan",
+    "direccion": "diagonal este del AyA, Limón centro",
+    "estilo": "bar, live music venue según ficha; género por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante Oriental",
+    "direccion": "diagonal parada de taxis, Limón centro",
+    "estilo": "bar/restaurante; karaoke/canto en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Linda Vista",
+    "direccion": "Siglo XXI, Limón",
+    "estilo": "bar/restaurante; música en vivo, género por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "La Casa Restaurante",
+    "direccion": "frente Registro Civil/JUPEMA, Limón centro",
+    "estilo": "restaurante; música en vivo en inauguración, vigencia por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante Kung Fu",
+    "direccion": "Limón centro",
+    "estilo": "bar/pub; sin música en vivo verificada, categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Tsunami",
+    "direccion": "frente Park Hotel, Limón centro",
+    "estilo": "bar/restaurante; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Restaurante Terramar",
+    "direccion": "Barrio Santa Eduviges, Limón",
+    "estilo": "restaurante/bar/pub; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Restaurante El Castillo",
+    "direccion": "calle 4, Limón centro",
+    "estilo": "bar/grill; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Mar y Tierra",
+    "direccion": "frente Salón Expo Pococí, Guápiles, Pococí",
+    "estilo": "bar/restaurante de baile; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Expo Pococí",
+    "direccion": "Guápiles, Pococí",
+    "estilo": "salón de eventos/expo; baile por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Rancho Doble C del Caribe",
+    "direccion": "El Cocal, Siquirres",
+    "estilo": "rancho/eventos; calypso/cultura caribeña",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Calypso",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Martel",
+    "direccion": "Siquirres",
+    "estilo": "bar/restaurante; karaoke",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Centro de Amigos ABC",
+    "direccion": "100 m sur del parque, Siquirres",
+    "estilo": "bar; karaoke",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "My Bar Lounge and Gastro",
+    "direccion": "Siquirres",
+    "estilo": "bar/lounge; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "La Deportiva",
+    "direccion": "Siquirres",
+    "estilo": "bar/restaurante; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Universal Siquirres",
+    "direccion": "Avenida 1, Siquirres",
+    "estilo": "bar/restaurante/lounge; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar Salón San Martín",
+    "direccion": "Siquirres",
+    "estilo": "bar/salón; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "La Puerta del Atlántico Bar y Restaurante",
+    "direccion": "Batán, Matina",
+    "estilo": "bar/restaurante de baile; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante El Estribo de Oro",
+    "direccion": "Santa Rosa de Río Jiménez, Guácimo",
+    "estilo": "bar/restaurante rural; Regional y Ranchera por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Bar y Restaurante Fuentes",
+    "direccion": "Eleden, Guácimo",
+    "estilo": "bar/restaurante de baile; Salsa y Tropical, Baladas y Romántica 70s/80s/90s, DJ",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Redondel Pedregal (Eleden)",
+    "direccion": "Eleden, Guácimo",
+    "estilo": "redondel; Regional y Ranchera por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Limón",
+    "menu": []
+  },
+  {
+    "nombre": "Campo ferial de Bajos de Jorco",
+    "direccion": "Bajos de Jorco, Acosta",
+    "estilo": "campo ferial/fiestas taurinas; Regional y Ranchera por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Anfiteatro de Miramar",
+    "direccion": "Miramar, Montes de Oro",
+    "estilo": "anfiteatro municipal; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "Puntarenas",
+    "menu": []
+  },
+  {
+    "nombre": "Plaza de toros Walter Hernández Contreras",
+    "direccion": "Sardinal, Carrillo",
+    "estilo": "plaza de toros/redondel; Regional por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal de Hojancha",
+    "direccion": "Hojancha centro",
+    "estilo": "salón comunal de baile; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Cancha de básquet de Hojancha",
+    "direccion": "Hojancha",
+    "estilo": "espacio de baile de cierre; Salsa y Tropical",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Salón Comunal de Llano Bonito",
+    "direccion": "Llano Bonito, León Cortés",
+    "estilo": "salón comunal de baile; Electrónica/Salsa y Tropical (discomóvil)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Campo ferial y redondel de Pedregoso + Salón multiusos de Pedregoso",
+    "direccion": "Pedregoso, Pérez Zeledón",
+    "estilo": "campo ferial/redondel/salón; Regional y Ranchera, Rock y Metal",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Regional y Ranchera",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Parque Ernesto Zumbado",
+    "direccion": "Santa María de Dota, Dota",
+    "estilo": "parque/fiestas patronales; categoría por confirmar",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Folclor y Tradicional",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Rancho Bambú Lourdes",
+    "direccion": "Barrio Lourdes, Daniel Flores, Pérez Zeledón",
+    "estilo": "rancho/salón eventos alquiler; sin programación propia constatada",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Quinta Las Piedras",
+    "direccion": "Turrúcares/San Miguel, Alajuela",
+    "estilo": "quinta eventos alquiler; sin evento público",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Quinta El Rincón de Tito",
+    "direccion": "Concepción de la Palmera (provincia/cantón por confirmar)",
+    "estilo": "quinta alquiler; sin evento público",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Quinta y Sala de Eventos La Crisálida",
+    "direccion": "ubicación por confirmar",
+    "estilo": "quinta/salón alquiler; sin evento público",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "Por confirmar",
+    "menu": []
+  },
+  {
+    "nombre": "Sala de Despecho Costa Rica",
+    "direccion": "Terrazas Lindora, Pozos, Santa Ana",
+    "estilo": "Plancha/despecho 80s-2000s; horario citado mié/jue 17:00-00:00, vie/sáb 17:00-02:00",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "María Mezcal",
+    "direccion": "Cartago (2 locales según fuente; direcciones exactas por confirmar)",
+    "estilo": "Despecho/plancha",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Cartago",
+    "menu": []
+  },
+  {
+    "nombre": "El 13",
+    "direccion": "San José centro (vigencia actual por confirmar)",
+    "estilo": "Plancha («cuna de la plancha»)",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Baladas y Romántica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Los Comales (Cabinas Bar Restaurante)",
+    "direccion": "Filadelfia",
+    "estilo": "Karaoke bailable / DJ / ladies night",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Legends Sport Bar",
+    "direccion": "Huacas, Santa Cruz",
+    "estilo": "Karaoke bailable recurrente según fuente",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Karaoke",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Salón El Esquivel",
+    "direccion": "Juan Viñas",
+    "estilo": "Baile con DJ",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Cartago",
     "menu": []
   }
 ]

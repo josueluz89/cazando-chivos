@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:50:09-06:00",
+  "actualizado": "2026-12-27T16:16:15-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -14,6 +14,12 @@
     "Jazz y Blues",
     "Reggae",
     "Baladas y Romántica",
+    "Cristiana y Gospel",
+    "Infantil y Familiar",
+    "Comedia",
+    "Karaoke",
+    "Folclor y Tradicional",
+    "Calypso",
     "Todos"
   ],
   "provincias": [

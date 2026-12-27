@@ -529,9 +529,9 @@ h2.seccion .conteo{color:var(--faint);font-size:.88rem;font-weight:600}
 <script>
 "use strict";
 /* ================= Drinkers — app ================= */
-const GENEROS_DEF=["Rock y Metal","Pop","Reguetón y Urbano","Salsa y Tropical","Regional y Ranchera","Electrónica","Jazz y Blues","Reggae","Baladas y Romántica"];
+const GENEROS_DEF=["Rock y Metal","Pop","Reguetón y Urbano","Salsa y Tropical","Regional y Ranchera","Electrónica","Jazz y Blues","Reggae","Baladas y Romántica","Cristiana y Gospel","Infantil y Familiar","Comedia","Karaoke","Folclor y Tradicional","Calypso"];
 const PROV_DEF=["San José","Alajuela","Cartago","Heredia","Guanacaste","Puntarenas","Limón"];
-const COLOR={"Rock y Metal":"#ff6b6b","Pop":"#ff8fab","Reguetón y Urbano":"#ffa94d","Salsa y Tropical":"#ffd43b","Regional y Ranchera":"#b197fc","Electrónica":"#4dd0e1","Jazz y Blues":"#f5b83d","Reggae":"#69db7c","Baladas y Romántica":"#f783ac","Todos":"#f5b83d"};
+const COLOR={"Rock y Metal":"#ff6b6b","Pop":"#ff8fab","Reguetón y Urbano":"#ffa94d","Salsa y Tropical":"#ffd43b","Regional y Ranchera":"#b197fc","Electrónica":"#4dd0e1","Jazz y Blues":"#f5b83d","Reggae":"#69db7c","Baladas y Romántica":"#f783ac","Cristiana y Gospel":"#ffe08a","Infantil y Familiar":"#8ce8ff","Comedia":"#ffb3e2","Karaoke":"#c3a6ff","Folclor y Tradicional":"#a8e063","Calypso":"#6ee7c8","Todos":"#f5b83d"};
 const K_USERS="drinkers_usuarios_v1",K_SESION="drinkers_sesion_v1",K_INV="drinkers_invitado_v1";
 let D=null,sec="acceso",modoAcceso="crear",sesion=null,generos=[],favs={eventos:[],bares:[]};
 let errorCarga=false,fechaFiltro="",favTab="ev",ultimoFoco=null;
@@ -620,7 +620,7 @@ function pasaFecha(e){
   return true;
 }
 function pasa(x,prov,q,genero){
-  if(genero?!generos.includes(genero)||x.categoria!==genero:!generos.includes(x.categoria))return false;
+  if(x.categoria!=="Todos"&&(genero?!generos.includes(genero)||x.categoria!==genero:!generos.includes(x.categoria)))return false;
   if(prov&&provDe(x)!==prov)return false;
   if(q&&!sinAcentos(JSON.stringify(x)).includes(sinAcentos(q)))return false;
   return true;
@@ -873,7 +873,7 @@ function render(){
       $("h-hoy").textContent=mios.filter(e=>diasHasta(e.fecha)===0).length;
       $("h-semana").textContent=mios.filter(e=>diasHasta(e.fecha)<=7).length;
       $("h-total").textContent=mios.length;
-      $("h-bares").textContent=D.locales.filter(b=>generos.includes(b.categoria)).length;
+      $("h-bares").textContent=D.locales.filter(b=>b.categoria==="Todos"||generos.includes(b.categoria)).length;
       const prox=mios.slice(0,6);
       $("conteo-proximos").textContent=prox.length?"· "+mios.length+" en total para vos":"";
       $("grid-proximos").innerHTML=prox.map(tarjetaEvento).join("");
