@@ -276,12 +276,12 @@
   },
   {
     "nombre": "Centro de Eventos Pedregal",
-    "direccion": "Dirección sin confirmar",
+    "direccion": "Belén, Heredia",
     "estilo": "",
     "historial": [],
     "telefono": "",
-    "categoria": "Rock y Metal",
-    "provincia": "Por confirmar",
+    "categoria": "Pop",
+    "provincia": "Heredia",
     "menu": []
   },
   {
@@ -336,7 +336,7 @@
   },
   {
     "nombre": "Fulcro Gastro Bar",
-    "direccion": "Quebradilla, Cartago",
+    "direccion": "2km al Oeste de DEKRA, Quebradilla, Barrio Tejar, El Guarco, Cartago",
     "estilo": "",
     "telefono": "",
     "historial": [],
@@ -892,6 +892,76 @@
     "historial": [],
     "categoria": "Rock y Metal",
     "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Bar El Cañazo",
+    "direccion": "Bagaces, Guanacaste",
+    "estilo": "Bar, música en vivo",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Todos",
+    "provincia": "Guanacaste",
+    "menu": []
+  },
+  {
+    "nombre": "Hotel del Sur",
+    "direccion": "Pérez Zeledón, San José",
+    "estilo": "Hotel, conciertos",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Salsa y Tropical",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Mood Lounge Club",
+    "direccion": "Paseo Colón, San Bosco, San José",
+    "estilo": "Club, música urbana",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reguetón y Urbano",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Barra Imperial, Fiestas de Palmares",
+    "direccion": "Campo ferial, Palmares, Alajuela",
+    "estilo": "Escenario de fiestas, conciertos gratis",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reguetón y Urbano",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "Campo Ferial de Palmares",
+    "direccion": "Palmares, Alajuela",
+    "estilo": "Campo ferial, conciertos",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Reggae",
+    "provincia": "Alajuela",
+    "menu": []
+  },
+  {
+    "nombre": "The WareHouse",
+    "direccion": "La Uruca, San José",
+    "estilo": "Club, música electrónica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "San José",
+    "menu": []
+  },
+  {
+    "nombre": "Centro de Convenciones de Costa Rica",
+    "direccion": "Heredia",
+    "estilo": "Centro de convenciones, conciertos",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Heredia",
     "menu": []
   }
 ]
