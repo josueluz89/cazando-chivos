@@ -82,3 +82,6 @@ main section + section { margin-top: 2.4rem; }
 }
 
 .logo-cervezas { font-size: 4.2rem; line-height: 1; margin: 0 0 .4rem; filter: drop-shadow(0 10px 22px rgba(242,168,29,.35)); }
+.logo-video { display:block; width:min(340px,82vw); aspect-ratio:1; object-fit:cover; margin:0 auto .6rem; border-radius:22px; background:#000; box-shadow:0 14px 34px rgba(242,168,29,.28); }
+.hero .logo-video { margin-inline:0; }
+.brand-mark img { width:40px; height:40px; border-radius:10px; display:block; }

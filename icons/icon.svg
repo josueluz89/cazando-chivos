@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#14100c"/>
-  <rect x="24" y="24" width="464" height="464" rx="80" fill="none" stroke="#f2a81d" stroke-width="10"/>
-  <text x="256" y="360" font-size="300" text-anchor="middle">🍻</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#000"/><image href="icon-512.png" width="512" height="512"/></svg>

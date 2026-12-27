@@ -2,13 +2,13 @@
 // - App shell: cache-first (la web abre sin conexión).
 // - app.json en vivo: network-first (cartelera fresca; copia en caché si no hay red).
 // - Afiches: stale-while-revalidate.
-const VERSION = "drinkers-v3"; // subir en cada subida web
+const VERSION = "drinkers-v4"; // subir en cada subida web
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
   "./css/base.css", "./css/layout.css", "./css/components.css",
   "./js/app.js", "./js/config.js", "./js/utils.js", "./js/state.js",
   "./js/api.js", "./js/actions.js", "./js/filters.js", "./js/components.js", "./js/views.js",
-  "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png",
+  "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./video/drinkers-brindis.mp4",
   "./data/app.json",
 ];
 

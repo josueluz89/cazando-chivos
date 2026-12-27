@@ -7,6 +7,7 @@ import { CONTACTS, APP_NAME } from "./config.js";
 
 const evOpts = (state, e, isFav) => ({ isFav, bandId: slug(e.band),
   following: (state.followedBands || []).includes(slug(e.band)) });
+const logoVideo = `<video class="logo-video" src="video/drinkers-brindis.mp4" poster="icons/icon-512.png" autoplay muted loop playsinline preload="metadata" aria-label="Drinkers: dos jarras DRIN y KERS brindando"></video>`;
 const grid = (cards) => `<div class="grid">${cards.join("")}</div>`;
 const sectionHead = (title, sub = "") =>
   `<div class="section-head"><h2>${esc(title)}</h2>${sub ? `<p class="muted">${esc(sub)}</p>` : ""}</div>`;
@@ -23,7 +24,7 @@ export function viewHome(data, state) {
   const name = state.user?.name ? `, ${state.user.name.split(" ")[0]}` : "";
   return `
   <section class="hero">
-    <p class="logo-cervezas" aria-hidden="true">🍻</p>
+    ${logoVideo}
     <p class="eyebrow">Drinkers · Música en vivo · Costa Rica</p>
     <h1>Hola${esc(name)}. ¿Qué suena hoy?</h1>
     <p class="hero-sub">${data.events.length} conciertos y ${data.bars.length} locales en cartelera,
@@ -242,7 +243,7 @@ export function viewContact() {
 
 export function viewAccess(error = "") {
   return `<section class="access" aria-labelledby="access-title">
-    <p class="logo-cervezas" aria-hidden="true">🍻</p>
+    ${logoVideo}
     <p class="eyebrow">Música en vivo · Costa Rica</p>
     <h1 id="access-title">Bienvenido a ${APP_NAME}</h1>
     <p class="hero-sub">Conciertos, bares y favoritos en un solo lugar. Entrá con tu correo o como invitado.</p>
@@ -262,7 +263,7 @@ export function viewAccess(error = "") {
 
 export function viewOnboarding(data, state) {
   return `<section class="access" aria-labelledby="onb-title">
-    <p class="logo-cervezas" aria-hidden="true">🍻</p>
+    ${logoVideo}
     <p class="eyebrow">Drinkers · primero tus géneros</p>
     <h1 id="onb-title">¿Qué géneros te gustan?</h1>
     <p class="hero-sub">Elegí varios. Tu inicio se arma con estos géneros y podés cambiarlos cuando querás en Configuración.</p>
