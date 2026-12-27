@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T15:11:05-06:00",
+  "actualizado": "2026-12-27T15:13:52-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -130,7 +130,9 @@
       "fuente": "https://www.gamcultural.com/cr/events/1903765/tortugas-rock-clasico-21-de-enero",
       "hora": "20:00",
       "nota": "Rock clásico en vivo; GAM Cultural 2026-12-27, entradas en tiquetebox.app. Banda y bar ya guardados.",
-      "region": "San José"
+      "region": "San José",
+      "categoria": "Rock y Metal",
+      "provincia": "San José"
     },
     {
       "banda": "Evergreen Terrace",
@@ -260,6 +262,20 @@
       "provincia": "San José"
     },
     {
+      "banda": "ECHOES THROUGH TIME — Homenaje a Pink Floyd",
+      "bar": "Jazz Café Escazú",
+      "fecha": "2027-02-06",
+      "hora": "20:00",
+      "cover": "₡13.000",
+      "flyer": "flyers/echoes-through-time-homenaje-a-pink-floyd-2027-02-06.jpg",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "region": "San José",
+      "fuente": "https://www.gamcultural.com/cr/events/1903766/show-inmersivo-homenaje-a-pink-floyd-echoes-through-time",
+      "nota": "Show inmersivo homenaje a Pink Floyd; verificado en GAM Cultural por Mike 2026-12-27.",
+      "categoria": "Rock y Metal",
+      "provincia": "San José"
+    },
+    {
       "banda": "Alcest — Les Chants de L'Aurore (Latin America 2027)",
       "bar": "Pepper's Club",
       "fecha": "2027-02-09",
@@ -273,6 +289,36 @@
       "categoria": "Rock y Metal",
       "provincia": "San José",
       "imagen": "categorias/rock-y-metal.svg"
+    },
+    {
+      "banda": "BRAGOLIN + CARRELLEE",
+      "bar": "Amón Solar",
+      "fecha": "2027-02-12",
+      "hora": "Por confirmar",
+      "cover": "Por confirmar",
+      "flyer": "",
+      "imagen": "categorias/rock-y-metal.svg",
+      "direccion_display": "Calle 3, Av 9-11, Barrio Amón, San José",
+      "region": "San José",
+      "fuente": "https://www.gamcultural.com/cr/events/1878390/bragolin-carrellee",
+      "nota": "Verificado en GAM Cultural por Mike 2026-12-27; hora y precio por confirmar, sin póster oficial.",
+      "categoria": "Rock y Metal",
+      "provincia": "San José"
+    },
+    {
+      "banda": "Lo mejor de Toto & Journey",
+      "bar": "Jazz Café Escazú",
+      "fecha": "2027-02-18",
+      "hora": "20:00",
+      "cover": "₡12.500 preventa / ₡15.000 día del evento",
+      "flyer": "",
+      "imagen": "categorias/rock-y-metal.svg",
+      "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
+      "region": "San José",
+      "fuente": "https://www.gamcultural.com/cr/events/1900676/lo-mejor-de-toto-journey",
+      "nota": "Verificado en GAM Cultural por Mike 2026-12-27; sin póster oficial.",
+      "categoria": "Rock y Metal",
+      "provincia": "San José"
     },
     {
       "banda": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
