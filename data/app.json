@@ -8890,5 +8890,17 @@
       "logo": "",
       "logo_fuente": ""
     }
+  ],
+  "contactos": [
+    {
+      "nombre": "Michael Fuentes",
+      "rol": "Contacto Drinkers",
+      "telefono": "62033440"
+    },
+    {
+      "nombre": "Josué Alonso",
+      "rol": "Contacto Drinkers",
+      "telefono": "86404089"
+    }
   ]
 }
