@@ -1,4 +1,4 @@
-import { DATA_URL_LIVE, DATA_URL_FALLBACK, ASSETS_BASE } from "./config.js";
+import { DATA_URL_LIVE, DATA_URL_FALLBACK, ASSETS_BASE, CONTACTS } from "./config.js";
 import { slug, norm, extractPhone } from "./utils.js";
 
 // Carga los datos en vivo desde GitHub Pages; si falla (sin red, etc.)
@@ -81,7 +81,16 @@ function normalize(raw) {
   }
   const bands = [...bandMap.values()].sort((a, b) => a.name.localeCompare(b.name));
 
+  // Contacto desde el repo (data/app.json contactos); el config local
+  // es solo respaldo si el repo no trae nada. Cambiar numero en el repo
+  // actualiza web y APK sin recompilar.
+  const contacts = (Array.isArray(raw.contactos) ? raw.contactos : [])
+    .filter((c) => c && (c.nombre || c.name) && (c.telefono || c.phone))
+    .map((c) => ({ name: c.nombre || c.name, role: c.rol || c.role || "Contacto Drinkers",
+                   phone: String(c.telefono || c.phone) }));
+
   return {
+    contacts: contacts.length ? contacts : CONTACTS,
     updatedAt: raw.actualizado || "",
     windowDays: raw.ventana_dias || null,
     categorias, genres, provincias, events, bars, bands,

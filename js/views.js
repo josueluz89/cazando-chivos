@@ -231,10 +231,11 @@ export function viewSettings(data, state) {
   </section>`;
 }
 
-export function viewContact() {
+export function viewContact(data) {
+  const contacts = (data && data.contacts && data.contacts.length) ? data.contacts : CONTACTS;
   return `<section>${sectionHead("Contacto", `Hablá con el equipo de ${APP_NAME} por WhatsApp o llamada`)}
     <div class="grid">
-      ${CONTACTS.map((c) => `<article class="card"><div class="card-body">
+      ${contacts.map((c) => `<article class="card"><div class="card-body">
         <h3 class="card-title">${esc(c.name)}</h3>
         <p class="card-meta">${esc(c.role)} · ${esc(c.phone)}</p>
         <div class="actions">

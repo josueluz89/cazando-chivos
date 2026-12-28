@@ -7,6 +7,6 @@ export const TIMEZONE = "America/Costa_Rica";
 export const APP_NAME = "Drinkers";
 export const CONTACTS = [
   { name: "Michael Fuentes", role: "Contacto Drinkers", phone: "62033440" },
-  { name: "Josué Alonso", role: "Contacto Drinkers", phone: "87404089" },
+  { name: "Josué Alonso", role: "Contacto Drinkers", phone: "86404089" },
 ];
 export const STORAGE_KEY = "drinkers.v1";

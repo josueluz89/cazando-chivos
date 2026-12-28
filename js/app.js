@@ -28,7 +28,22 @@ function parseRoute() {
   return { section, id: id ? decodeURIComponent(id) : "" };
 }
 
+function renderFooterContactos() {
+  const el = document.getElementById("footer-contactos");
+  if (!el || !data || !data.contacts) return;
+  el.textContent = "";
+  data.contacts.forEach((c, i) => {
+    if (i) el.append(" · ");
+    const a = document.createElement("a");
+    a.href = `https://wa.me/506${String(c.phone).replace(/\D/g, "").slice(-8)}`;
+    a.target = "_blank"; a.rel = "noopener";
+    a.textContent = `${c.name} · ${c.phone}`;
+    el.append(a);
+  });
+}
+
 function render() {
+  renderFooterContactos();
   const state = getState();
   if (!data) { main.innerHTML = `<p class="empty" role="status">Cargando cartelera…</p>`; return; }
   // Primero los géneros que desea el cliente, antes que la cuenta.
@@ -53,7 +68,7 @@ function render() {
   else if (section === "bandas") main.innerHTML = V.viewBands(data, state, filterValues.bandas);
   else if (section === "favoritos") main.innerHTML = V.viewFavorites(data, state);
   else if (section === "configuracion") main.innerHTML = V.viewSettings(data, state);
-  else if (section === "contacto") main.innerHTML = V.viewContact();
+  else if (section === "contacto") main.innerHTML = V.viewContact(data);
   else main.innerHTML = V.viewHome(data, state);
 
   bindFilters(section);
