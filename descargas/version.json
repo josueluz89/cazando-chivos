@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apk": "https://josueluz89.github.io/cazando-chivos/descargas/drinkers-debug.apk",
-  "notas": "La app avisa sola si sale una version nueva en el repo y se actualiza desde ahi."
+  "notas": "Splash con el brindis grande y completo al entrar."
 }
