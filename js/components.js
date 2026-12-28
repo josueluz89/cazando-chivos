@@ -65,18 +65,26 @@ export function eventCard(e, { isFav = false, following = false, bandId = "" } =
 }
 
 export function barCard(b, { isFav = false, nextEvent = null } = {}) {
+  // Imagen oficial: afiche del chivo o logo oficial. Sin imagen no se publica
+  // (las vistas solo llaman barCard con bares con chivo e imagen oficial).
+  const img = (nextEvent && (nextEvent.flyer || nextEvent.bandLogo)) || b.logo || "";
+  const isToday = nextEvent && nextEvent.date === todayCR();
   return `<article class="card bar-card">
+    ${img ? `<a class="card-media" href="#/bar/${esc(b.id)}" aria-label="Ver ${esc(b.name)}">
+           <img src="${esc(img)}" alt="Imagen oficial de ${esc(nextEvent ? nextEvent.band : b.name)}" loading="lazy" onerror="this.closest('.card-media').remove()">
+         </a>` : ""}
     <div class="card-body">
       <div class="card-top">
         <span class="badge">${esc(b.category || "Bar")}</span>
         ${b.province ? `<span class="badge badge-soft">${esc(b.province)}</span>` : ""}
+        ${isToday ? `<span class="badge badge-today">¡HOY!</span>` : ""}
         ${favBtn("bar", b.id, isFav, b.name)}
       </div>
       <h3 class="card-title">${logoImg(b.logo, b.name, "logo-inline")}<a href="#/bar/${esc(b.id)}">${esc(b.name)}</a></h3>
       ${b.style ? `<p class="card-meta">${esc(b.style)}</p>` : ""}
       ${b.address ? `<p class="card-meta">${esc(b.address)}</p>` : ""}
       ${nextEvent
-        ? `<p class="card-next">Próximo: <a href="#/evento/${esc(nextEvent.id)}">${esc(nextEvent.band)}</a> · ${esc(fmtDate(nextEvent.date))}</p>`
+        ? `<p class="card-next">Próximo chivo: <a href="#/evento/${esc(nextEvent.id)}">${esc(nextEvent.band)}</a> · ${esc(fmtDate(nextEvent.date))} · ${esc(fmtTime(nextEvent.time))}</p>`
         : `<p class="card-meta muted">Sin eventos próximos en cartelera</p>`}
     </div>
   </article>`;

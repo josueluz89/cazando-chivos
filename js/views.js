@@ -9,6 +9,17 @@ const evOpts = (state, e, isFav) => ({ isFav, bandId: slug(e.band),
   following: (state.followedBands || []).includes(slug(e.band)) });
 const logoVideo = `<video class="logo-video" src="video/drinkers-brindis.mp4" poster="icons/icon-512.png" autoplay muted loop playsinline preload="metadata" aria-label="Drinkers: dos jarras DRIN y KERS brindando"></video>`;
 const grid = (cards) => `<div class="grid">${cards.join("")}</div>`;
+// Solo bares con chivo: próximo evento en cartelera con imagen oficial
+// (afiche del evento o logo oficial del bar/banda). Sin imagen no sale.
+// La publicidad de bares va por aparte, no se mezcla aquí.
+export const imagenOficialBar = (b, next) => (next && (next.flyer || next.bandLogo)) || b.logo || "";
+export const proximoDeBar = (data, b) =>
+  upcoming(data.events).find((e) => e.barId === b.id || norm(e.barName) === norm(b.name)) || null;
+export const baresConChivo = (data) => data.bars
+  .map((b) => ({ b, next: proximoDeBar(data, b) }))
+  .filter(({ b, next }) => next && imagenOficialBar(b, next))
+  .sort((a, b2) => `${a.next.date} ${a.next.time || ""}`.localeCompare(`${b2.next.date} ${b2.next.time || ""}`)
+    || a.b.name.localeCompare(b2.b.name));
 const sectionHead = (title, sub = "") =>
   `<div class="section-head"><h2>${esc(title)}</h2>${sub ? `<p class="muted">${esc(sub)}</p>` : ""}</div>`;
 
@@ -16,18 +27,15 @@ export function viewHome(data, state) {
   const mine = upcoming(data.events, state.genres);
   const today = mine.filter((e) => e.date === todayCR());
   const fav = (e) => state.favEvents.includes(e.id);
-  const barsWithNext = data.bars
-    .map((b) => ({ b, next: upcoming(data.events).find((e) => e.barId === b.id) }))
-    .filter((x) => x.next)
-    .sort((a, b) => a.next.date.localeCompare(b.next.date))
-    .slice(0, 6);
+  const conChivo = baresConChivo(data);
+  const barsWithNext = conChivo.slice(0, 6);
   const name = state.user?.name ? `, ${state.user.name.split(" ")[0]}` : "";
   return `
   <section class="hero">
     ${logoVideo}
     <p class="eyebrow">Drinkers · Música en vivo · Costa Rica</p>
     <h1>Hola${esc(name)}. ¿Qué suena hoy?</h1>
-    <p class="hero-sub">${data.events.length} conciertos y ${data.bars.length} locales en cartelera,
+    <p class="hero-sub">${data.events.length} conciertos y ${conChivo.length} bares con chivo en cartelera,
       en ${data.provincias.length} provincias. Datos actualizados ${esc(fmtDate((data.updatedAt || "").slice(0, 10)))}.</p>
     ${state.genres.length
       ? `<p class="hero-genres">Tus géneros: ${state.genres.map((g) => `<span class="badge">${esc(g)}</span>`).join(" ")}
@@ -35,7 +43,7 @@ export function viewHome(data, state) {
       : `<p class="hero-genres">Estás viendo todos los géneros. <a href="#/configuracion">Elegí los tuyos</a></p>`}
     <div class="hero-actions">
       <a class="btn btn-primary" href="#/conciertos">Ver conciertos</a>
-      <a class="btn" href="#/bares">Explorar bares</a>
+      <a class="btn" href="#/bares">Bares con chivo</a>
     </div>
   </section>
   ${today.length ? `<section>${sectionHead("Hoy en vivo", "Conciertos de hoy según tus géneros")}
@@ -50,9 +58,9 @@ export function viewHome(data, state) {
       return mine2.length ? grid(mine2.slice(0, 6).map((e) => eventCard(e, evOpts(state, e, fav(e)))))
         : emptyState("Tus bandas seguidas no tienen concierto próximo en cartelera."); })()}
     <p class="more"><a class="btn" href="#/bandas">Ver bandas</a></p></section>` : ""}
-  <section>${sectionHead("Bares con próximo evento")}
+  <section>${sectionHead("Bares con chivo", "Ordenados por fecha más cercana")}
     ${grid(barsWithNext.map(({ b, next }) => barCard(b, { isFav: state.favBars.includes(b.id), nextEvent: next })))}
-    <p class="more"><a class="btn" href="#/bares">Ver todos los bares</a></p>
+    <p class="more"><a class="btn" href="#/bares">Ver bares con chivo</a></p>
   </section>`;
 }
 
@@ -66,23 +74,25 @@ export function viewEvents(data, state, values) {
 }
 
 export function viewBars(data, state, values) {
-  const list = filterBars(data.bars, values);
-  const nextOf = (b) => upcoming(data.events).find((e) => e.barId === b.id) || null;
-  const sorted = [...list].sort((a, b) => {
-    const na = nextOf(a), nb = nextOf(b);
-    if (na && nb) return na.date.localeCompare(nb.date);
-    return na ? -1 : nb ? 1 : a.name.localeCompare(b.name);
+  // Solo bares con chivo en cartelera (con imagen oficial), por fecha cercana.
+  // Los bares sin actividad no salen: su publicidad va por aparte.
+  const q = norm(values.query || "");
+  const list = baresConChivo(data).filter(({ b, next }) => {
+    if (values.genre && norm(next.category) !== norm(values.genre) && norm(b.category) !== norm(values.genre)) return false;
+    if (values.province && norm(b.province || next.province) !== norm(values.province)) return false;
+    if (q && !norm(`${b.name} ${b.address} ${b.style} ${b.category} ${b.province} ${next.band}`).includes(q)) return false;
+    return true;
   });
-  return `<section>${sectionHead("Bares y locales", `${list.length} de ${data.bars.length} locales · primero los que tienen próximo evento`)}
+  return `<section>${sectionHead("Bares con chivo", `${list.length} bares con concierto en cartelera · ordenados por fecha más cercana`)}
     ${filterBar({ genres: data.genres, provincias: data.provincias, values, showDate: false })}
-    ${sorted.length ? grid(sorted.map((b) => barCard(b, { isFav: state.favBars.includes(b.id), nextEvent: nextOf(b) })))
-      : emptyState("Ningún local calza con esos filtros.")}
+    ${list.length ? grid(list.map(({ b, next }) => barCard(b, { isFav: state.favBars.includes(b.id), nextEvent: next })))
+      : emptyState("Ningún bar con chivo calza con esos filtros.", "Solo salen los bares que tienen concierto en cartelera.")}
   </section>`;
 }
 
 export function viewFavorites(data, state) {
   const events = data.events.filter((e) => state.favEvents.includes(e.id));
-  const bars = data.bars.filter((b) => state.favBars.includes(b.id));
+  const bars = baresConChivo(data).filter(({ b }) => state.favBars.includes(b.id));
   if (!events.length && !bars.length) {
     return `<section>${sectionHead("Favoritos")}
       ${emptyState("Todavía no guardaste favoritos.", "Tocá el corazón ♡ en un concierto o un bar para guardarlo aquí.")}
@@ -90,7 +100,7 @@ export function viewFavorites(data, state) {
   }
   return `<section>${sectionHead("Favoritos", "Guardados en este dispositivo")}
     ${events.length ? `<h3 class="subhead">Conciertos (${events.length})</h3>${grid(events.map((e) => eventCard(e, evOpts(state, e, true))))}` : ""}
-    ${bars.length ? `<h3 class="subhead">Bares (${bars.length})</h3>${grid(bars.map((b) => barCard(b, { isFav: true, nextEvent: upcoming(data.events).find((e) => e.barId === b.id) || null })))}` : ""}
+    ${bars.length ? `<h3 class="subhead">Bares con chivo (${bars.length})</h3>${grid(bars.map(({ b, next }) => barCard(b, { isFav: true, nextEvent: next })))}` : ""}
   </section>`;
 }
 
