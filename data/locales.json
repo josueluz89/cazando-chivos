@@ -5134,5 +5134,29 @@
     "menu": [],
     "logo": "https://www.elgatonegrocostarica.com/assets/images/official/hero-cat.png",
     "logo_fuente": "https://www.elgatonegrocostarica.com/"
+  },
+  {
+    "nombre": "Club Mambo",
+    "direccion": "San José",
+    "estilo": "Club, música electrónica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "San José",
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
+  },
+  {
+    "nombre": "La Catedral, Nosara",
+    "direccion": "Nosara, Guanacaste",
+    "estilo": "Club, música electrónica",
+    "historial": [],
+    "telefono": "",
+    "categoria": "Electrónica",
+    "provincia": "Guanacaste",
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   }
 ]

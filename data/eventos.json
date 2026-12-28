@@ -1,37 +1,5 @@
 [
   {
-    "banda": "Firepit — Estreno del disco “The Truth” (rock en inglés)",
-    "bar": "Central Pub London Room",
-    "fecha": "2026-11-12",
-    "hora": "20:00",
-    "cover": "₡12.500",
-    "flyer": "flyers/firepit-estreno-del-disco-the-truth-rock-en-inglés-2026-11-12.jpg",
-    "direccion_display": "Av 2, Calle 38-40, Paseo Colón, San José",
-    "region": "San José",
-    "fuente": "https://www.teletica.com/entretenimiento/banda-costarricense-firepit-estrena-este-jueves-su-segundo-disco_420971",
-    "entradas": "Venta en Tiquetebox",
-    "categoria": "Rock y Metal",
-    "provincia": "San José",
-    "logo_banda": "",
-    "logo_banda_fuente": ""
-  },
-  {
-    "banda": "CRIM (punk rock, gira despedida)",
-    "bar": "Amon Solar",
-    "cover": "Desde ₡8.000",
-    "direccion_display": "Calle 3, Barrio Amón, San José",
-    "entradas": "starticket",
-    "fecha": "2026-11-12",
-    "flyer": "flyers/crim-punk-rock-gira-despedida-2026-11-12.png",
-    "fuente": "https://www.starticket.cr",
-    "hora": "7:30 PM",
-    "region": "San José",
-    "categoria": "Rock y Metal",
-    "provincia": "San José",
-    "logo_banda": "",
-    "logo_banda_fuente": ""
-  },
-  {
     "banda": "Sin Anestesia: The Riot Company + Morfinx + Gorilla Fun",
     "bar": "Stereo Caníbal",
     "cover": "Preventa $10,40 / General $12,60",
@@ -2505,6 +2473,23 @@
     "logo_banda_fuente": ""
   },
   {
+    "banda": "Jazz Subterráneo — Ultimo Jazz del Año!",
+    "bar": "Amón Solar",
+    "categoria": "Jazz y Blues",
+    "provincia": "San José",
+    "region": "San José",
+    "fecha": "2026-12-29",
+    "hora": "21:30",
+    "cover": "",
+    "flyer": "https://r2.starticket.cr/cdn-cgi/image/width=1080,quality=80/o/2776/e/11013/vZf8MQQqzU8Jf88qan4HjQrcY51cpVvHZrxjOYKM.png",
+    "logo_banda": "",
+    "logo_banda_fuente": "",
+    "direccion_display": "Amón Solar, San José",
+    "fuente": "https://starticket.cr/e/ultimo-jazz-del-ano/11013",
+    "entradas": "",
+    "nota": ""
+  },
+  {
     "banda": "Dimensión Costeña",
     "bar": "El Establo de Chacón",
     "fecha": "2026-12-29",
@@ -3176,6 +3161,23 @@
     "logo_banda_fuente": ""
   },
   {
+    "banda": "Hypechepe, Javier Chaves, Kovblack, Kharlos Chan, Wrong Department — FIRST OF THE YEAR @ MAMBO",
+    "bar": "Club Mambo",
+    "categoria": "Electrónica",
+    "provincia": "San José",
+    "region": "San José",
+    "fecha": "2027-01-01",
+    "hora": "21:00",
+    "cover": "",
+    "flyer": "https://r2.starticket.cr/cdn-cgi/image/width=1080,quality=80/o/3367/e/11010/A23ZV3Fqg8lQbULwmNKlwkV7t1JhJDpxL9PwXuDy.png",
+    "logo_banda": "",
+    "logo_banda_fuente": "",
+    "direccion_display": "Club Mambo, San José",
+    "fuente": "https://starticket.cr/e/first-of-the-year-at-mambo/11010",
+    "entradas": "",
+    "nota": ""
+  },
+  {
     "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
     "bar": "Crazy Monkey Tamarindo (Hotel Best Western Tamarindo Vista Villas)",
     "categoria": "Electrónica",
@@ -3604,6 +3606,23 @@
     "imagen": ""
   },
   {
+    "banda": "Joseph Capriati + Karretero + Roberto Corrales (3AM)",
+    "bar": "The WareHouse",
+    "categoria": "Electrónica",
+    "provincia": "San José",
+    "region": "San José",
+    "fecha": "2027-01-08",
+    "hora": "22:00",
+    "cover": "",
+    "flyer": "https://r2.starticket.cr/cdn-cgi/image/width=1080,quality=80/o/39/e/10821/bhYy9OD8EKTXOWzQRi3csujS7ZdrCs8aveJFovtg.png",
+    "logo_banda": "",
+    "logo_banda_fuente": "",
+    "direccion_display": "La Uruca, San José",
+    "fuente": "https://starticket.cr/e/3am-presenta-joseph-capriati/10821",
+    "entradas": "",
+    "nota": ""
+  },
+  {
     "banda": "Liberación Punk + Gorilla Fun",
     "bar": "Bar Klandestino",
     "fecha": "2027-01-09",
@@ -3687,6 +3706,23 @@
     "region": "San José",
     "logo_banda": "",
     "logo_banda_fuente": ""
+  },
+  {
+    "banda": "DJ Wim Hof, J.Howard b2b Dennis James, Sparkle City Disco, Burika — Lost Forest: Capricorn Rising",
+    "bar": "La Catedral, Nosara",
+    "categoria": "Electrónica",
+    "provincia": "Guanacaste",
+    "region": "Guanacaste",
+    "fecha": "2027-01-10",
+    "hora": "16:30",
+    "cover": "",
+    "flyer": "https://r2.starticket.cr/cdn-cgi/image/width=1080,quality=80/o/1385/e/10967/EH5pXjREHY28wLwnX95tpSfEWl2mgLkFIlY4Tisw.png",
+    "logo_banda": "",
+    "logo_banda_fuente": "",
+    "direccion_display": "La Catedral, Nosara, Guanacaste",
+    "fuente": "https://starticket.cr/e/lost-forest-presents-capricorn-rising/10967",
+    "entradas": "",
+    "nota": ""
   },
   {
     "banda": "AWA Trío",
@@ -5001,6 +5037,23 @@
     "entradas": "",
     "logo_banda": "",
     "logo_banda_fuente": ""
+  },
+  {
+    "banda": "Rosana — Tour 2027",
+    "bar": "Anfiteatro Imperial (Parque Viva)",
+    "categoria": "Baladas y Romántica",
+    "provincia": "Alajuela",
+    "region": "Alajuela",
+    "fecha": "2027-02-14",
+    "hora": "19:00",
+    "cover": "",
+    "flyer": "flyers/rosana-tour-2027-2027-02-14.jpg",
+    "logo_banda": "",
+    "logo_banda_fuente": "",
+    "direccion_display": "Parque Viva, La Guácima, Alajuela",
+    "fuente": "https://www.gamcultural.com/cr/events/1858218/rosana-tour-2027",
+    "entradas": "",
+    "nota": "Entradas en eticket.cr"
   },
   {
     "banda": "Lo mejor de Toto & Journey",
