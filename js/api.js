@@ -55,6 +55,8 @@ function normalize(raw) {
       // Solo imagen real oficial: placeholder generico categorias/*.svg no se muestra.
       flyer: e.flyer && !String(e.flyer).startsWith("categorias/") ? asset(e.flyer) : "",
       bandLogo: asset(e.logo_banda),
+      // Respaldo de portada (igual que la APK): logo oficial del bar.
+      barLogo: bar ? bar.logo : "",
       address: e.direccion_display || (bar ? bar.address : ""),
       note: e.nota || "",
       tickets: e.entradas || "",

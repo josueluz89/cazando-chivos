@@ -1,5 +1,5 @@
 import { esc, fmtDate, fmtTime, waLink, telLink, todayCR, norm } from "./utils.js";
-import { eventCard, barCard, bandCard, followBtn, logoImg, emptyState, filterBar, genreChips } from "./components.js";
+import { eventCard, barCard, bandCard, followBtn, logoImg, emptyState, filterBar, genreChips, eventCover, coverImg } from "./components.js";
 import { slug } from "./utils.js";
 import { filterEvents, filterBars, upcoming } from "./filters.js";
 import { wazeLink, mapsLink, reserveWhatsApp } from "./actions.js";
@@ -12,7 +12,8 @@ const grid = (cards) => `<div class="grid">${cards.join("")}</div>`;
 // Solo bares con chivo: próximo evento en cartelera con imagen oficial
 // (afiche del evento o logo oficial del bar/banda). Sin imagen no sale.
 // La publicidad de bares va por aparte, no se mezcla aquí.
-export const imagenOficialBar = (b, next) => (next && (next.flyer || next.bandLogo)) || b.logo || "";
+export const imagenOficialBar = (b, next) =>
+  (next && eventCover({ ...next, barLogo: next.barLogo || b.logo })) || b.logo || "";
 export const proximoDeBar = (data, b) =>
   upcoming(data.events).find((e) => e.barId === b.id || norm(e.barName) === norm(b.name)) || null;
 export const baresConChivo = (data) => data.bars
@@ -112,8 +113,8 @@ export function viewEventDetail(data, state, event) {
   return `<article class="detail">
     <p><a href="#/conciertos">← Volver a conciertos</a></p>
     <div class="detail-grid">
-      <div class="detail-media ${event.flyer ? "" : "media-fallback"}">
-        ${event.flyer ? `<img src="${esc(event.flyer)}" alt="Afiche de ${esc(event.band)}" onerror="this.parentElement.classList.add('media-fallback');this.remove()">` : `<span aria-hidden="true">♪</span>`}
+      <div class="detail-media ${eventCover(event) ? "" : "media-fallback"}">
+        ${eventCover(event) ? coverImg(event, `Afiche de ${event.band}`, "this.parentElement.classList.add('media-fallback');this.remove()") : `<span aria-hidden="true">♪</span>`}
       </div>
       <div>
         <div class="card-top">

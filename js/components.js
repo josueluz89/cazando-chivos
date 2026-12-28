@@ -27,6 +27,22 @@ export const logoImg = (logo, name, cls = "logo-img") => logo
   ? `<img class="${cls}" src="${esc(logo)}" alt="Logo de ${esc(name)}" loading="lazy" onerror="this.remove()">`
   : "";
 
+// Portada del evento, mismo respaldo que la APK: afiche oficial, si no
+// logo oficial de la banda, si no logo oficial del bar. Si el afiche no
+// dibuja (ej. enlace a pagina de Facebook, no archivo), el onerror cae
+// al siguiente candidato en vez de dejar el cuadro vacio.
+export const coverCandidates = (e) =>
+  [...new Set([e && e.flyer, e && e.bandLogo, e && e.barLogo].filter(Boolean))];
+export const eventCover = (e) => coverCandidates(e)[0] || "";
+const coverOnError = (fallback, failJs) =>
+  `if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{${failJs}}`;
+export const coverImg = (e, alt, failJs) => {
+  const [cover, fallback = ""] = coverCandidates(e);
+  return cover
+    ? `<img src="${esc(cover)}" data-fallback="${esc(fallback)}" alt="${esc(alt)}" loading="lazy" onerror="${coverOnError(fallback, failJs)}">`
+    : "";
+};
+
 export function bandCard(b, { following = false, nextEvent = null } = {}) {
   return `<article class="card band-card"><div class="card-body">
     <div class="band-head">
@@ -44,9 +60,9 @@ export function bandCard(b, { following = false, nextEvent = null } = {}) {
 export function eventCard(e, { isFav = false, following = false, bandId = "" } = {}) {
   const isToday = e.date === todayCR();
   return `<article class="card event-card">
-    ${e.flyer
+    ${eventCover(e)
       ? `<a class="card-media" href="#/evento/${esc(e.id)}" aria-label="Ver detalle de ${esc(e.band)}">
-           <img src="${esc(e.flyer)}" alt="Afiche de ${esc(e.band)}" loading="lazy" onerror="this.closest('.card-media').classList.add('media-fallback');this.remove()">
+           ${coverImg(e, `Afiche de ${e.band}`, "this.closest('.card-media').classList.add('media-fallback');this.remove()")}
          </a>`
       : `<a class="card-media media-fallback" href="#/evento/${esc(e.id)}" aria-label="Ver detalle de ${esc(e.band)}"><span aria-hidden="true">♪</span></a>`}
     <div class="card-body">
@@ -67,11 +83,12 @@ export function eventCard(e, { isFav = false, following = false, bandId = "" } =
 export function barCard(b, { isFav = false, nextEvent = null } = {}) {
   // Imagen oficial: afiche del chivo o logo oficial. Sin imagen no se publica
   // (las vistas solo llaman barCard con bares con chivo e imagen oficial).
-  const img = (nextEvent && (nextEvent.flyer || nextEvent.bandLogo)) || b.logo || "";
+  const imgEvent = nextEvent ? { ...nextEvent, barLogo: nextEvent.barLogo || b.logo } : { barLogo: b.logo };
+  const img = eventCover(imgEvent);
   const isToday = nextEvent && nextEvent.date === todayCR();
   return `<article class="card bar-card">
     ${img ? `<a class="card-media" href="#/bar/${esc(b.id)}" aria-label="Ver ${esc(b.name)}">
-           <img src="${esc(img)}" alt="Imagen oficial de ${esc(nextEvent ? nextEvent.band : b.name)}" loading="lazy" onerror="this.closest('.card-media').remove()">
+           ${coverImg(imgEvent, `Imagen oficial de ${nextEvent ? nextEvent.band : b.name}`, "this.closest('.card-media').remove()")}
          </a>` : ""}
     <div class="card-body">
       <div class="card-top">
