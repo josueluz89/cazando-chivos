@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T15:15:03-06:00",
+  "actualizado": "2026-12-29T15:14:47-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -32,108 +32,6 @@
     "Limón"
   ],
   "eventos": [
-    {
-      "banda": "Sean Paul, Blaiz Fayah, Toledo-DJP & Pure Vibez Band, Gimario, Bombocat, Keiz, Edo DJ, Ash, DJ Luyah, DJ Kalu",
-      "bar": "Baulas Sunset Community",
-      "fecha": "2026-12-28",
-      "hora": "15:00",
-      "cover": "Coco Pass ₡22.500/₡28.000/₡33.000, Grito Plus ₡35.000/₡40.000/₡47.500, Lounge ₡50.000/₡55.000, Club Davivienda ₡100.000/₡125.000 (fase vigente por confirmar)",
-      "flyer": "flyers/sean-paul-blaiz-fayah-toledo-djp-pure-vibez-band-gimario-bombocat-keiz-edo-dj-as-2026-12-28.jpg",
-      "direccion_display": "Huacas, Santa Cruz",
-      "region": "Santa Cruz",
-      "categoria": "Reggae",
-      "provincia": "Guanacaste",
-      "fuente": "https://crhoy.com/entretenimiento/sean-paul-regresa-para-encabezar-cierre-de-ano-en-cocoland-2026/",
-      "nota": "COCOLAND 2026, 15:00-02:00, +18; Reguetón y Urbano también",
-      "entradas": "",
-      "logo_banda": "",
-      "logo_banda_fuente": ""
-    },
-    {
-      "banda": "John O'Neal",
-      "bar": "Laggus, El Establo",
-      "fecha": "2026-12-28",
-      "hora": "18:00",
-      "cover": "",
-      "flyer": "flyers/john-o-neal-2026-12-28.png",
-      "direccion_display": "Monteverde/Cerro Plano",
-      "region": "Monteverde",
-      "categoria": "Pop",
-      "provincia": "Puntarenas",
-      "fuente": "https://monteverdeticket.com/es/eventos",
-      "nota": "evento en hotel: va como evento, NO como local de catálogo; precio/categoría por confirmar",
-      "entradas": "",
-      "logo_banda": "",
-      "logo_banda_fuente": ""
-    },
-    {
-      "banda": "Bryan Sanchez",
-      "bar": "Refugio Tamarindo",
-      "fecha": "2026-12-28",
-      "hora": "19:30",
-      "cover": "",
-      "flyer": "flyers/bryan-sanchez-2026-12-28.jpg",
-      "direccion_display": "Refugio, Tamarindo, Guanacaste",
-      "region": "Guanacaste",
-      "provincia": "Guanacaste",
-      "categoria": "Pop",
-      "fuente": "https://refugio-cr.com/eventos",
-      "nota": "Precio por confirmar.",
-      "logo_banda": "",
-      "logo_banda_fuente": ""
-    },
-    {
-      "banda": "Freddy Rodríguez y Uranio",
-      "bar": "La Isla 1977 / La Isla de Lima",
-      "fecha": "2026-12-28",
-      "hora": "20:00",
-      "cover": "",
-      "flyer": "flyers/freddy-rodriguez-y-uranio-2026-12-28.jpg",
-      "direccion_display": "La Lima, Cartago",
-      "region": "La Lima",
-      "categoria": "Baladas y Romántica",
-      "provincia": "Cartago",
-      "fuente": "https://www.facebook.com/groups/427110962255211/permalink/1732299471736347/",
-      "nota": "Precio por confirmar",
-      "entradas": "",
-      "logo_banda": "",
-      "logo_banda_fuente": ""
-    },
-    {
-      "banda": "Grupo Kalúa + Calle 8",
-      "bar": "Campo Ferial de Zapote",
-      "fecha": "2026-12-28",
-      "hora": "20:00",
-      "cover": "",
-      "flyer": "https://www.facebook.com/photo.php?fbid=1615291653958078&set=a.252263486927575&type=3",
-      "direccion_display": "Campo Ferial de Zapote, San José",
-      "region": "San José",
-      "provincia": "San José",
-      "categoria": "Salsa y Tropical",
-      "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-      "nota": "Fiestas de Zapote. Precio por confirmar. Búsqueda Mike 2026-12-27.",
-      "logo_banda": "",
-      "logo_banda_fuente": "",
-      "imagen": ""
-    },
-    {
-      "banda": "Jecsinior Jara",
-      "bar": "Fiestas Altos de Peralta",
-      "fecha": "2026-12-28",
-      "hora": "20:00",
-      "cover": "",
-      "flyer": "https://www.facebook.com/photo.php?fbid=1565641382277650&set=a.490818606426605&type=3",
-      "imagen": "",
-      "direccion_display": "Altos de Peralta, Grecia, Alajuela",
-      "region": "Grecia",
-      "categoria": "Regional y Ranchera",
-      "provincia": "Alajuela",
-      "fuente": "https://www.facebook.com/permalink.php?story_fbid=pfbid02NS9tG19t41MXCEWq13Tymp3A9WdBYyEV8HNurnfY2EZTG87s9tTkSU7eKpyLbtbgl&id=100064954092778",
-      "nota": "Precio y lugar exacto dentro de las fiestas por confirmar.",
-      "entradas": "",
-      "logo_banda": "",
-      "logo_banda_fuente": ""
-    },
     {
       "banda": "La Kuarta + Jecsinior Jara",
       "bar": "Campo Ferial de Zapote",
@@ -2921,6 +2819,23 @@
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
+    },
+    {
+      "banda": "NOTHING",
+      "bar": "Club Oasis",
+      "categoria": "Rock y Metal",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-02-27",
+      "hora": "20:00",
+      "cover": "₡22.650",
+      "flyer": "flyers/nothing-2027-02-27.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Oasis, La Calle, Calle 61, San Pedro, Montes de Oca",
+      "fuente": "https://www.gamcultural.com/cr/events/1875672/nothing",
+      "entradas": "Fase 1 ₡22.650 en Vibe (Early Bird ₡19.850 agotado); cupo limitado",
+      "nota": "Shoegaze / rock alternativo. Regresa a Costa Rica; póster oficial de gira Latin America 2027 verificado como archivo de imagen directo. Boletera Vibe: https://vibenow.io/cr/e/nothing/10332"
     }
   ],
   "locales": [
@@ -8059,6 +7974,30 @@
       "menu": [],
       "logo": "https://www.elgatonegrocostarica.com/assets/images/official/hero-cat.png",
       "logo_fuente": "https://www.elgatonegrocostarica.com/"
+    },
+    {
+      "nombre": "Club Mambo",
+      "direccion": "San José",
+      "estilo": "Club, música electrónica",
+      "historial": [],
+      "telefono": "",
+      "categoria": "Electrónica",
+      "provincia": "San José",
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Catedral, Nosara",
+      "direccion": "Nosara, Guanacaste",
+      "estilo": "Club, música electrónica",
+      "historial": [],
+      "telefono": "",
+      "categoria": "Electrónica",
+      "provincia": "Guanacaste",
+      "menu": [],
+      "logo": "",
+      "logo_fuente": ""
     }
   ],
   "bandas": [
@@ -9108,6 +9047,12 @@
     },
     {
       "nombre": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
+      "categoria": "Rock y Metal",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "NOTHING",
       "categoria": "Rock y Metal",
       "logo": "",
       "logo_fuente": ""
