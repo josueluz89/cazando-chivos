@@ -1,5 +1,5 @@
 {
- "stamp": "20261230-0603",
+ "stamp": "20261230-2116",
  "novedades": [
   {
    "bar": "Mercadito La California",
@@ -7,16 +7,16 @@
    "tipo": "cambio_detectado",
    "titulo": "",
    "imagenes": [
-    "candidatos/20261230-0603/mercadito-la-california-7db738b9.jpg",
-    "candidatos/20261230-0603/mercadito-la-california-3054d14b.jpg",
-    "candidatos/20261230-0603/mercadito-la-california-29e378c4.png",
-    "candidatos/20261230-0603/mercadito-la-california-b7927ad7.png",
-    "candidatos/20261230-0603/mercadito-la-california-e56144b6.png",
-    "candidatos/20261230-0603/mercadito-la-california-6b4d4a1f.png",
-    "candidatos/20261230-0603/mercadito-la-california-2b8f49fc.png",
-    "candidatos/20261230-0603/mercadito-la-california-6ddd4d5d.png",
-    "candidatos/20261230-0603/mercadito-la-california-e832d9f8.png",
-    "candidatos/20261230-0603/mercadito-la-california-bc4eae63.png"
+    "candidatos/20261230-2116/mercadito-la-california-7db738b9.jpg",
+    "candidatos/20261230-2116/mercadito-la-california-3054d14b.jpg",
+    "candidatos/20261230-2116/mercadito-la-california-29e378c4.png",
+    "candidatos/20261230-2116/mercadito-la-california-b7927ad7.png",
+    "candidatos/20261230-2116/mercadito-la-california-6b4d4a1f.png",
+    "candidatos/20261230-2116/mercadito-la-california-e56144b6.png",
+    "candidatos/20261230-2116/mercadito-la-california-2b8f49fc.png",
+    "candidatos/20261230-2116/mercadito-la-california-6ddd4d5d.png",
+    "candidatos/20261230-2116/mercadito-la-california-e832d9f8.png",
+    "candidatos/20261230-2116/mercadito-la-california-bc4eae63.png"
    ]
   },
   {
@@ -29,8 +29,10 @@
   {
    "bar": "Palacio de los Deportes",
    "fuente": "https://www.heredia.go.cr/",
-   "tipo": "fuente_caida",
-   "detalle": "TimeoutError: The read operation timed out"
+   "tipo": "cambio_detectado",
+   "titulo": "Inicio | Portal Municipalidad de Heredia",
+   "imagenes": [],
+   "logo_bar": true
   }
  ],
  "pendientes": [
