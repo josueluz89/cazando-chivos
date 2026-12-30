@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T21:42:05-06:00",
+  "actualizado": "2026-12-29T21:42:37-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -2398,6 +2398,24 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Revolver (tributo a The Beatles)",
+      "bar": "Bar Reflexiones",
+      "categoria": "Rock y Metal",
+      "provincia": "Heredia",
+      "region": "Heredia",
+      "fecha": "2027-01-30",
+      "hora": "20:00",
+      "cover": "",
+      "flyer": "flyers/bar-reflexiones-logo.jpg",
+      "imagen": "",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Santiago, San Rafael de Heredia",
+      "fuente": "https://www.facebook.com/events/2061298077842915/",
+      "entradas": "Reservas: 88141791",
+      "nota": "Noche de clásicos de The Beatles en Bar Rock Reflexiones. Precio por confirmar. Portada: logo oficial del bar (Instagram @bar.rockreflexiones)."
+    },
+    {
       "banda": "Ale Fernández",
       "bar": "Auditorio Casa Oasis",
       "fecha": "2027-01-30",
@@ -3037,7 +3055,7 @@
     },
     {
       "nombre": "Bar Reflexiones",
-      "direccion": "San Rafael de Heredia",
+      "direccion": "Santiago, San Rafael de Heredia",
       "estilo": "Rock clásico, tributos y música original",
       "historial": [
         "Black Cat Project (tributo Red Hot Chili Peppers)",
@@ -3055,8 +3073,8 @@
       "categoria": "Rock y Metal",
       "provincia": "Heredia",
       "menu": [],
-      "logo": "",
-      "logo_fuente": ""
+      "logo": "flyers/bar-reflexiones-logo.jpg",
+      "logo_fuente": "https://www.instagram.com/bar.rockreflexiones/"
     },
     {
       "nombre": "Campo Verde",
@@ -9180,6 +9198,12 @@
     {
       "nombre": "Restart — noche temática Club Teatro",
       "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Revolver (tributo a The Beatles)",
+      "categoria": "Rock y Metal",
       "logo": "",
       "logo_fuente": ""
     },
