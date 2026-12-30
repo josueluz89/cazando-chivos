@@ -499,6 +499,12 @@
       "web": null,
       "facebook": null,
       "instagram": null
+    },
+    {
+      "bar": "Teatro Nacional de Costa Rica",
+      "web": null,
+      "facebook": null,
+      "instagram": null
     }
   ],
   "personas": [
@@ -1986,6 +1992,16 @@
       "nombre": "Revolver (tributo a The Beatles)",
       "facebook": null,
       "nota": "Tributo a The Beatles, Heredia; evento FB 2027-01-30 Bar Reflexiones"
+    },
+    {
+      "nombre": "Carlos Vives y Juanes",
+      "facebook": null,
+      "nota": "Pop, Pedregal 2027-02-13"
+    },
+    {
+      "nombre": "Ainhoa Arteta",
+      "facebook": null,
+      "nota": "Ópera/zarzuela, Teatro Nacional 2027-02-27/28"
     }
   ],
   "municipalidades": [
