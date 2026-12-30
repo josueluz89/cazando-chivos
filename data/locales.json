@@ -197,7 +197,7 @@
   },
   {
     "nombre": "Bar Reflexiones",
-    "direccion": "San Rafael de Heredia",
+    "direccion": "Santiago, San Rafael de Heredia",
     "estilo": "Rock clásico, tributos y música original",
     "historial": [
       "Black Cat Project (tributo Red Hot Chili Peppers)",
@@ -215,8 +215,8 @@
     "categoria": "Rock y Metal",
     "provincia": "Heredia",
     "menu": [],
-    "logo": "",
-    "logo_fuente": ""
+    "logo": "flyers/bar-reflexiones-logo.jpg",
+    "logo_fuente": "https://www.instagram.com/bar.rockreflexiones/"
   },
   {
     "nombre": "Campo Verde",
