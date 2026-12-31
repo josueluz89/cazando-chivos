@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T14:16:04-06:00",
+  "actualizado": "2026-12-31T15:14:09-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -119,7 +119,7 @@
     {
       "banda": "DJ Mako — Año Nuevo",
       "bar": "Rancho Los Delfines",
-      "categoria": "Todos",
+      "categoria": "Electrónica",
       "cover": "",
       "direccion_display": "Tambor",
       "entradas": "",
@@ -129,7 +129,7 @@
       "hora": "19:00",
       "nota": "DJ bailable, desde las 19:00. Cover por confirmar; bufé ₡11.000/$25 por plato, sin constar que sea obligatorio. Caption menciona Los Delfines Golf and Country Club.",
       "provincia": "Puntarenas",
-      "region": "Tambor",
+      "region": "Puntarenas",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -327,7 +327,7 @@
     {
       "banda": "DJ Chava — Baile de Fin de Año",
       "bar": "Bar Cabo Music",
-      "categoria": "Todos",
+      "categoria": "Electrónica",
       "cover": "",
       "direccion_display": "Cabo Blanco de Lepanto",
       "entradas": "",
@@ -337,7 +337,7 @@
       "hora": "21:00",
       "nota": "DJ bailable; categoría fina y precio por confirmar.",
       "provincia": "Puntarenas",
-      "region": "Lepanto",
+      "region": "Puntarenas",
       "logo_banda": "",
       "logo_banda_fuente": ""
     },
@@ -656,7 +656,7 @@
       "fecha": "2027-01-02",
       "hora": "20:00",
       "cover": "",
-      "flyer": "https://www.facebook.com/photo.php?fbid=1615291653958078&set=a.252263486927575&type=3",
+      "flyer": "flyers/fiestas-zapote-2026-2027-conciertos.jpg",
       "direccion_display": "Campo Ferial de Zapote, San José",
       "region": "San José",
       "provincia": "San José",
@@ -846,7 +846,7 @@
       "fecha": "2027-01-03",
       "hora": "20:00",
       "cover": "",
-      "flyer": "https://www.facebook.com/photo.php?fbid=1615291653958078&set=a.252263486927575&type=3",
+      "flyer": "flyers/fiestas-zapote-2026-2027-conciertos.jpg",
       "direccion_display": "Campo Ferial de Zapote, San José",
       "region": "San José",
       "provincia": "San José",
@@ -2089,7 +2089,7 @@
     {
       "banda": "La Letra Pequeña Show",
       "bar": "Bar El Observatorio",
-      "categoria": "Todos",
+      "categoria": "Comedia",
       "cover": "Desde ₡21.000",
       "direccion_display": "San José",
       "entradas": "https://kuikpei.com/",
@@ -2275,6 +2275,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "KATSEYE: The Tribute Experience",
+      "bar": "Teatro Auditorio Nacional",
+      "categoria": "Pop",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-01-31",
+      "hora": "13:00",
+      "cover": "",
+      "flyer": "flyers/katseye-the-tribute-experience-2027-01-31.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Museo de los Niños, San José",
+      "fuente": "https://events.lat/event/9d3d5380-e0ab-502f-b219-b86a73bedc75",
+      "entradas": "OMTICKET",
+      "nota": "Espectáculo tributo a KATSEYE (no el grupo real). Funciones 13:00, 16:00 y 19:00. Entradas OMTICKET según events.lat (revisó OMTICKET 2026-12-30); póster oficial de boletera."
+    },
+    {
       "banda": "Weedny Wax",
       "bar": "Kenko Fortuna Pool Club",
       "fecha": "2027-01-31",
@@ -2444,6 +2461,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "Poly Díaz",
+      "bar": "Teatro Eugene O'Neill",
+      "categoria": "Comedia",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-02-11",
+      "hora": "21:00",
+      "cover": "",
+      "flyer": "flyers/poly-diaz-2027-02-11.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "San Pedro, San José",
+      "fuente": "https://events.lat/event/36c8d363-5d65-5484-a73e-259bd9548f1a",
+      "entradas": "OMTICKET",
+      "nota": "Stand up. Entradas OMTICKET según events.lat (revisó OMTICKET 2026-12-30); póster oficial de boletera."
+    },
+    {
       "banda": "BRAGOLIN + CARRELLEE",
       "bar": "Amón Solar",
       "fecha": "2027-02-12",
@@ -2461,6 +2495,23 @@
       "logo_banda_fuente": ""
     },
     {
+      "banda": "San Valentín Queer con Luna Gil",
+      "bar": "Bar El Observatorio",
+      "categoria": "Pop",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-02-12",
+      "hora": "21:00",
+      "cover": "",
+      "flyer": "flyers/san-valentin-queer-con-luna-gil-2027-02-12.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "San José",
+      "fuente": "https://events.lat/event/c9b725f1-f71b-5f6c-9118-5d94a1351bd4",
+      "entradas": "OMTICKET",
+      "nota": "Entradas OMTICKET según events.lat (revisó OMTICKET 2026-12-30); póster oficial de boletera."
+    },
+    {
       "banda": "elrow — Hallucinarium",
       "bar": "Centro de Convenciones de Costa Rica",
       "fecha": "2027-02-13",
@@ -2476,6 +2527,23 @@
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Renzo Rímolo: Enfermo de amor",
+      "bar": "Teatro Auditorio Nacional",
+      "categoria": "Comedia",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-02-13",
+      "hora": "20:00",
+      "cover": "",
+      "flyer": "flyers/renzo-rimolo-enfermo-de-amor-2027-02-13.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Museo de los Niños, San José",
+      "fuente": "https://events.lat/event/7e9e5f19-d7c8-547c-b857-afbe1b1f4d8b",
+      "entradas": "eticket",
+      "nota": "Stand up; figura agotado en eticket según events.lat (revisó eticket 2026-12-30); póster oficial eticket."
     },
     {
       "banda": "Carlos Vives y Juanes",
@@ -2545,6 +2613,23 @@
       "entradas": "miboleteria.org (según póster, verificar)",
       "logo_banda": "",
       "logo_banda_fuente": ""
+    },
+    {
+      "banda": "ALIKA + Ojo de Buey + Radical Mood + Lioness Haze",
+      "bar": "Utopía Central House",
+      "categoria": "Reggae",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-02-19",
+      "hora": "20:00",
+      "cover": "",
+      "flyer": "flyers/alika-ojo-de-buey-radical-mood-lioness-haze-2027-02-19.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Los Yoses, San José",
+      "fuente": "https://www.gamcultural.com/cr/events/1904592/alika-por-primera-vez-en-costa-rica",
+      "entradas": "TiqueteBox",
+      "nota": "ALIKA por primera vez en Costa Rica, full banda, 25 aniversario; reggae/dancehall/hip hop. Entradas TiqueteBox."
     },
     {
       "banda": "Anastasia El Musical",
@@ -7938,6 +8023,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "ALIKA + Ojo de Buey + Radical Mood + Lioness Haze",
+      "categoria": "Reggae",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "ALL ABOUT ROCK & Nuestro 10 Aniversario (Carters)",
       "categoria": "Rock y Metal",
       "logo": "",
@@ -8664,6 +8755,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "KATSEYE: The Tribute Experience",
+      "categoria": "Pop",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "Kavvo + Bombocat — Barra Imperial",
       "categoria": "Reguetón y Urbano",
       "logo": "",
@@ -9110,6 +9207,12 @@
     {
       "nombre": "Rumba Jam + Jimmy Bosch",
       "categoria": "Salsa y Tropical",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "San Valentín Queer con Luna Gil",
+      "categoria": "Pop",
       "logo": "",
       "logo_fuente": ""
     },

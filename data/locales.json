@@ -5170,5 +5170,41 @@
     "menu": [],
     "logo": "",
     "logo_fuente": ""
+  },
+  {
+    "nombre": "Utopía Central House",
+    "direccion": "Los Yoses, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Rock y Metal",
+    "provincia": "San José",
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
+  },
+  {
+    "nombre": "Teatro Auditorio Nacional",
+    "direccion": "Museo de los Niños, San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
+  },
+  {
+    "nombre": "Bar El Observatorio",
+    "direccion": "San José",
+    "estilo": "",
+    "telefono": "",
+    "historial": [],
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   }
 ]

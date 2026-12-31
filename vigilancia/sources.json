@@ -505,6 +505,27 @@
       "web": null,
       "facebook": null,
       "instagram": null
+    },
+    {
+      "bar": "Utopía Central House",
+      "web": null,
+      "facebook": null,
+      "instagram": null,
+      "nota": "Agregado 2026-12-31 corrida Drinkers (evento confirmado en cartelera); sin página/logo oficial localizado aún"
+    },
+    {
+      "bar": "Teatro Auditorio Nacional",
+      "web": null,
+      "facebook": null,
+      "instagram": null,
+      "nota": "Agregado 2026-12-31 corrida Drinkers (evento confirmado en cartelera); sin página/logo oficial localizado aún"
+    },
+    {
+      "bar": "Bar El Observatorio",
+      "web": null,
+      "facebook": null,
+      "instagram": null,
+      "nota": "Agregado 2026-12-31 corrida Drinkers (evento confirmado en cartelera); sin página/logo oficial localizado aún"
     }
   ],
   "personas": [
@@ -2002,6 +2023,21 @@
       "nombre": "Ainhoa Arteta",
       "facebook": null,
       "nota": "Ópera/zarzuela, Teatro Nacional 2027-02-27/28"
+    },
+    {
+      "nombre": "ALIKA",
+      "facebook": null,
+      "nota": "Reggae/dancehall; Utopía Central House 2027-02-19 GAM Cultural"
+    },
+    {
+      "nombre": "Ojo de Buey",
+      "facebook": null,
+      "nota": "Reggae CR; con ALIKA 2027-02-19"
+    },
+    {
+      "nombre": "Luna Gil",
+      "facebook": null,
+      "nota": "San Valentín Queer El Observatorio 2027-02-12"
     }
   ],
   "municipalidades": [
