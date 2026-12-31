@@ -1,28 +1,23 @@
-# Vigilancia 20261230-2116 (2x/dia)
+# Vigilancia 20261231-0603 (2x/dia)
 
-Novedades: 3 | Fuentes pendientes: 67
+Novedades: 2 | Fuentes pendientes: 68
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-7db738b9.jpg
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-3054d14b.jpg
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-29e378c4.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-b7927ad7.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-6b4d4a1f.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-e56144b6.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-2b8f49fc.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-6ddd4d5d.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-e832d9f8.png
-  - Imagen original: candidatos/20261230-2116/mercadito-la-california-bc4eae63.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-3054d14b.jpg
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-6b4d4a1f.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-2b8f49fc.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-6ddd4d5d.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-bc4eae63.png
+  - Imagen original: candidatos/20261231-0603/mercadito-la-california-957c1bb7.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
-
-## Palacio de los Deportes
-- Fuente: https://www.heredia.go.cr/ | Tipo: cambio_detectado
-- Titulo: Inicio | Portal Municipalidad de Heredia
-  - Logo del bar guardado en logos-bares/
 
 ## Pendientes (revision manual/WhatsApp)
 - Bar Reflexiones: FB/IG configurado pero requiere token o revision manual
@@ -92,3 +87,4 @@ Novedades: 3 | Fuentes pendientes: 67
 - Estadio Nacional: sin fuente web, revision manual o WhatsApp
 - Club Mambo: sin fuente web, revision manual o WhatsApp
 - La Catedral, Nosara: sin fuente web, revision manual o WhatsApp
+- Teatro Nacional de Costa Rica: sin fuente web, revision manual o WhatsApp
