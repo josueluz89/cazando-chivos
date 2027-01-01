@@ -3320,15 +3320,16 @@
     "cover": "",
     "direccion_display": "Ruta 27, Lateral, San Rafael, Escazú",
     "fecha": "2027-01-08",
-    "flyer": "",
-    "fuente": "https://www.gamcultural.com/cr",
+    "flyer": "flyers/ariacne-trujillo-panagiotis-andreou-2027-01-08.jpg",
+    "fuente": "https://www.instagram.com/jazzcafecr/",
     "hora": "20:00",
     "imagen": "",
-    "nota": "Fecha y hora verificadas en agenda GAM Cultural; precio por confirmar.",
+    "nota": "Lanzamiento de su álbum Legacy, desde New York. Preventa ₡14.130 / regular ₡16.130 en TiqueteBox.",
     "provincia": "San José",
     "region": "San José",
     "logo_banda": "",
-    "logo_banda_fuente": ""
+    "logo_banda_fuente": "",
+    "entradas": "https://tiquetebox.app/e/ariacne_trujillo_panagiotis_andreou"
   },
   {
     "banda": "Monkey Fridays — Promoted by Tasty Tamarindo",
