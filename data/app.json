@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:16:05-06:00",
+  "actualizado": "2027-01-01T15:13:13-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -241,6 +241,23 @@
       "imagen": ""
     },
     {
+      "banda": "NERRY MONEY + HAQUIL + OLLMYKE + TEYSHON + FRXNDI + EL RM + SEOK + CHINO CR + JAY BAARS + MERRY GANG + YOU V — VIERNES 01 Enero TOLDO ZAPOTE PEPPERS",
+      "bar": "Pepper's Club",
+      "categoria": "Reguetón y Urbano",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-01-01",
+      "hora": "21:00",
+      "cover": "",
+      "flyer": "https://r2.vibenow.io/cdn-cgi/image/width=1080,quality=80/o/2418/e/11083/Tp0tWffkKoBUaGff5qQuS7NP6yHGBu9qCOjHJ6mP.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Pepper Disco Club, Av. 34, Zapote, San José",
+      "fuente": "https://vibenow.io/cr/e/viernes-01enero-toldo-zapote-peppers/11083",
+      "entradas": "Starticket: BACKSTAGE VIP GRATIS ₡0 (agotado); VIP + botella ₡25.000",
+      "nota": "Noche de club con artistas/DJs nombrados, primera sala pequeña de Pepper Disco Club Zapote. Póster oficial de la ficha Vibe/Starticket (URL exacta, verificada como imagen 2027-01-01)."
+    },
+    {
       "banda": "Fusión Latina",
       "bar": "Salón Latinos / Latinos Bar Restaurante",
       "fecha": "2027-01-01",
@@ -325,6 +342,23 @@
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
+    },
+    {
+      "banda": "Weedny Wax — Entre tragos y despecho",
+      "bar": "Pepper's Club",
+      "categoria": "Comedia",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-01-02",
+      "hora": "20:30",
+      "cover": "",
+      "flyer": "https://r2.vibenow.io/cdn-cgi/image/width=1080,quality=80/o/2418/e/11094/ZJklNJGqMYDxg3WCg6eEJquVnooZr6QLd0b8Q5Uq.png",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Pepper Disco Club, Av. 34, Zapote, San José",
+      "fuente": "https://vibenow.io/cr/e/sabado-02-eneroweendy-waxpeppers-zapote/11094",
+      "entradas": "Fase 2 ₡4.730 (Fase 1 ₡3.610 y Fase 3 ₡5.850 agotadas; VIP ₡6.970/₡8.090 agotados)",
+      "nota": "Show en vivo + DJs invitados, primera sala de eventos. Póster oficial de la ficha Vibe (URL exacta, verificada como imagen 2027-01-01). La ficha titula «WEENDY», la descripción «WEEDNY WAX»."
     },
     {
       "banda": "7 Cueros",
@@ -8692,6 +8726,12 @@
       "logo_fuente": ""
     },
     {
+      "nombre": "NERRY MONEY + HAQUIL + OLLMYKE + TEYSHON + FRXNDI + EL RM + SEOK + CHINO CR + JAY BAARS + MERRY GANG + YOU V — VIERNES 01 Enero TOLDO ZAPOTE PEPPERS",
+      "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
       "nombre": "NOMAT — lanzamiento EP «Sueños y Sombras» + SoloCarne",
       "categoria": "Rock y Metal",
       "logo": "",
@@ -9089,6 +9129,12 @@
     },
     {
       "nombre": "Weedny Wax",
+      "categoria": "Comedia",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "Weedny Wax — Entre tragos y despecho",
       "categoria": "Comedia",
       "logo": "",
       "logo_fuente": ""
