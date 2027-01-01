@@ -1,20 +1,20 @@
-# Vigilancia 20270101-0638 (2x/dia)
+# Vigilancia 20270101-2140 (2x/dia)
 
 Novedades: 2 | Fuentes pendientes: 71
 **Nada se publica solo: Mike aprueba antes de tocar eventos.json.**
 
 ## Mercadito La California
 - Fuente: https://starticket.cr | Tipo: cambio_detectado
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-3054d14b.jpg
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-7db738b9.jpg
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-29e378c4.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-b7927ad7.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-e56144b6.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-6b4d4a1f.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-6ddd4d5d.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-bc4eae63.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-2b8f49fc.png
-  - Imagen original: candidatos/20270101-0638/mercadito-la-california-957c1bb7.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-7db738b9.jpg
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-3054d14b.jpg
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-29e378c4.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-b7927ad7.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-2b8f49fc.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-e832d9f8.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-11dc2f81.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-6ddd4d5d.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-e56144b6.png
+  - Imagen original: candidatos/20270101-2140/mercadito-la-california-ae17adf4.png
 
 ## Anfiteatro Imperial (Parque Viva)
 - Fuente: https://www.eticket.cr | Tipo: cambio_detectado
