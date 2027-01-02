@@ -3537,21 +3537,22 @@
     "logo_banda_fuente": ""
   },
   {
-    "banda": "Banda Caballos Bailadores",
+    "banda": "Banda Tierra Liberiana",
     "bar": "Fiestas de Palmares",
     "fecha": "2027-01-14",
     "hora": "20:00",
     "cover": "",
-    "flyer": "",
-    "direccion_display": "Palmares, Alajuela",
+    "flyer": "flyers/tierra-liberiana-2027-01-14.jpg",
+    "direccion_display": "Redondel de Palmares, Palmares, Alajuela",
     "region": "Alajuela",
     "provincia": "Alajuela",
     "categoria": "Regional y Ranchera",
-    "fuente": "https://planeatuanis.com/eventos/pais/fiestas",
-    "nota": "Precio por confirmar.",
+    "fuente": "https://www.fiestaspalmares.org/",
+    "nota": "Caballos Bailadores con Banda Tierra Liberiana. Entradas ₡5.000 / ₡10.000, niños gratis. Fuente oficial @palmaresoficial.cr.",
     "logo_banda": "https://www.fiestaspalmares.org/assets/img/logo-2027.png",
     "logo_banda_fuente": "https://www.fiestaspalmares.org/",
-    "imagen": ""
+    "imagen": "",
+    "entradas": "₡5.000 / ₡10.000, niños gratis"
   },
   {
     "banda": "Blaze Bayley (Iron Maiden Anniversary)",
