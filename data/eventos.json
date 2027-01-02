@@ -3587,6 +3587,23 @@
     "logo_banda_fuente": ""
   },
   {
+    "banda": "La Sánchez",
+    "bar": "Casa House of Beers",
+    "categoria": "Pop",
+    "provincia": "San José",
+    "region": "San José",
+    "fecha": "2027-01-14",
+    "hora": "21:00",
+    "cover": "Preventa ₡4.000 / día del evento ₡5.000",
+    "flyer": "flyers/la-sanchez-2027-01-14.jpg",
+    "logo_banda": "",
+    "logo_banda_fuente": "",
+    "direccion_display": "Paseo Rubén Darío, Calle 27-27A, La California, San José",
+    "fuente": "https://vibenow.io/cr/e/la-sanchez-chivo-de-despedida/11084",
+    "entradas": "Vibe",
+    "nota": "Chivo + fiesta de despedida, rumbo a CDMX. Afterparty set by Roberto Corrales. Póster oficial @lasanchezcr."
+  },
+  {
     "banda": "Son de Tikizia: Los Papás de la Salsa",
     "bar": "Jazz Café Escazú",
     "fecha": "2027-01-15",

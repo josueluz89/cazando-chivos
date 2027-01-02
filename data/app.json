@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T15:13:13-06:00",
+  "actualizado": "2027-01-01T20:05:33-06:00",
   "ventana_dias": 60,
   "zonas": [
     "San José"
@@ -887,6 +887,23 @@
       "entradas": "",
       "logo_banda": "",
       "logo_banda_fuente": ""
+    },
+    {
+      "banda": "La Sánchez",
+      "bar": "Casa House of Beers",
+      "categoria": "Pop",
+      "provincia": "San José",
+      "region": "San José",
+      "fecha": "2027-01-14",
+      "hora": "21:00",
+      "cover": "Preventa ₡4.000 / día del evento ₡5.000",
+      "flyer": "flyers/la-sanchez-2027-01-14.jpg",
+      "logo_banda": "",
+      "logo_banda_fuente": "",
+      "direccion_display": "Paseo Rubén Darío, Calle 27-27A, La California, San José",
+      "fuente": "https://vibenow.io/cr/e/la-sanchez-chivo-de-despedida/11084",
+      "entradas": "Vibe",
+      "nota": "Chivo + fiesta de despedida, rumbo a CDMX. Afterparty set by Roberto Corrales. Póster oficial @lasanchezcr."
     },
     {
       "banda": "Son de Tikizia: Los Papás de la Salsa",
@@ -8524,6 +8541,12 @@
     {
       "nombre": "LA SANGRE NUEVA — Cuilo, Macho Solano, Dorian Ampie, Frxndy y Verzah",
       "categoria": "Reguetón y Urbano",
+      "logo": "",
+      "logo_fuente": ""
+    },
+    {
+      "nombre": "La Sánchez",
+      "categoria": "Pop",
       "logo": "",
       "logo_fuente": ""
     },

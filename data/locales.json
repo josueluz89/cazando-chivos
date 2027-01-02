@@ -5206,5 +5206,19 @@
     "menu": [],
     "logo": "",
     "logo_fuente": ""
+  },
+  {
+    "nombre": "Casa House of Beers",
+    "direccion": "Paseo Rubén Darío, Calle 27-27A, La California, San José",
+    "estilo": "Bar, música en vivo",
+    "historial": [
+      "La Sánchez"
+    ],
+    "telefono": "",
+    "categoria": "Pop",
+    "provincia": "San José",
+    "menu": [],
+    "logo": "",
+    "logo_fuente": ""
   }
 ]
